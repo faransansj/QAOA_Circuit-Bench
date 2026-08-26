@@ -1,4 +1,4 @@
-.PHONY: setup test lint smoke benchmark validate build
+.PHONY: setup test lint smoke benchmark validate build verify-dist
 
 setup:
 	uv sync --all-extras
@@ -23,3 +23,7 @@ validate:
 
 build:
 	uv build
+
+verify-dist: build
+	! tar -tzf dist/*.tar.gz | grep -E '/(CLAUDE\.md|CONVENTIONS\.md|specs/|\.github/)'
+	! git archive --worktree-attributes HEAD | tar -tf - | grep -E '^(CLAUDE\.md|CONVENTIONS\.md|specs/|\.github/)'

@@ -50,6 +50,14 @@ build-backend = "hatchling.build"
 [tool.hatch.build.targets.wheel]
 packages = ["src/qaoa_circuit_bench"]
 
+[tool.hatch.build.targets.sdist]
+exclude = [
+    "/.github",
+    "/CLAUDE.md",
+    "/CONVENTIONS.md",
+    "/specs",
+]
+
 [tool.ruff]
 target-version = "py312"
 line-length = 100

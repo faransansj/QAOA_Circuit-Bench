@@ -66,6 +66,8 @@ make validate
 
 Direct, scaling, and future hybrid protocol notes are in `experiments/` and `protocols/`. Detailed schemas and mathematical conventions are in `docs/`.
 
+Development-only agent and lifecycle files (`CLAUDE.md`, `CONVENTIONS.md`, `specs/`, and `.github/`) remain in the repository but are excluded from source distributions and GitHub source archives.
+
 ## Current limitations
 
 v0.1.0 is an infrastructure MVP, not evidence of quantum advantage. Area and delay coefficients are deterministic analytical proxies, not physical post-layout PPA. The core gate uses an ideal Qiskit statevector for the six-variable smoke formulation. Large benchmark instances are generated and solved in decoded classical design space; they are not automatically sent to statevector or QPU execution. IBM QPU execution remains optional and is never claimed unless a real hardware artifact exists.

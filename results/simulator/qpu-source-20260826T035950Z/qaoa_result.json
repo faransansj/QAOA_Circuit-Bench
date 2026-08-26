@@ -1,0 +1,287 @@
+{
+  "best_expectation": 6.141085781598257,
+  "best_sampled_feasible_cost": 0.975,
+  "converged": false,
+  "depth_p": 1,
+  "engine": "qiskit-statevector",
+  "formulation_id": "qubo_v1",
+  "mode": "statevector",
+  "num_optimizer_evaluations": 30,
+  "num_parameters": 2,
+  "num_restarts": 1,
+  "optimal_parameters": [
+    -1.0093323978847741,
+    0.3722837824379105
+  ],
+  "optimizer": "COBYLA",
+  "optimizer_maxiter": 30,
+  "probabilities": [
+    {
+      "bitstring": "000000",
+      "probability": 0.08651689387156997
+    },
+    {
+      "bitstring": "000001",
+      "probability": 0.05553963541446409
+    },
+    {
+      "bitstring": "000010",
+      "probability": 0.0634838130601694
+    },
+    {
+      "bitstring": "000011",
+      "probability": 0.007599136181470769
+    },
+    {
+      "bitstring": "000100",
+      "probability": 0.06280086916735378
+    },
+    {
+      "bitstring": "000101",
+      "probability": 0.007518463064725919
+    },
+    {
+      "bitstring": "000110",
+      "probability": 0.008647930532333169
+    },
+    {
+      "bitstring": "000111",
+      "probability": 0.002030801146089142
+    },
+    {
+      "bitstring": "001000",
+      "probability": 0.055539635414464064
+    },
+    {
+      "bitstring": "001001",
+      "probability": 0.03565374303139689
+    },
+    {
+      "bitstring": "001010",
+      "probability": 0.040753518466760674
+    },
+    {
+      "bitstring": "001011",
+      "probability": 0.0048782756071925745
+    },
+    {
+      "bitstring": "001100",
+      "probability": 0.040315101723877866
+    },
+    {
+      "bitstring": "001101",
+      "probability": 0.004826487392298872
+    },
+    {
+      "bitstring": "001110",
+      "probability": 0.0055515505395788
+    },
+    {
+      "bitstring": "001111",
+      "probability": 0.0013036755043529173
+    },
+    {
+      "bitstring": "010000",
+      "probability": 0.06348381306016943
+    },
+    {
+      "bitstring": "010001",
+      "probability": 0.04075351846676068
+    },
+    {
+      "bitstring": "010010",
+      "probability": 0.04658274633207658
+    },
+    {
+      "bitstring": "010011",
+      "probability": 0.005576045546426931
+    },
+    {
+      "bitstring": "010100",
+      "probability": 0.046081620130222316
+    },
+    {
+      "bitstring": "010101",
+      "probability": 0.005516849742772531
+    },
+    {
+      "bitstring": "010110",
+      "probability": 0.006345623157564335
+    },
+    {
+      "bitstring": "010111",
+      "probability": 0.0014901482768449863
+    },
+    {
+      "bitstring": "011000",
+      "probability": 0.007599136181470742
+    },
+    {
+      "bitstring": "011001",
+      "probability": 0.0048782756071925745
+    },
+    {
+      "bitstring": "011010",
+      "probability": 0.005576045546426926
+    },
+    {
+      "bitstring": "011011",
+      "probability": 0.0006674635220984728
+    },
+    {
+      "bitstring": "011100",
+      "probability": 0.0055160597631472704
+    },
+    {
+      "bitstring": "011101",
+      "probability": 0.0006603776690021098
+    },
+    {
+      "bitstring": "011110",
+      "probability": 0.0007595834624004406
+    },
+    {
+      "bitstring": "011111",
+      "probability": 0.00017837365369966675
+    },
+    {
+      "bitstring": "100000",
+      "probability": 0.06280086916735378
+    },
+    {
+      "bitstring": "100001",
+      "probability": 0.040315101723877866
+    },
+    {
+      "bitstring": "100010",
+      "probability": 0.04608162013022229
+    },
+    {
+      "bitstring": "100011",
+      "probability": 0.005516059763147275
+    },
+    {
+      "bitstring": "100100",
+      "probability": 0.04558588492589302
+    },
+    {
+      "bitstring": "100101",
+      "probability": 0.005457500773991518
+    },
+    {
+      "bitstring": "100110",
+      "probability": 0.0062773584397935135
+    },
+    {
+      "bitstring": "100111",
+      "probability": 0.001474117613026853
+    },
+    {
+      "bitstring": "101000",
+      "probability": 0.007518463064725917
+    },
+    {
+      "bitstring": "101001",
+      "probability": 0.0048264873922988704
+    },
+    {
+      "bitstring": "101010",
+      "probability": 0.005516849742772525
+    },
+    {
+      "bitstring": "101011",
+      "probability": 0.0006603776690021095
+    },
+    {
+      "bitstring": "101100",
+      "probability": 0.005457500773991514
+    },
+    {
+      "bitstring": "101101",
+      "probability": 0.0006533670399628525
+    },
+    {
+      "bitstring": "101110",
+      "probability": 0.0007515196556892126
+    },
+    {
+      "bitstring": "101111",
+      "probability": 0.00017648002286512553
+    },
+    {
+      "bitstring": "110000",
+      "probability": 0.008647930532333167
+    },
+    {
+      "bitstring": "110001",
+      "probability": 0.005551550539578804
+    },
+    {
+      "bitstring": "110010",
+      "probability": 0.006345623157564337
+    },
+    {
+      "bitstring": "110011",
+      "probability": 0.0007595834624004418
+    },
+    {
+      "bitstring": "110100",
+      "probability": 0.0062773584397935135
+    },
+    {
+      "bitstring": "110101",
+      "probability": 0.0007515196556892131
+    },
+    {
+      "bitstring": "110110",
+      "probability": 0.000864417331059959
+    },
+    {
+      "bitstring": "110111",
+      "probability": 0.0002029918834399181
+    },
+    {
+      "bitstring": "111000",
+      "probability": 0.0020308011460891417
+    },
+    {
+      "bitstring": "111001",
+      "probability": 0.0013036755043529169
+    },
+    {
+      "bitstring": "111010",
+      "probability": 0.0014901482768449937
+    },
+    {
+      "bitstring": "111011",
+      "probability": 0.0001783736536996673
+    },
+    {
+      "bitstring": "111100",
+      "probability": 0.0014741176130268559
+    },
+    {
+      "bitstring": "111101",
+      "probability": 0.00017648002286512564
+    },
+    {
+      "bitstring": "111110",
+      "probability": 0.00020299188343991825
+    },
+    {
+      "bitstring": "111111",
+      "probability": 4.76687628323675e-05
+    }
+  ],
+  "problem_id": "adder_block_select_n4_b2_seed0001",
+  "samples": [],
+  "schema_version": "1.0",
+  "seeds": {
+    "classical_optimizer": 2026102,
+    "qaoa_parameter_initialization": 2026101,
+    "shot_sampling": 2026103
+  },
+  "shots_per_evaluation": null,
+  "total_shots": null,
+  "wall_clock_seconds": 0.03552654100349173
+}

@@ -1,0 +1,11 @@
+{
+  "bit_width": 4,
+  "block_layout": [
+    2,
+    2
+  ],
+  "num_quadratic_terms": 6,
+  "num_qubo_variables": 6,
+  "problem_id": "adder_block_select_n4_b2_seed0001",
+  "status": "draft"
+}

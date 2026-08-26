@@ -1,0 +1,23 @@
+{
+  "architectures": [
+    "rca",
+    "cla",
+    "csla"
+  ],
+  "encoding": "one_hot_per_block",
+  "num_blocks": 4,
+  "variable_ordering": [
+    "x_b0_rca",
+    "x_b0_cla",
+    "x_b0_csla",
+    "x_b1_rca",
+    "x_b1_cla",
+    "x_b1_csla",
+    "x_b2_rca",
+    "x_b2_cla",
+    "x_b2_csla",
+    "x_b3_rca",
+    "x_b3_cla",
+    "x_b3_csla"
+  ]
+}

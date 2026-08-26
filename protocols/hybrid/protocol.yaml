@@ -1,0 +1,4 @@
+id: hybrid_future
+status: protocol_only
+implemented: false
+allowed_extensions: [warm_start, multi_start, local_search_initialization, recursive_qaoa]

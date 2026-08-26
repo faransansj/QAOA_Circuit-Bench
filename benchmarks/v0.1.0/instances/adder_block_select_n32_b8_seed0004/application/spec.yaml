@@ -1,0 +1,32 @@
+problem_id: adder_block_select_n32_b8_seed0004
+domain: classical_combinational
+function: unsigned_adder
+optimization_task: block_architecture_selection
+bit_width: 32
+carry_in: true
+blocks:
+- index: 0
+  lsb: 0
+  msb: 3
+- index: 1
+  lsb: 4
+  msb: 7
+- index: 2
+  lsb: 8
+  msb: 11
+- index: 3
+  lsb: 12
+  msb: 15
+- index: 4
+  lsb: 16
+  msb: 19
+- index: 5
+  lsb: 20
+  msb: 23
+- index: 6
+  lsb: 24
+  msb: 27
+- index: 7
+  lsb: 28
+  msb: 31
+baseline_architecture: rca

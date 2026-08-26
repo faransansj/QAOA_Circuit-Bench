@@ -1,0 +1,55 @@
+benchmark:
+  name: qaoa-circuit-opt
+  version: 0.1.0
+  status: draft
+
+domain:
+  type: classical_combinational
+  function: unsigned_adder
+  optimization_task: block_architecture_selection
+
+instances:
+  bit_widths: [4, 8, 16, 32]
+  architectures: [rca, cla, csla]
+  block_layouts:
+    4: [2, 2]
+    8: [2, 2, 2, 2]
+    16: [4, 4, 4, 4]
+    32: [4, 4, 4, 4, 4, 4, 4, 4]
+
+objectives:
+  - id: area_only
+    area_weight: 1.0
+    delay_weight: 0.0
+  - id: delay_only
+    area_weight: 0.0
+    delay_weight: 1.0
+  - id: balanced_area_delay
+    area_weight: 0.5
+    delay_weight: 0.5
+
+formulation:
+  id: qubo_v1
+  objective: balanced_area_delay
+  penalty:
+    strategy: objective_range
+    safety_factor: 2.0
+
+reference:
+  exact_design_space_max_candidates: 1000000
+  raw_qubo_max_variables: 24
+
+validation:
+  floating_tolerance: 1.0e-10
+  require_exhaustive_equivalence_up_to_width: 8
+  require_formal_equivalence: false
+
+seeds:
+  instance_generation: 2026001
+  candidate_generation: 2026002
+  split_assignment: 2026003
+  qaoa_parameter_initialization: 2026101
+  classical_optimizer: 2026102
+  shot_sampling: 2026103
+  noise_simulation: 2026104
+  transpilation: 2026105

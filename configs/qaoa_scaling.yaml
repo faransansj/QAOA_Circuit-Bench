@@ -1,0 +1,7 @@
+status: protocol_only
+implemented: false
+axes:
+  bit_width: [4, 8, 16, 32]
+  depth_p: [1, 2, 3]
+  shots: [1024, 4096]
+notes: Large statevector runs require an explicit resource budget.

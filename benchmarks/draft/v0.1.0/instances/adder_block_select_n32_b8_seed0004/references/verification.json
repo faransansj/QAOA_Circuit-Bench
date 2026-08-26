@@ -1,0 +1,16 @@
+{
+  "records": [
+    {
+      "detail": "architecture-specific Python models agree with the arithmetic oracle; generated Verilog execution requires an external simulator",
+      "method": "python_oracle_random",
+      "num_cases": 4096,
+      "status": "passed"
+    },
+    {
+      "detail": "yosys executable not found",
+      "method": "yosys_formal_equivalence",
+      "num_cases": 0,
+      "status": "unavailable"
+    }
+  ]
+}

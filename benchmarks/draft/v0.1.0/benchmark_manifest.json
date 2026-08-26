@@ -1,0 +1,31 @@
+{
+  "benchmark_name": "qaoa-circuit-opt",
+  "benchmark_version": "0.1.0",
+  "created_at_utc": "2026-08-25T11:00:25.642491+00:00",
+  "domain": "classical_combinational",
+  "environment": {
+    "dependency_lock_sha256": "4e593b74b6e96e9f3ca4cac2a7795dbb2f386d6fc04f156caed2869c473dc48e",
+    "platform": "Darwin-arm64",
+    "python_version": "3.12.12"
+  },
+  "frozen_at_utc": null,
+  "functions": [
+    "unsigned_adder"
+  ],
+  "generator": {
+    "git_commit": null,
+    "git_dirty": true,
+    "package_version": "0.1.0"
+  },
+  "instance_count": 4,
+  "objectives": [
+    "area_only",
+    "delay_only",
+    "balanced_area_delay"
+  ],
+  "optimization_tasks": [
+    "block_architecture_selection"
+  ],
+  "schema_version": "1.0",
+  "status": "draft"
+}

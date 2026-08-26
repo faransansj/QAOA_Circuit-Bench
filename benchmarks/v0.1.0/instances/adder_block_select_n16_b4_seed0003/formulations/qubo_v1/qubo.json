@@ -1,0 +1,167 @@
+{
+  "formulation_id": "qubo_v1",
+  "linear": {
+    "0": -5.800000002,
+    "1": -5.837500002,
+    "10": -5.837500002,
+    "11": -5.756250002,
+    "2": -5.756250002,
+    "3": -5.800000002,
+    "4": -5.837500002,
+    "5": -5.756250002,
+    "6": -5.800000002,
+    "7": -5.837500002,
+    "8": -5.756250002,
+    "9": -5.800000002
+  },
+  "metadata": {
+    "num_auxiliary_variables": 0,
+    "num_design_variables": 12,
+    "num_total_variables": 12,
+    "objective_range": 3.025,
+    "penalty": 6.050000002,
+    "penalty_strategy": "objective_range",
+    "safety_factor": 2.0,
+    "scaling_factor": 1.0
+  },
+  "offset": 24.200000008,
+  "problem_id": "adder_block_select_n16_b4_seed0003",
+  "quadratic": [
+    {
+      "i": 0,
+      "j": 1,
+      "value": 12.100000004
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "value": 12.100000004
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "value": 12.100000004
+    },
+    {
+      "i": 3,
+      "j": 4,
+      "value": 12.100000004
+    },
+    {
+      "i": 3,
+      "j": 5,
+      "value": 12.100000004
+    },
+    {
+      "i": 4,
+      "j": 5,
+      "value": 12.100000004
+    },
+    {
+      "i": 6,
+      "j": 7,
+      "value": 12.100000004
+    },
+    {
+      "i": 6,
+      "j": 8,
+      "value": 12.100000004
+    },
+    {
+      "i": 7,
+      "j": 8,
+      "value": 12.100000004
+    },
+    {
+      "i": 9,
+      "j": 10,
+      "value": 12.100000004
+    },
+    {
+      "i": 9,
+      "j": 11,
+      "value": 12.100000004
+    },
+    {
+      "i": 10,
+      "j": 11,
+      "value": 12.100000004
+    }
+  ],
+  "schema_version": "1.0",
+  "sense": "minimize",
+  "variables": [
+    {
+      "index": 0,
+      "name": "x_b0_rca",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 1,
+      "name": "x_b0_cla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 2,
+      "name": "x_b0_csla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 3,
+      "name": "x_b1_rca",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 4,
+      "name": "x_b1_cla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 5,
+      "name": "x_b1_csla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 6,
+      "name": "x_b2_rca",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 7,
+      "name": "x_b2_cla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 8,
+      "name": "x_b2_csla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 9,
+      "name": "x_b3_rca",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 10,
+      "name": "x_b3_cla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 11,
+      "name": "x_b3_csla",
+      "role": "design",
+      "type": "binary"
+    }
+  ]
+}

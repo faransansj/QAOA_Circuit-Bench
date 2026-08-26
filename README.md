@@ -1,0 +1,67 @@
+# qaoa-circuit-opt
+
+`qaoa-circuit-opt` is a reproducible infrastructure benchmark for optimizing classical unsigned-adder block architectures with QUBO, Ising Hamiltonians, exact classical methods, heuristics, and QAOA. The Python package is `qaoa_circuit_bench`; the CLI is `qcb`.
+
+The research question is not whether an arbitrary Verilog design can be converted to QUBO. It is whether QAOA quality and execution cost can be measured consistently as a validated application-level circuit design space is encoded into increasingly difficult formulations.
+
+## Architecture
+
+```text
+Application Problem (adder + legal block choices)
+  -> Optimization Formulation
+  -> canonical QUBO artifact
+  -> canonical Ising artifact
+  -> exact / heuristic / QAOA execution
+  -> decoded application-level evaluation
+```
+
+Application problems may have multiple formulations. Qiskit objects are never benchmark storage formats. Benchmark definitions and exact references live under `benchmarks/`; experiment outputs live only under `results/`.
+
+## Install
+
+Python 3.12 is required because the locked Qiskit stack is tested here on 3.12; Python 3.13+ is not part of the v0.1 acceptance matrix.
+
+```bash
+uv sync --all-extras
+uv run qcb doctor
+```
+
+Yosys, ABC, Aer, and IBM credentials are optional capabilities. Missing tools are reported as `unavailable`, never replaced with fabricated data.
+
+## Five-minute quick start
+
+```bash
+uv run qcb generate \
+  --config configs/benchmark_v0.1.yaml \
+  --output benchmarks/draft/v0.1.0
+uv run qcb validate benchmarks/draft/v0.1.0
+uv run qcb solve-reference benchmarks/draft/v0.1.0 --solver exact-design-space
+uv run qcb run-qaoa \
+  --benchmark benchmarks/draft/v0.1.0 \
+  --protocol configs/qaoa_ideal_smoke.yaml \
+  --output results/simulator/smoke
+uv run qcb evaluate \
+  --benchmark benchmarks/draft/v0.1.0 \
+  --results results/simulator/smoke
+uv run qcb freeze benchmarks/draft/v0.1.0 \
+  --destination benchmarks/v0.1.0
+```
+
+Generation performs an independent seeded regeneration and compares canonical content hashes. Freeze fails unless mandatory gates pass, writes SHA-256 checksums, and refuses to overwrite an existing semantic version.
+
+## Development
+
+```bash
+make setup
+make lint
+make test
+make smoke
+make benchmark
+make validate
+```
+
+Direct, scaling, and future hybrid protocol notes are in `experiments/` and `protocols/`. Detailed schemas and mathematical conventions are in `docs/`.
+
+## Current limitations
+
+v0.1.0 is an infrastructure MVP, not evidence of quantum advantage. Area and delay coefficients are deterministic analytical proxies, not physical post-layout PPA. The core gate uses an ideal Qiskit statevector for the six-variable smoke formulation. Large benchmark instances are generated and solved in decoded classical design space; they are not automatically sent to statevector simulation. Formal Yosys equivalence and QPU execution are optional and are not claimed when unavailable.

@@ -1,0 +1,35 @@
+{
+  "architectures": [
+    "rca",
+    "cla",
+    "csla"
+  ],
+  "encoding": "one_hot_per_block",
+  "num_blocks": 8,
+  "variable_ordering": [
+    "x_b0_rca",
+    "x_b0_cla",
+    "x_b0_csla",
+    "x_b1_rca",
+    "x_b1_cla",
+    "x_b1_csla",
+    "x_b2_rca",
+    "x_b2_cla",
+    "x_b2_csla",
+    "x_b3_rca",
+    "x_b3_cla",
+    "x_b3_csla",
+    "x_b4_rca",
+    "x_b4_cla",
+    "x_b4_csla",
+    "x_b5_rca",
+    "x_b5_cla",
+    "x_b5_csla",
+    "x_b6_rca",
+    "x_b6_cla",
+    "x_b6_csla",
+    "x_b7_rca",
+    "x_b7_cla",
+    "x_b7_csla"
+  ]
+}

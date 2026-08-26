@@ -1,0 +1,13 @@
+{
+  "bit_width": 16,
+  "block_layout": [
+    4,
+    4,
+    4,
+    4
+  ],
+  "num_quadratic_terms": 12,
+  "num_qubo_variables": 12,
+  "problem_id": "adder_block_select_n16_b4_seed0003",
+  "status": "draft"
+}

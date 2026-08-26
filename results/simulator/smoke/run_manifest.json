@@ -1,0 +1,15 @@
+{
+  "benchmark_content_hash": "d7a255aed96d9dc229299513013a6e7f24e24e2d9043ee10a858653eb688995c",
+  "problem_id": "adder_block_select_n4_b2_seed0001",
+  "protocol": {
+    "classical_optimizer_seed": 2026102,
+    "depth_p": 1,
+    "max_iterations": 30,
+    "mode": "statevector",
+    "optimizer": "COBYLA",
+    "qaoa_parameter_initialization_seed": 2026101,
+    "restarts": 1,
+    "shot_sampling_seed": 2026103,
+    "shots": 1024
+  }
+}

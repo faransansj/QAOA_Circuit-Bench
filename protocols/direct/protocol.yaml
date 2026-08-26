@@ -1,0 +1,6 @@
+id: direct_v0.1
+status: implemented
+benchmark_version: 0.1.0
+methods: [exact-design-space, local-search, qaoa]
+qaoa_config: configs/qaoa_ideal_smoke.yaml
+primary_metrics: [feasibility_probability, optimal_design_probability, normalized_regret]

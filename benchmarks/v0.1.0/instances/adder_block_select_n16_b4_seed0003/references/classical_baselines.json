@@ -1,0 +1,9 @@
+{
+  "local_search": {
+    "bitstring": "100010100010",
+    "energy": 0.9250000000000007,
+    "evaluations": 486,
+    "seed": 2026102,
+    "status": "best_known"
+  }
+}

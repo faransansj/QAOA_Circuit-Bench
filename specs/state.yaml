@@ -1,0 +1,12 @@
+workflow_mode: solo-git
+project: qaoa-circuit-opt
+phase: verify
+active_epic: infrastructure-mvp-v0.1.0
+active_story: end-to-end-benchmark
+status: complete
+handoff: Review the verified uncommitted v0.1.0 infrastructure MVP; do not modify the frozen benchmark.
+active_decisions:
+  - Application problems remain independent from QUBO and Ising artifacts.
+  - Qiskit imports are isolated below qaoa/adapters/qiskit.
+  - Missing synthesis tools are recorded as unavailable.
+  - Frozen benchmark results remain outside benchmarks/.

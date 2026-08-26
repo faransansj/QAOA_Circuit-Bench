@@ -1,0 +1,42 @@
+{
+  "content_hash": "d7a255aed96d9dc229299513013a6e7f24e24e2d9043ee10a858653eb688995c",
+  "gates": [
+    {
+      "detail": "manifest and 4 instance/QUBO/Ising/reference schemas valid",
+      "gate": "A_schema",
+      "status": "passed"
+    },
+    {
+      "detail": "canonical content hash d7a255aed96d9dc229299513013a6e7f24e24e2d9043ee10a858653eb688995c; independent regeneration is enforced by generate and freeze",
+      "gate": "B_determinism",
+      "status": "passed"
+    },
+    {
+      "detail": "generated interfaces and Python arithmetic oracle records passed",
+      "gate": "C_circuit",
+      "status": "passed"
+    },
+    {
+      "detail": "QUBO structure/decoder valid; 3 penalties exhaustively checked",
+      "gate": "D_qubo",
+      "status": "passed"
+    },
+    {
+      "detail": "QUBO/Ising energy equality exhaustive for 3 small instances",
+      "gate": "E_qubo_ising",
+      "status": "passed"
+    },
+    {
+      "detail": "exact feasible references valid; 3 cross-checked by raw QUBO enumeration",
+      "gate": "F_reference",
+      "status": "passed"
+    },
+    {
+      "detail": "benchmark/results separation, local paths, and credential scan passed",
+      "gate": "G_layout",
+      "status": "passed"
+    }
+  ],
+  "mandatory_gates_passed": true,
+  "status": "passed"
+}

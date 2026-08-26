@@ -1,0 +1,5 @@
+exact_design_space_max_candidates: 1000000
+raw_qubo_max_variables: 24
+local_search:
+  restarts: 16
+  seed: 2026102

@@ -1,0 +1,32 @@
+{
+  "architectures": [
+    "rca",
+    "cla",
+    "csla"
+  ],
+  "metric_source": "analytical_proxy",
+  "metrics": [
+    {
+      "architecture": "rca",
+      "area": 4.0,
+      "delay": 4.0,
+      "metric_source": "analytical_proxy",
+      "width": 4
+    },
+    {
+      "architecture": "cla",
+      "area": 4.8,
+      "delay": 2.0,
+      "metric_source": "analytical_proxy",
+      "width": 4
+    },
+    {
+      "architecture": "csla",
+      "area": 6.4,
+      "delay": 3.0,
+      "metric_source": "analytical_proxy",
+      "width": 4
+    }
+  ],
+  "transitions": {}
+}

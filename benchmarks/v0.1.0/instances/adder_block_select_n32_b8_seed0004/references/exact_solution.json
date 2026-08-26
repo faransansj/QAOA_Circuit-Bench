@@ -1,0 +1,31 @@
+{
+  "formulation_id": "qubo_v1",
+  "ground_state_degeneracy": 1,
+  "num_feasible_designs": 6561,
+  "optimal_application_cost": 0.85,
+  "optimal_designs": [
+    {
+      "application_cost": 0.85,
+      "assignment": {
+        "0": "cla",
+        "1": "cla",
+        "2": "cla",
+        "3": "cla",
+        "4": "cla",
+        "5": "cla",
+        "6": "cla",
+        "7": "cla"
+      },
+      "qubo_energy": 0.8499999999999943,
+      "raw_area": 38.4,
+      "raw_delay": 16.0
+    }
+  ],
+  "optimal_qubo_energy": 0.8499999999999943,
+  "problem_id": "adder_block_select_n32_b8_seed0004",
+  "proof": "complete enumeration of 6561 feasible decoded designs",
+  "schema_version": "1.0",
+  "solver": "exact-design-space",
+  "solver_runtime_seconds": 0.16546666599970195,
+  "status": "proven_optimal"
+}

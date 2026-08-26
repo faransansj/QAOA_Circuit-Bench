@@ -1,0 +1,5 @@
+id: scaling_v0.1
+status: protocol_only
+implemented: false
+axes: [bit_width, qubo_variables, quadratic_terms, density, depth_p, shots]
+result_root: results/simulator/scaling

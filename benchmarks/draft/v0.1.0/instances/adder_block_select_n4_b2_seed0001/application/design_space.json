@@ -1,0 +1,9 @@
+{
+  "architectures": [
+    "rca",
+    "cla",
+    "csla"
+  ],
+  "num_blocks": 2,
+  "num_designs": 9
+}

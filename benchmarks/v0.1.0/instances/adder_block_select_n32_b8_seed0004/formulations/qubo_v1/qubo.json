@@ -1,0 +1,311 @@
+{
+  "formulation_id": "qubo_v1",
+  "linear": {
+    "0": -5.925000002,
+    "1": -5.943750002,
+    "10": -5.943750002,
+    "11": -5.903125002,
+    "12": -5.925000002,
+    "13": -5.943750002,
+    "14": -5.903125002,
+    "15": -5.925000002,
+    "16": -5.943750002,
+    "17": -5.903125002,
+    "18": -5.925000002,
+    "19": -5.943750002,
+    "2": -5.903125002,
+    "20": -5.903125002,
+    "21": -5.925000002,
+    "22": -5.943750002,
+    "23": -5.903125002,
+    "3": -5.925000002,
+    "4": -5.943750002,
+    "5": -5.903125002,
+    "6": -5.925000002,
+    "7": -5.943750002,
+    "8": -5.903125002,
+    "9": -5.925000002
+  },
+  "metadata": {
+    "num_auxiliary_variables": 0,
+    "num_design_variables": 24,
+    "num_total_variables": 24,
+    "objective_range": 3.025,
+    "penalty": 6.050000002,
+    "penalty_strategy": "objective_range",
+    "safety_factor": 2.0,
+    "scaling_factor": 1.0
+  },
+  "offset": 48.40000001599999,
+  "problem_id": "adder_block_select_n32_b8_seed0004",
+  "quadratic": [
+    {
+      "i": 0,
+      "j": 1,
+      "value": 12.100000004
+    },
+    {
+      "i": 0,
+      "j": 2,
+      "value": 12.100000004
+    },
+    {
+      "i": 1,
+      "j": 2,
+      "value": 12.100000004
+    },
+    {
+      "i": 3,
+      "j": 4,
+      "value": 12.100000004
+    },
+    {
+      "i": 3,
+      "j": 5,
+      "value": 12.100000004
+    },
+    {
+      "i": 4,
+      "j": 5,
+      "value": 12.100000004
+    },
+    {
+      "i": 6,
+      "j": 7,
+      "value": 12.100000004
+    },
+    {
+      "i": 6,
+      "j": 8,
+      "value": 12.100000004
+    },
+    {
+      "i": 7,
+      "j": 8,
+      "value": 12.100000004
+    },
+    {
+      "i": 9,
+      "j": 10,
+      "value": 12.100000004
+    },
+    {
+      "i": 9,
+      "j": 11,
+      "value": 12.100000004
+    },
+    {
+      "i": 10,
+      "j": 11,
+      "value": 12.100000004
+    },
+    {
+      "i": 12,
+      "j": 13,
+      "value": 12.100000004
+    },
+    {
+      "i": 12,
+      "j": 14,
+      "value": 12.100000004
+    },
+    {
+      "i": 13,
+      "j": 14,
+      "value": 12.100000004
+    },
+    {
+      "i": 15,
+      "j": 16,
+      "value": 12.100000004
+    },
+    {
+      "i": 15,
+      "j": 17,
+      "value": 12.100000004
+    },
+    {
+      "i": 16,
+      "j": 17,
+      "value": 12.100000004
+    },
+    {
+      "i": 18,
+      "j": 19,
+      "value": 12.100000004
+    },
+    {
+      "i": 18,
+      "j": 20,
+      "value": 12.100000004
+    },
+    {
+      "i": 19,
+      "j": 20,
+      "value": 12.100000004
+    },
+    {
+      "i": 21,
+      "j": 22,
+      "value": 12.100000004
+    },
+    {
+      "i": 21,
+      "j": 23,
+      "value": 12.100000004
+    },
+    {
+      "i": 22,
+      "j": 23,
+      "value": 12.100000004
+    }
+  ],
+  "schema_version": "1.0",
+  "sense": "minimize",
+  "variables": [
+    {
+      "index": 0,
+      "name": "x_b0_rca",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 1,
+      "name": "x_b0_cla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 2,
+      "name": "x_b0_csla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 3,
+      "name": "x_b1_rca",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 4,
+      "name": "x_b1_cla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 5,
+      "name": "x_b1_csla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 6,
+      "name": "x_b2_rca",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 7,
+      "name": "x_b2_cla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 8,
+      "name": "x_b2_csla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 9,
+      "name": "x_b3_rca",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 10,
+      "name": "x_b3_cla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 11,
+      "name": "x_b3_csla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 12,
+      "name": "x_b4_rca",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 13,
+      "name": "x_b4_cla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 14,
+      "name": "x_b4_csla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 15,
+      "name": "x_b5_rca",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 16,
+      "name": "x_b5_cla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 17,
+      "name": "x_b5_csla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 18,
+      "name": "x_b6_rca",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 19,
+      "name": "x_b6_cla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 20,
+      "name": "x_b6_csla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 21,
+      "name": "x_b7_rca",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 22,
+      "name": "x_b7_cla",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 23,
+      "name": "x_b7_csla",
+      "role": "design",
+      "type": "binary"
+    }
+  ]
+}

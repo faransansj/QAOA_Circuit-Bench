@@ -1,0 +1,12 @@
+{
+  "bit_generator": "PCG64DXSM",
+  "candidate_generation": 2026002,
+  "classical_optimizer": 2026102,
+  "instance_generation": 2026001,
+  "noise_simulation": 2026104,
+  "qaoa_parameter_initialization": 2026101,
+  "rng_library": "numpy",
+  "shot_sampling": 2026103,
+  "split_assignment": 2026003,
+  "transpilation": 2026105
+}

@@ -1,0 +1,12 @@
+project: qaoa-circuit-opt
+version: 0.1.0
+in_scope:
+  - unsigned adder circuit generation for RCA, CLA, CSLA, and mixed blocks
+  - block architecture selection application problem
+  - QUBO and Ising formulations
+  - exact, heuristic, and ideal QAOA execution
+  - dataset validation and freeze
+out_of_scope:
+  - claims of quantum advantage
+  - physical post-layout PPA
+  - mandatory QPU or synthesis-tool execution

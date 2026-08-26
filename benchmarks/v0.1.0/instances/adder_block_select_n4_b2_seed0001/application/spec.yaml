@@ -1,0 +1,14 @@
+problem_id: adder_block_select_n4_b2_seed0001
+domain: classical_combinational
+function: unsigned_adder
+optimization_task: block_architecture_selection
+bit_width: 4
+carry_in: true
+blocks:
+- index: 0
+  lsb: 0
+  msb: 1
+- index: 1
+  lsb: 2
+  msb: 3
+baseline_architecture: rca

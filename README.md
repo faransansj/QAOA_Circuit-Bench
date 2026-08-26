@@ -26,7 +26,7 @@ uv sync --all-extras
 uv run qcb doctor
 ```
 
-Yosys, ABC, Aer, and IBM credentials are optional capabilities. Missing tools are reported as `unavailable`, never replaced with fabricated data.
+Yosys, ABC, Aer, IBM Runtime, and IBM credentials are optional capabilities. Missing tools are reported as `unavailable`, never replaced with fabricated data.
 
 ## Five-minute quick start
 
@@ -49,6 +49,10 @@ uv run qcb freeze benchmarks/draft/v0.1.0 \
 
 Generation performs an independent seeded regeneration and compares canonical content hashes. Freeze fails unless mandatory gates pass, writes SHA-256 checksums, and refuses to overwrite an existing semantic version.
 
+## IBM QPU path
+
+`qcb run-qpu` loads fixed parameters from a verified ideal simulator result. Use `--transpile-only` for a no-submission preflight; real submission additionally requires `--confirm-hardware`. Raw Qiskit counts and canonical variable-order counts are both preserved under `results/hardware/`. See [`docs/HARDWARE_EXECUTION.md`](docs/HARDWARE_EXECUTION.md) and the first [IBM QPU smoke report](docs/HARDWARE_SMOKE_20260826.md).
+
 ## Development
 
 ```bash
@@ -62,6 +66,8 @@ make validate
 
 Direct, scaling, and future hybrid protocol notes are in `experiments/` and `protocols/`. Detailed schemas and mathematical conventions are in `docs/`.
 
+Development-only agent and lifecycle files (`CLAUDE.md`, `CONVENTIONS.md`, `specs/`, and `.github/`) remain in the repository but are excluded from source distributions and GitHub source archives.
+
 ## Current limitations
 
-v0.1.0 is an infrastructure MVP, not evidence of quantum advantage. Area and delay coefficients are deterministic analytical proxies, not physical post-layout PPA. The core gate uses an ideal Qiskit statevector for the six-variable smoke formulation. Large benchmark instances are generated and solved in decoded classical design space; they are not automatically sent to statevector simulation. Formal Yosys equivalence and QPU execution are optional and are not claimed when unavailable.
+v0.1.0 is an infrastructure MVP, not evidence of quantum advantage. Area and delay coefficients are deterministic analytical proxies, not physical post-layout PPA. The core gate uses an ideal Qiskit statevector for the six-variable smoke formulation. Large benchmark instances are generated and solved in decoded classical design space; they are not automatically sent to statevector or QPU execution. IBM QPU execution remains optional and is never claimed unless a real hardware artifact exists.

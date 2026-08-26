@@ -1,12 +1,16 @@
 """qcb command-line interface."""
 
 import importlib.metadata
+import json
 import tempfile
+from dataclasses import asdict, dataclass
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Annotated
 
 import typer
 import yaml
+from pydantic import BaseModel
 from rich.console import Console
 
 from qaoa_circuit_bench.dataset.checksums import content_hash, verify_checksums
@@ -20,13 +24,23 @@ from qaoa_circuit_bench.dataset.loader import (
 )
 from qaoa_circuit_bench.dataset.validator import validate_benchmark
 from qaoa_circuit_bench.evaluation.metrics import evaluate_result
+from qaoa_circuit_bench.problems.block_architecture_selection import (
+    BlockArchitectureProblem,
+)
 from qaoa_circuit_bench.qaoa.config import QaoaConfig
 from qaoa_circuit_bench.qaoa.engine import run_qaoa
+from qaoa_circuit_bench.qaoa.hardware import (
+    evaluate_hardware_counts,
+    normalize_qiskit_counts,
+)
 from qaoa_circuit_bench.schema.benchmark import BenchmarkManifest
+from qaoa_circuit_bench.schema.hardware import HardwareQaoaRunResult
 from qaoa_circuit_bench.schema.ising import IsingArtifact
+from qaoa_circuit_bench.schema.qubo import QuboArtifact
 from qaoa_circuit_bench.schema.result import QaoaRunResult
 from qaoa_circuit_bench.solvers.exact_design_space import solve_design_space
-from qaoa_circuit_bench.utils.canonical_json import canonical_dumps, write_json
+from qaoa_circuit_bench.utils.canonical_json import canonical_bytes, canonical_dumps, write_json
+from qaoa_circuit_bench.utils.hashing import sha256_bytes, sha256_file
 from qaoa_circuit_bench.utils.provenance import (
     git_commit,
     git_dirty,
@@ -51,6 +65,85 @@ def _package_status(distribution: str) -> dict[str, str]:
         return {"status": "unavailable", "reason": f"{distribution} package not installed"}
 
 
+@dataclass(frozen=True)
+class _VerifiedQpuInputs:
+    problem: BlockArchitectureProblem
+    qubo: QuboArtifact
+    ising: IsingArtifact
+    simulator_result: QaoaRunResult
+    benchmark_digest: str
+    simulator_result_sha256: str
+
+
+def _artifact_sha256(artifact: BaseModel) -> str:
+    return sha256_bytes(canonical_bytes(artifact.model_dump(mode="json")))
+
+
+def _load_verified_qpu_inputs(benchmark: Path, result_path: Path) -> _VerifiedQpuInputs:
+    manifest = BenchmarkManifest.model_validate_json(
+        (benchmark / "benchmark_manifest.json").read_text(encoding="utf-8")
+    )
+    if manifest.status != "frozen":
+        raise typer.BadParameter("QPU execution requires a frozen benchmark")
+    checksum_failures = verify_checksums(benchmark)
+    if checksum_failures:
+        raise typer.BadParameter(f"frozen benchmark checksum failure: {checksum_failures[0]}")
+    validation = json.loads((benchmark / "validation_summary.json").read_text(encoding="utf-8"))
+    if not validation.get("mandatory_gates_passed"):
+        raise typer.BadParameter("frozen benchmark validation gates did not pass")
+    benchmark_digest = content_hash(benchmark)
+    if validation.get("content_hash") != benchmark_digest:
+        raise typer.BadParameter("frozen benchmark digest does not match validation summary")
+
+    simulator = QaoaRunResult.model_validate_json(result_path.read_text(encoding="utf-8"))
+    if simulator.engine != "qiskit-statevector" or simulator.mode != "statevector":
+        raise typer.BadParameter("--result must come from ideal statevector optimization")
+    if len(simulator.optimal_parameters) != 2 * simulator.depth_p:
+        raise typer.BadParameter("simulator result has invalid optimal_parameters")
+    source_manifest_path = result_path.parent / "run_manifest.json"
+    if not source_manifest_path.is_file():
+        raise typer.BadParameter("simulator run_manifest.json is missing")
+    source = json.loads(source_manifest_path.read_text(encoding="utf-8"))
+    simulator_result_sha256 = sha256_file(result_path)
+    if source.get("qaoa_result_sha256") != simulator_result_sha256:
+        raise typer.BadParameter("simulator result checksum does not match run manifest")
+    if source.get("benchmark_content_hash") != benchmark_digest:
+        raise typer.BadParameter(
+            "simulator parameters were not produced from this frozen benchmark"
+        )
+
+    matches = [path for path in instance_paths(benchmark) if path.name == simulator.problem_id]
+    if len(matches) != 1:
+        raise typer.BadParameter("simulator problem_id is absent or ambiguous in benchmark")
+    instance = matches[0]
+    problem = load_problem(instance)
+    qubo = load_qubo(instance)
+    ising = IsingArtifact.model_validate_json(
+        (instance / "formulations/qubo_v1/ising.json").read_text(encoding="utf-8")
+    )
+    qubo_sha256 = _artifact_sha256(qubo)
+    ising_sha256 = _artifact_sha256(ising)
+    if not (
+        simulator.formulation_id
+        == qubo.formulation_id
+        == ising.formulation_id
+        == source.get("formulation_id")
+        and simulator.problem_id == qubo.problem_id == ising.problem_id
+        and source.get("problem_id") == simulator.problem_id
+        and source.get("qubo_sha256") == qubo_sha256 == ising.source_qubo_sha256
+        and source.get("ising_sha256") == ising_sha256
+    ):
+        raise typer.BadParameter("simulator/QUBO/Ising identity verification failed")
+    return _VerifiedQpuInputs(
+        problem=problem,
+        qubo=qubo,
+        ising=ising,
+        simulator_result=simulator,
+        benchmark_digest=benchmark_digest,
+        simulator_result_sha256=simulator_result_sha256,
+    )
+
+
 @app.command()
 def doctor() -> None:
     """Report runtime, dependencies, optional tools, and Git provenance."""
@@ -59,7 +152,14 @@ def doctor() -> None:
         "platform": platform_info(),
         "dependencies": {
             name: _package_status(name)
-            for name in ("numpy", "scipy", "pydantic", "qiskit", "qiskit-aer")
+            for name in (
+                "numpy",
+                "scipy",
+                "pydantic",
+                "qiskit",
+                "qiskit-aer",
+                "qiskit-ibm-runtime",
+            )
         },
         "external_tools": tool_availability(),
         "git": {"commit": git_commit(), "dirty": git_dirty()},
@@ -151,12 +251,118 @@ def run_qaoa_command(
         {
             "benchmark_content_hash": content_hash(benchmark),
             "problem_id": problem.spec.problem_id,
+            "formulation_id": qubo.formulation_id,
+            "qubo_sha256": sha256_bytes(canonical_bytes(qubo.model_dump(mode="json"))),
+            "ising_sha256": sha256_bytes(canonical_bytes(ising.model_dump(mode="json"))),
+            "qaoa_result_sha256": sha256_file(output / "qaoa_result.json"),
             "protocol": config.model_dump(mode="json"),
         },
     )
     console.print(
         f"QAOA result: {output / 'qaoa_result.json'}; expectation {result.best_expectation}"
     )
+
+
+@app.command("run-qpu")
+def run_qpu_command(
+    benchmark: Annotated[Path, typer.Option("--benchmark", exists=True, file_okay=False)],
+    result_path: Annotated[Path, typer.Option("--result", exists=True, dir_okay=False)],
+    backend_name: Annotated[str, typer.Option("--backend")],
+    output: Annotated[Path, typer.Option("--output")],
+    shots: Annotated[int, typer.Option("--shots", min=1)] = 4096,
+    optimization_level: Annotated[int, typer.Option("--optimization-level", min=0, max=3)] = 1,
+    transpiler_seed: Annotated[int, typer.Option("--transpiler-seed")] = 0,
+    transpile_only: Annotated[bool, typer.Option("--transpile-only")] = False,
+    confirm_hardware: Annotated[bool, typer.Option("--confirm-hardware")] = False,
+) -> None:
+    """Bind frozen simulator parameters, transpile, and optionally sample an IBM QPU."""
+    _require_under(benchmark, "benchmarks")
+    _require_under(result_path, "results/simulator")
+    _require_under(output, "results/hardware")
+    if output.exists() and any(output.iterdir()):
+        raise typer.BadParameter(f"result output is not empty: {output}")
+    if not transpile_only and not confirm_hardware:
+        raise typer.BadParameter("QPU submission requires --confirm-hardware")
+
+    verified = _load_verified_qpu_inputs(benchmark, result_path)
+    from qaoa_circuit_bench.qaoa.adapters.qiskit.runtime import (
+        load_ibm_backend,
+        prepare_hardware_circuit,
+        run_sampler,
+    )
+
+    backend = load_ibm_backend(backend_name)
+    prepared = prepare_hardware_circuit(
+        verified.ising,
+        verified.simulator_result.depth_p,
+        verified.simulator_result.optimal_parameters,
+        backend,
+        optimization_level=optimization_level,
+        transpiler_seed=transpiler_seed,
+    )
+    portable_result_path = result_path.resolve().relative_to(Path.cwd().resolve()).as_posix()
+    preview = {
+        "benchmark_digest": verified.benchmark_digest,
+        "simulator_result_path": portable_result_path,
+        "simulator_result_sha256": verified.simulator_result_sha256,
+        "depth_p": verified.simulator_result.depth_p,
+        "parameters": verified.simulator_result.optimal_parameters,
+        "shots": shots,
+        "transpilation": prepared.metadata.model_dump(mode="json"),
+    }
+    output.mkdir(parents=True, exist_ok=True)
+    write_json(output / "transpilation.json", preview)
+    console.print_json(canonical_dumps(preview))
+    if transpile_only:
+        console.print(f"transpile-only preview: {output / 'transpilation.json'}; no job submitted")
+        return
+
+    job_id, raw_counts, wall_clock_seconds, qpu_seconds = run_sampler(prepared, backend, shots)
+    write_json(
+        output / "counts.json",
+        {
+            "raw_qiskit_counts": raw_counts,
+            "canonical_counts": None,
+            "ordering": "normalization pending",
+        },
+    )
+    counts = normalize_qiskit_counts(raw_counts, len(verified.qubo.variables))
+    write_json(
+        output / "counts.json",
+        {
+            "raw_qiskit_counts": raw_counts,
+            "canonical_counts": counts,
+            "ordering": "Qiskit c[n-1]..c[0] reversed to canonical x[0]..x[n-1]",
+        },
+    )
+    evaluation = evaluate_hardware_counts(verified.problem, verified.qubo, counts)
+    hardware_result = HardwareQaoaRunResult(
+        problem_id=verified.qubo.problem_id,
+        formulation_id=verified.qubo.formulation_id,
+        benchmark_digest=verified.benchmark_digest,
+        simulator_result_path=portable_result_path,
+        simulator_result_sha256=verified.simulator_result_sha256,
+        backend_name=prepared.metadata.backend_name,
+        backend_num_qubits=prepared.metadata.backend_num_qubits,
+        depth_p=verified.simulator_result.depth_p,
+        parameters=verified.simulator_result.optimal_parameters,
+        shots=shots,
+        job_id=job_id,
+        transpilation=prepared.metadata,
+        raw_counts=raw_counts,
+        counts=counts,
+        wall_clock_seconds=wall_clock_seconds,
+        qpu_execution_seconds=qpu_seconds,
+        created_at_utc=datetime.now(UTC).isoformat(),
+        qiskit_version=importlib.metadata.version("qiskit"),
+        qiskit_ibm_runtime_version=importlib.metadata.version("qiskit-ibm-runtime"),
+        git_commit=git_commit(),
+        git_dirty=git_dirty(),
+        **asdict(evaluation),
+    )
+    write_json(output / "run.json", hardware_result.model_dump(mode="json"))
+    write_json(output / "evaluation.json", asdict(evaluation))
+    console.print(f"IBM Runtime job {job_id}; hardware result: {output / 'run.json'}")
 
 
 @app.command()

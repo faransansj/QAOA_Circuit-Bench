@@ -15,7 +15,11 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-quantum = ["qiskit>=1.2", "qiskit-aer>=0.15"]
+quantum = [
+    "qiskit>=1.2",
+    "qiskit-aer>=0.15",
+    "qiskit-ibm-runtime>=0.43",
+]
 synthesis = []
 dev = [
     "pytest>=8.0",

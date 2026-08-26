@@ -26,17 +26,22 @@ def build_parameterized_circuit(ising: IsingArtifact, depth_p: int) -> QuantumCi
     return circuit
 
 
+def bind_qaoa_parameters(
+    circuit: QuantumCircuit, depth_p: int, parameters: Sequence[float]
+) -> QuantumCircuit:
+    """Bind gamma_0, beta_0, gamma_1, beta_1, ... without SDK ordering drift."""
+    if len(parameters) != 2 * depth_p:
+        raise ValueError(f"expected {2 * depth_p} QAOA parameters, got {len(parameters)}")
+    by_name = {parameter.name: parameter for parameter in circuit.parameters}
+    ordered = [by_name[f"{kind}_{layer}"] for layer in range(depth_p) for kind in ("gamma", "beta")]
+    return circuit.assign_parameters(dict(zip(ordered, parameters, strict=True)))
+
+
 def statevector_probabilities(
     ising: IsingArtifact, depth_p: int, parameters: Sequence[float]
 ) -> dict[str, float]:
-    circuit = build_parameterized_circuit(ising, depth_p)
-    ordered = []
-    for layer in range(depth_p):
-        gamma = next(item for item in circuit.parameters if item.name == f"gamma_{layer}")
-        beta = next(item for item in circuit.parameters if item.name == f"beta_{layer}")
-        ordered.extend([gamma, beta])
-    bound = circuit.assign_parameters(dict(zip(ordered, parameters, strict=True)))
-    probabilities = Statevector.from_instruction(bound).probabilities()
+    circuit = bind_qaoa_parameters(build_parameterized_circuit(ising, depth_p), depth_p, parameters)
+    probabilities = Statevector.from_instruction(circuit).probabilities()
     size = len(ising.variable_ordering)
     return {
         f"{basis:0{size}b}"[::-1]: float(probability)

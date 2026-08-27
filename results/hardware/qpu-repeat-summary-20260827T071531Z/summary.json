@@ -1,0 +1,111 @@
+{
+  "backend_name": "ibm_pittsburgh",
+  "benchmark_digest": "4e696a2c6bb26e83519fa6d59f5634601c80f4aa4a04a9ebce58ad8be4252993",
+  "best_feasible_application_cost": {
+    "maximum": 0.975,
+    "mean": 0.975,
+    "minimum": 0.975,
+    "sample_stddev": 0.0,
+    "values": [
+      0.975,
+      0.975,
+      0.975
+    ]
+  },
+  "clean_git_runs": 2,
+  "depth_p": 1,
+  "feasible_probability": {
+    "maximum": 0.3916015625,
+    "mean": 0.3812662760416667,
+    "minimum": 0.3759765625,
+    "sample_stddev": 0.008951452998985702,
+    "values": [
+      0.3759765625,
+      0.376220703125,
+      0.3916015625
+    ]
+  },
+  "formulation_id": "qubo_v1",
+  "job_ids": [
+    "da76cke0ukec7382sl40",
+    "da7u9bm0ukec7383ok9g",
+    "da7u9jc6l22c73do261g"
+  ],
+  "mean_readout_error": {
+    "maximum": 0.0027262369791666665,
+    "mean": 0.0026041666666666665,
+    "minimum": 0.0023600260416666665,
+    "sample_stddev": 0.0002114319833458102,
+    "values": [
+      0.0023600260416666665,
+      0.0027262369791666665,
+      0.0027262369791666665
+    ]
+  },
+  "mean_sampled_qubo_energy": {
+    "maximum": 6.313650514335937,
+    "mean": 6.249627687169759,
+    "minimum": 6.183636476210937,
+    "sample_stddev": 0.06502936589309942,
+    "values": [
+      6.251596070962402,
+      6.313650514335937,
+      6.183636476210937
+    ]
+  },
+  "mean_two_qubit_gate_error": {
+    "maximum": 0.001114869170097274,
+    "mean": 0.0011129777831254857,
+    "minimum": 0.001109195009181909,
+    "sample_stddev": 3.275978331911246e-06,
+    "values": [
+      0.001109195009181909,
+      0.001114869170097274,
+      0.001114869170097274
+    ]
+  },
+  "optimization_level": 1,
+  "parameters": [
+    -1.0093323978847741,
+    0.3722837824379105
+  ],
+  "problem_id": "adder_block_select_n4_b2_seed0001",
+  "run_count": 3,
+  "run_digests": [
+    "c11220e19f9538fa362b1a94d414d97345453781185f2023bb22741d7066443e",
+    "7f90f80583cd9bf73231c1203acd4f1884b0a5ccaf93a09fa6162dbb91e9ad72",
+    "10c701ff0a0dd3aea44b6aa08723cbd5a633e3ced2fbf7b5b1029057f907d9a3"
+  ],
+  "run_paths": [
+    "results/hardware/qpu-smoke-20260826T035950Z",
+    "results/hardware/qpu-repeat-2-20260827T071531Z",
+    "results/hardware/qpu-repeat-3-20260827T071531Z"
+  ],
+  "runs_with_feasible_solution": 3,
+  "schema_version": "1.0",
+  "shots": 4096,
+  "simulator_result_sha256": "ad450da2d1e9b2bf1d064933c16d60cfddd859fe6664ca67102b40569deaaca9",
+  "transpiled_depth": {
+    "maximum": 43.0,
+    "mean": 43.0,
+    "minimum": 43.0,
+    "sample_stddev": 0.0,
+    "values": [
+      43.0,
+      43.0,
+      43.0
+    ]
+  },
+  "transpiler_seed": 0,
+  "two_qubit_gate_count": {
+    "maximum": 18.0,
+    "mean": 18.0,
+    "minimum": 18.0,
+    "sample_stddev": 0.0,
+    "values": [
+      18.0,
+      18.0,
+      18.0
+    ]
+  }
+}

@@ -37,11 +37,17 @@ def bind_qaoa_parameters(
     return circuit.assign_parameters(dict(zip(ordered, parameters, strict=True)))
 
 
+def statevector_probability_array(
+    ising: IsingArtifact, depth_p: int, parameters: Sequence[float]
+) -> np.ndarray:
+    circuit = bind_qaoa_parameters(build_parameterized_circuit(ising, depth_p), depth_p, parameters)
+    return np.asarray(Statevector.from_instruction(circuit).probabilities())
+
+
 def statevector_probabilities(
     ising: IsingArtifact, depth_p: int, parameters: Sequence[float]
 ) -> dict[str, float]:
-    circuit = bind_qaoa_parameters(build_parameterized_circuit(ising, depth_p), depth_p, parameters)
-    probabilities = Statevector.from_instruction(circuit).probabilities()
+    probabilities = statevector_probability_array(ising, depth_p, parameters)
     size = len(ising.variable_ordering)
     return {
         f"{basis:0{size}b}"[::-1]: float(probability)

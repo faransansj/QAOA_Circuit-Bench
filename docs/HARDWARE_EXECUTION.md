@@ -91,6 +91,30 @@ uv run qcb run-qpu \
 
 After review and explicit approval, use a separate output directory and add `--confirm-hardware` instead of `--transpile-only`.
 
+## 24Q scaling point
+
+The 24Q point uses `adder_block_select_n32_b8_seed0004`. Its exact statevector optimizer omits only the exponential final probability table; it retains the fixed-depth circuit, expectation, optimizer budget, and parameters.
+
+```bash
+uv run qcb run-qaoa \
+  --benchmark benchmarks/v0.1.0 \
+  --protocol configs/qaoa_24q_p1.yaml \
+  --problem-id adder_block_select_n32_b8_seed0004 \
+  --output results/hardware/scaling_v1/024q/simulator
+
+uv run qcb run-qpu \
+  --benchmark benchmarks/v0.1.0 \
+  --result results/hardware/scaling_v1/024q/simulator/qaoa_result.json \
+  --backend ibm_pittsburgh \
+  --shots 4096 \
+  --optimization-level 1 \
+  --transpiler-seed 0 \
+  --output results/hardware/scaling_v1/024q/preview \
+  --transpile-only
+```
+
+The recorded 24Q preflight has depth 45 and 72 two-qubit gates. Hardware output remains `results/hardware/scaling_v1/024q/run_001/` and requires separate approval.
+
 ## Repeat summaries
 
 Use `protocols/hardware/repeat_v0.1.yaml` before spending additional QPU time. After each separately approved run, aggregate only runs with identical benchmark, simulator source, backend, parameters, shots, and transpiler settings:

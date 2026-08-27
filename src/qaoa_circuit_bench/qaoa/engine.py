@@ -10,7 +10,10 @@ from qaoa_circuit_bench.problems.block_architecture_selection import (
     BlockArchitectureProblem,
 )
 from qaoa_circuit_bench.problems.decoder import decode_bitstring, is_one_hot
-from qaoa_circuit_bench.qaoa.adapters.qiskit.circuit import statevector_probabilities
+from qaoa_circuit_bench.qaoa.adapters.qiskit.circuit import (
+    statevector_probabilities,
+    statevector_probability_array,
+)
 from qaoa_circuit_bench.qaoa.config import QaoaConfig
 from qaoa_circuit_bench.schema.ising import IsingArtifact
 from qaoa_circuit_bench.schema.qubo import QuboArtifact
@@ -29,6 +32,16 @@ def expectation(qubo: QuboArtifact, probabilities: dict[str, float]) -> float:
     )
 
 
+def _dense_qubo_energies(qubo: QuboArtifact) -> np.ndarray:
+    basis = np.arange(1 << len(qubo.variables), dtype=np.uint64)
+    energies = np.full(basis.size, qubo.offset, dtype=np.float64)
+    for raw_index, coefficient in qubo.linear.items():
+        energies += coefficient * ((basis >> int(raw_index)) & 1)
+    for term in qubo.quadratic:
+        energies += term.value * (((basis >> term.i) & 1) * ((basis >> term.j) & 1))
+    return energies
+
+
 def run_qaoa(
     problem: BlockArchitectureProblem,
     qubo: QuboArtifact,
@@ -44,13 +57,20 @@ def run_qaoa(
     best_parameters: list[float] = []
     evaluations = 0
     converged = False
+    if not config.persist_probabilities and config.mode != "statevector":
+        raise ValueError("probability persistence can only be disabled in statevector mode")
+    dense_energies = _dense_qubo_energies(qubo) if not config.persist_probabilities else None
 
     def objective(parameters: np.ndarray) -> float:
         nonlocal evaluations
-        probabilities = statevector_probabilities(
-            ising, config.depth_p, [float(value) for value in parameters]
-        )
+        bound_parameters = [float(value) for value in parameters]
         evaluations += 1
+        if dense_energies is not None:
+            probabilities_array = statevector_probability_array(
+                ising, config.depth_p, bound_parameters
+            )
+            return float(np.dot(probabilities_array, dense_energies))
+        probabilities = statevector_probabilities(ising, config.depth_p, bound_parameters)
         if config.mode == "statevector":
             return expectation(qubo, probabilities)
         bitstrings = list(probabilities)
@@ -75,7 +95,11 @@ def run_qaoa(
             best_parameters = [float(value) for value in result.x]
             converged = bool(result.success)
 
-    probabilities = statevector_probabilities(ising, config.depth_p, best_parameters)
+    probabilities = (
+        statevector_probabilities(ising, config.depth_p, best_parameters)
+        if config.persist_probabilities
+        else {}
+    )
     samples: list[SampleCount] = []
     total_shots: int | None = None
     if config.mode == "shot":

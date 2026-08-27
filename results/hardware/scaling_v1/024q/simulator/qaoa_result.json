@@ -1,0 +1,30 @@
+{
+  "best_expectation": 17.95230516981058,
+  "best_sampled_feasible_cost": null,
+  "converged": false,
+  "depth_p": 1,
+  "engine": "qiskit-statevector",
+  "formulation_id": "qubo_v1",
+  "mode": "statevector",
+  "num_optimizer_evaluations": 30,
+  "num_parameters": 2,
+  "num_restarts": 1,
+  "optimal_parameters": [
+    1.6255875124377057,
+    3.59608404785446
+  ],
+  "optimizer": "COBYLA",
+  "optimizer_maxiter": 30,
+  "probabilities": [],
+  "problem_id": "adder_block_select_n32_b8_seed0004",
+  "samples": [],
+  "schema_version": "1.0",
+  "seeds": {
+    "classical_optimizer": 2026102,
+    "qaoa_parameter_initialization": 2026101,
+    "shot_sampling": 2026103
+  },
+  "shots_per_evaluation": null,
+  "total_shots": null,
+  "wall_clock_seconds": 1460.3441967499966
+}

@@ -1,5 +1,7 @@
 import math
 
+import pytest
+
 from conftest import make_problem
 from qaoa_circuit_bench.formulations.qubo_builder import build_qubo
 from qaoa_circuit_bench.problems.decoder import is_one_hot
@@ -35,6 +37,17 @@ def test_parameter_count_qubits_expectation_and_seed_reproducibility():
     assert first.optimal_parameters == second.optimal_parameters
     assert first.best_expectation is not None and math.isfinite(first.best_expectation)
     QaoaRunResult.model_validate(first.model_dump())
+
+
+def test_statevector_can_omit_exponential_probability_payload():
+    problem = make_problem()
+    qubo = build_qubo(problem)
+    full = run_qaoa(problem, qubo, qubo.to_ising(), config())
+    compact_config = config().model_copy(update={"persist_probabilities": False})
+    compact = run_qaoa(problem, qubo, qubo.to_ising(), compact_config)
+    assert compact.probabilities == []
+    assert compact.best_expectation == pytest.approx(full.best_expectation)
+    assert compact.optimal_parameters == pytest.approx(full.optimal_parameters)
 
 
 def test_shot_result_counts_and_bitstrings_are_valid():

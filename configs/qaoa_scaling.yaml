@@ -1,6 +1,6 @@
 status: active
 scaling_sequence_qubits: [6, 12, 24, 48, 80, 109]
-implemented_through_qubits: 12
+implemented_through_qubits: 24
 depth_p: [1]
 shots: [4096]
 parameter_optimization: ideal_statevector

@@ -1,0 +1,56 @@
+id: scaling_v1_024q
+status: preflight_complete
+parent_protocol: protocols/scaling/protocol.yaml
+benchmark: benchmarks/v0.1.0
+problem_id: adder_block_select_n32_b8_seed0004
+formulation_id: qubo_v1
+logical_qubits: 24
+quadratic_terms: 24
+simulator_config: configs/qaoa_24q_p1.yaml
+artifact_root: results/hardware/scaling_v1/024q
+artifacts:
+  simulator: results/hardware/scaling_v1/024q/simulator
+  preview: results/hardware/scaling_v1/024q/preview
+  first_hardware_run: results/hardware/scaling_v1/024q/run_001
+resource_budget:
+  statevector_basis_states: 16777216
+  raw_complex128_statevector_bytes: 268435456
+  host_memory_bytes: 17179869184
+  depth_p: 1
+  optimizer_max_iterations: 30
+  optimizer_restarts: 1
+  persist_full_probability_table: false
+  one_iteration_smoke_optimizer_evaluations: 4
+  one_iteration_smoke_wall_clock_seconds: 199.94533904199488
+simulator_result:
+  optimizer_evaluations: 30
+  wall_clock_seconds: 1460.3441967499966
+  converged: false
+  parameters: [1.6255875124377057, 3.59608404785446]
+  best_expectation: 17.95230516981058
+  qaoa_result_sha256: e4ed3c6fbc3533863233e8429e435fd8e0332cecf59ebb63b5ff6365329cf586
+resource_decision: proceed_with_compact_probability_artifact
+transpile_result:
+  calibration_timestamp: "2026-08-27T18:06:21+09:00"
+  transpiled_depth: 45
+  transpiled_size: 500
+  two_qubit_gate_count: 72
+  mean_readout_error: 0.006505330403645833
+  mean_two_qubit_gate_error: 0.0020535424719292654
+  routing_growth_gate: pass
+hardware:
+  backend: ibm_pittsburgh
+  shots: 4096
+  transpiler_optimization_level: 1
+  transpiler_seed: 0
+  submit_parameters: fixed_simulator_optimum
+requirements:
+  frozen_benchmark_integrity: pass
+  real_optimization_variables_only: true
+  dummy_variables_forbidden: true
+  transpile_only_before_submission: true
+  explicit_hardware_confirmation: true
+interpretation_limits:
+  - scaling and connectivity only
+  - no quantum advantage claim
+  - no physical PPA claim

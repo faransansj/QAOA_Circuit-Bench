@@ -1,7 +1,7 @@
 id: scaling_v1
 status: active
 scaling_sequence_qubits: [6, 12, 24, 48, 80, 109]
-implemented_through_qubits: 12
+implemented_through_qubits: 24
 result_root: results/hardware/scaling_v1
 scale_directory_format: "{logical_qubits:03d}q"
 run_directory_format: "run_{run_number:03d}"
@@ -28,5 +28,10 @@ implemented_points:
     protocol: protocols/scaling/12q_v1.yaml
     root: results/hardware/scaling_v1/012q
     job_id: da7vktm0ukec7383qdjg
-next_gate: 24q_statevector_resource_preflight
-future_points: [24, 48, 80, 109]
+  - logical_qubits: 24
+    status: preflight_complete
+    problem_id: adder_block_select_n32_b8_seed0004
+    protocol: protocols/scaling/24q_v1.yaml
+    root: results/hardware/scaling_v1/024q
+next_gate: explicit_human_approval_before_24q_hardware_submission
+future_points: [48, 80, 109]

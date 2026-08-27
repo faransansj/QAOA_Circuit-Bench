@@ -1,5 +1,32 @@
-id: scaling_v0.1
-status: protocol_only
-implemented: false
-axes: [bit_width, qubo_variables, quadratic_terms, density, depth_p, shots]
-result_root: results/simulator/scaling
+id: scaling_v1
+status: active
+scaling_sequence_qubits: [6, 12, 24, 48, 80, 109]
+implemented_through_qubits: 12
+result_root: results/hardware/scaling_v1
+scale_directory_format: "{logical_qubits:03d}q"
+run_directory_format: "run_{run_number:03d}"
+fixed_hardware_protocol:
+  depth_p: 1
+  shots: 4096
+  backend: ibm_pittsburgh
+  transpiler_optimization_level: 1
+  transpiler_seed: 0
+  parameter_optimization: ideal_statevector
+  qpu_role: fixed_parameter_sampling_only
+requirements:
+  real_optimization_variables_only: true
+  dummy_variables_forbidden: true
+  transpile_only_before_submission: true
+  explicit_hardware_confirmation: true
+  preserve_raw_counts: true
+implemented_points:
+  - logical_qubits: 6
+    status: hardware_validated
+  - logical_qubits: 12
+    status: hardware_validated
+    problem_id: adder_block_select_n8_b4_seed0002
+    protocol: protocols/scaling/12q_v1.yaml
+    root: results/hardware/scaling_v1/012q
+    job_id: da7vktm0ukec7383qdjg
+next_gate: 24q_statevector_resource_preflight
+future_points: [24, 48, 80, 109]

@@ -4,7 +4,7 @@ from typing import Literal, Self
 
 from pydantic import BaseModel, Field, model_validator
 
-HARDWARE_RESULT_SCHEMA_VERSION = "1.0"
+HARDWARE_RESULT_SCHEMA_VERSION = "1.1"
 HARDWARE_REPEAT_SCHEMA_VERSION = "1.0"
 
 
@@ -83,6 +83,8 @@ class HardwareQaoaRunResult(BaseModel):
     total_shots: int = Field(ge=1)
     feasible_probability: float = Field(ge=0.0, le=1.0)
     mean_sampled_qubo_energy: float
+    simulator_expectation: float | None = None
+    energy_gap: float | None = None
     best_feasible_bitstring: str | None = None
     best_feasible_application_cost: float | None = None
     wall_clock_seconds: float = Field(ge=0.0)
@@ -101,4 +103,8 @@ class HardwareQaoaRunResult(BaseModel):
             raise ValueError("shot totals are inconsistent")
         if len(self.parameters) != 2 * self.depth_p:
             raise ValueError("parameter count must equal 2 * depth_p")
+        if self.simulator_expectation is not None and self.energy_gap is not None:
+            expected_gap = self.mean_sampled_qubo_energy - self.simulator_expectation
+            if abs(self.energy_gap - expected_gap) > 1e-12:
+                raise ValueError("energy gap is inconsistent with simulator expectation")
         return self

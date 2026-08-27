@@ -51,7 +51,7 @@ Generation performs an independent seeded regeneration and compares canonical co
 
 ## IBM QPU path
 
-`qcb run-qpu` loads fixed parameters from a verified ideal simulator result. Use `--transpile-only` for a no-submission preflight; real submission additionally requires `--confirm-hardware`. Raw Qiskit counts and canonical variable-order counts are both preserved under `results/hardware/`. See [`docs/HARDWARE_EXECUTION.md`](docs/HARDWARE_EXECUTION.md) and the first [IBM QPU smoke report](docs/HARDWARE_SMOKE_20260826.md).
+`qcb run-qpu` loads fixed parameters from a verified ideal simulator result. Use `--transpile-only` for a no-submission preflight; real submission additionally requires `--confirm-hardware`. Raw Qiskit counts and canonical variable-order counts are both preserved under `results/hardware/`. See [`docs/HARDWARE_EXECUTION.md`](docs/HARDWARE_EXECUTION.md), the first [IBM QPU smoke report](docs/HARDWARE_SMOKE_20260826.md), and the [12Q preflight](docs/HARDWARE_12Q_PREFLIGHT_20260827.md).
 
 ## Development
 

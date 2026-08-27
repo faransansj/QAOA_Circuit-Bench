@@ -65,7 +65,31 @@ results/hardware/<run>/
 └── evaluation.json      # sampled QUBO and feasible application metrics
 ```
 
-Unavailable backend calibration or QPU timing fields remain null. A smoke run demonstrates pipeline connectivity only; it is not evidence of quantum advantage or measured physical PPA.
+Unavailable backend calibration or QPU timing fields remain null. A completed run also records the ideal simulator expectation and `energy_gap = mean_sampled_qubo_energy - simulator_expectation`. A smoke run demonstrates pipeline connectivity only; it is not evidence of quantum advantage or measured physical PPA.
+
+## 12Q scaling point
+
+The fixed scale sequence is 6 → 12 → 24 → 48 → 80 → 109 logical qubits. The implemented 12Q point uses the real `adder_block_select_n8_b4_seed0002` formulation and stores all stages below `results/hardware/scaling_v1/012q/`.
+
+```bash
+uv run qcb run-qaoa \
+  --benchmark benchmarks/v0.1.0 \
+  --protocol configs/qaoa_12q_p1.yaml \
+  --problem-id adder_block_select_n8_b4_seed0002 \
+  --output results/hardware/scaling_v1/012q/simulator
+
+uv run qcb run-qpu \
+  --benchmark benchmarks/v0.1.0 \
+  --result results/hardware/scaling_v1/012q/simulator/qaoa_result.json \
+  --backend ibm_pittsburgh \
+  --shots 4096 \
+  --optimization-level 1 \
+  --transpiler-seed 0 \
+  --output results/hardware/scaling_v1/012q/preview \
+  --transpile-only
+```
+
+After review and explicit approval, use a separate output directory and add `--confirm-hardware` instead of `--transpile-only`.
 
 ## Repeat summaries
 

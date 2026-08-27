@@ -1,0 +1,55 @@
+id: scaling_v1_012q
+status: hardware_validated
+parent_protocol: protocols/scaling/protocol.yaml
+benchmark: benchmarks/v0.1.0
+problem_id: adder_block_select_n8_b4_seed0002
+formulation_id: qubo_v1
+logical_qubits: 12
+quadratic_terms: 12
+simulator_config: configs/qaoa_12q_p1.yaml
+artifact_root: results/hardware/scaling_v1/012q
+artifacts:
+  simulator: results/hardware/scaling_v1/012q/simulator
+  preview: results/hardware/scaling_v1/012q/preview
+  first_hardware_run: results/hardware/scaling_v1/012q/run_001
+resource_budget:
+  statevector_basis_states: 4096
+  raw_complex128_statevector_bytes: 65536
+  depth_p: 1
+  optimizer_max_iterations: 30
+  optimizer_restarts: 1
+hardware:
+  backend: ibm_pittsburgh
+  shots: 4096
+  transpiler_optimization_level: 1
+  transpiler_seed: 0
+  submit_parameters: fixed_simulator_optimum
+required_preflight_records:
+  - benchmark_digest
+  - simulator_result_sha256
+  - backend_name
+  - calibration_timestamp_when_available
+  - logical_qubits
+  - initial_layout
+  - physical_qubits
+  - transpiled_depth
+  - transpiled_size
+  - gate_counts
+  - two_qubit_gate_count
+hardware_result:
+  job_id: da7vktm0ukec7383qdjg
+  mean_sampled_qubo_energy: 11.841140750249025
+  simulator_expectation: 10.597754851926817
+  energy_gap: 1.2433858983222077
+  feasible_probability: 0.1689453125
+  best_feasible_application_cost: 0.975
+acceptance:
+  frozen_benchmark_integrity: pass
+  simulator_source_integrity: pass
+  all_parameters_bound: true
+  qpu_jobs_during_preflight: 0
+  hardware_run_001: complete
+interpretation_limits:
+  - scaling and connectivity only
+  - no quantum advantage claim
+  - no physical PPA claim

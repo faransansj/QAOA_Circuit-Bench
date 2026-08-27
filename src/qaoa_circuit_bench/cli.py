@@ -104,6 +104,8 @@ def _load_verified_qpu_inputs(benchmark: Path, result_path: Path) -> _VerifiedQp
         raise typer.BadParameter("--result must come from ideal statevector optimization")
     if len(simulator.optimal_parameters) != 2 * simulator.depth_p:
         raise typer.BadParameter("simulator result has invalid optimal_parameters")
+    if simulator.best_expectation is None:
+        raise typer.BadParameter("simulator result has no optimized expectation")
     source_manifest_path = result_path.parent / "run_manifest.json"
     if not source_manifest_path.is_file():
         raise typer.BadParameter("simulator run_manifest.json is missing")
@@ -232,15 +234,22 @@ def run_qaoa_command(
     benchmark: Annotated[Path, typer.Option("--benchmark", exists=True, file_okay=False)],
     protocol: Annotated[Path, typer.Option("--protocol", exists=True, dir_okay=False)],
     output: Annotated[Path, typer.Option("--output")],
+    problem_id: Annotated[str | None, typer.Option("--problem-id")] = None,
 ) -> None:
-    """Run the smallest benchmark instance with the configured ideal QAOA engine."""
+    """Run a selected benchmark instance, defaulting to the smallest."""
     _require_under(output, "results")
     if output.exists() and any(output.iterdir()):
         raise typer.BadParameter(f"result output is not empty: {output}")
     candidates = instance_paths(benchmark)
     if not candidates:
         raise typer.BadParameter("benchmark has no instances")
-    instance = min(candidates, key=lambda path: load_problem(path).spec.bit_width)
+    if problem_id is None:
+        instance = min(candidates, key=lambda path: load_problem(path).spec.bit_width)
+    else:
+        matches = [path for path in candidates if path.name == problem_id]
+        if len(matches) != 1:
+            raise typer.BadParameter(f"problem_id not found: {problem_id}")
+        instance = matches[0]
     problem = load_problem(instance)
     qubo = load_qubo(instance)
     ising = IsingArtifact.model_validate_json(
@@ -281,7 +290,7 @@ def run_qpu_command(
 ) -> None:
     """Bind frozen simulator parameters, transpile, and optionally sample an IBM QPU."""
     _require_under(benchmark, "benchmarks")
-    _require_under(result_path, "results/simulator")
+    _require_under(result_path, "results")
     _require_under(output, "results/hardware")
     if output.exists() and any(output.iterdir()):
         raise typer.BadParameter(f"result output is not empty: {output}")
@@ -289,6 +298,8 @@ def run_qpu_command(
         raise typer.BadParameter("QPU submission requires --confirm-hardware")
 
     verified = _load_verified_qpu_inputs(benchmark, result_path)
+    source_git_commit = git_commit()
+    source_git_dirty = git_dirty()
     from qaoa_circuit_bench.qaoa.adapters.qiskit.runtime import (
         load_ibm_backend,
         prepare_hardware_circuit,
@@ -311,6 +322,7 @@ def run_qpu_command(
         "simulator_result_sha256": verified.simulator_result_sha256,
         "depth_p": verified.simulator_result.depth_p,
         "parameters": verified.simulator_result.optimal_parameters,
+        "simulator_expectation": verified.simulator_result.best_expectation,
         "shots": shots,
         "transpilation": prepared.metadata.model_dump(mode="json"),
     }
@@ -340,6 +352,9 @@ def run_qpu_command(
         },
     )
     evaluation = evaluate_hardware_counts(verified.problem, verified.qubo, counts)
+    simulator_expectation = verified.simulator_result.best_expectation
+    assert simulator_expectation is not None
+    energy_gap = evaluation.mean_sampled_qubo_energy - simulator_expectation
     hardware_result = HardwareQaoaRunResult(
         problem_id=verified.qubo.problem_id,
         formulation_id=verified.qubo.formulation_id,
@@ -357,15 +372,24 @@ def run_qpu_command(
         counts=counts,
         wall_clock_seconds=wall_clock_seconds,
         qpu_execution_seconds=qpu_seconds,
+        simulator_expectation=simulator_expectation,
+        energy_gap=energy_gap,
         created_at_utc=datetime.now(UTC).isoformat(),
         qiskit_version=importlib.metadata.version("qiskit"),
         qiskit_ibm_runtime_version=importlib.metadata.version("qiskit-ibm-runtime"),
-        git_commit=git_commit(),
-        git_dirty=git_dirty(),
+        git_commit=source_git_commit,
+        git_dirty=source_git_dirty,
         **asdict(evaluation),
     )
     write_json(output / "run.json", hardware_result.model_dump(mode="json"))
-    write_json(output / "evaluation.json", asdict(evaluation))
+    write_json(
+        output / "evaluation.json",
+        {
+            **asdict(evaluation),
+            "simulator_expectation": simulator_expectation,
+            "energy_gap": energy_gap,
+        },
+    )
     console.print(f"IBM Runtime job {job_id}; hardware result: {output / 'run.json'}")
 
 

@@ -8,6 +8,8 @@ Generate and validate the benchmark, run `configs/qaoa_ideal_smoke.yaml`, then e
 
 `configs/qaoa_scaling.yaml` declares width, variable count, interaction count/density, depth, and shot axes. Large statevectors are deliberately not automatic. Record a resource budget before enabling each point, and store every run under a new `results/simulator/<run-id>` directory.
 
+The fixed hardware sequence is 6 → 12 → 24 → 48 → 80 → 109 logical qubits. The first scale-up point is the 12-variable `adder_block_select_n8_b4_seed0002` formulation defined by `protocols/scaling/12q_v1.yaml`. Generate its fixed parameters with `qcb run-qaoa --problem-id adder_block_select_n8_b4_seed0002`, then compare transpile-only results before approving hardware submission.
+
 ## Hybrid extensions
 
 `protocols/hybrid/` reserves a schema for warm-start, multi-start, local-search initialization, and recursive QAOA studies. These methods are not implemented in v0.1 and must not be reported as executed.

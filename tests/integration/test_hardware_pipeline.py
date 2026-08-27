@@ -1,4 +1,5 @@
 import json
+from pathlib import Path
 
 import pytest
 from qiskit_ibm_runtime.fake_provider import FakeBrisbane
@@ -108,7 +109,7 @@ def test_mock_runtime_pipeline_transpiles_samples_decodes_and_evaluates(monkeypa
 def test_transpile_only_cli_writes_preview_without_sampler(monkeypatch, tmp_path):
     monkeypatch.chdir(tmp_path)
     benchmark = tmp_path / "benchmarks/frozen"
-    simulator_result = tmp_path / "results/simulator/source/qaoa_result.json"
+    simulator_result = tmp_path / "results/hardware/scaling_v1/012q/simulator/qaoa_result.json"
     benchmark.mkdir(parents=True)
     simulator_result.parent.mkdir(parents=True)
     simulator_result.write_text("{}", encoding="utf-8")
@@ -132,14 +133,67 @@ def test_transpile_only_cli_writes_preview_without_sampler(monkeypatch, tmp_path
             "--shots",
             "4",
             "--output",
-            "results/hardware/preflight",
+            "results/hardware/scaling_v1/012q/preview",
             "--transpile-only",
         ],
     )
     assert result.exit_code == 0, result.output
-    preview = json.loads((tmp_path / "results/hardware/preflight/transpilation.json").read_text())
+    preview = json.loads(
+        (tmp_path / "results/hardware/scaling_v1/012q/preview/transpilation.json").read_text()
+    )
     assert preview["transpilation"]["logical_qubits"] == 6
     assert "submitted" in result.output
+
+
+def test_scaling_run_records_simulator_gap_and_expected_artifacts(monkeypatch, tmp_path):
+    monkeypatch.chdir(tmp_path)
+    verified = _verified_inputs()
+    benchmark = tmp_path / "benchmarks/frozen"
+    simulator_result = tmp_path / "results/hardware/scaling_v1/012q/simulator/qaoa_result.json"
+    benchmark.mkdir(parents=True)
+    simulator_result.parent.mkdir(parents=True)
+    simulator_result.write_text("{}", encoding="utf-8")
+    feasible = encode_assignment(("rca", "rca"), verified.problem.architectures)
+    _SYNTHETIC_Sampler.counts = {feasible[::-1]: 4}
+    monkeypatch.setattr(cli, "_load_verified_qpu_inputs", lambda *_: verified)
+    monkeypatch.setattr(runtime, "load_ibm_backend", lambda _: FakeBrisbane())
+    monkeypatch.setattr("qiskit_ibm_runtime.SamplerV2", _SYNTHETIC_Sampler)
+    output = Path("results/hardware/scaling_v1/012q/run_001")
+    monkeypatch.setattr(cli, "git_dirty", lambda: output.exists())
+
+    result = CliRunner().invoke(
+        cli.app,
+        [
+            "run-qpu",
+            "--benchmark",
+            str(benchmark),
+            "--result",
+            str(simulator_result),
+            "--backend",
+            "SYNTHETIC-fake_brisbane",
+            "--shots",
+            "4",
+            "--output",
+            str(output),
+            "--confirm-hardware",
+        ],
+    )
+
+    assert result.exit_code == 0, result.output
+    assert {path.name for path in output.iterdir()} == {
+        "counts.json",
+        "evaluation.json",
+        "run.json",
+        "transpilation.json",
+    }
+    run = json.loads((output / "run.json").read_text())
+    evaluation = json.loads((output / "evaluation.json").read_text())
+    assert run["git_dirty"] is False
+    assert run["simulator_expectation"] == verified.simulator_result.best_expectation
+    assert run["energy_gap"] == pytest.approx(
+        run["mean_sampled_qubo_energy"] - run["simulator_expectation"]
+    )
+    assert evaluation["energy_gap"] == run["energy_gap"]
 
 
 def test_digest_failure_happens_before_backend_access(monkeypatch, tmp_path):

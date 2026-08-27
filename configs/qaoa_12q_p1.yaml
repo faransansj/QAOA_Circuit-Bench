@@ -1,0 +1,9 @@
+mode: statevector
+depth_p: 1
+optimizer: COBYLA
+max_iterations: 30
+restarts: 1
+shots: 1024
+qaoa_parameter_initialization_seed: 2026101
+classical_optimizer_seed: 2026102
+shot_sampling_seed: 2026103

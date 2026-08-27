@@ -1,7 +1,8 @@
-status: protocol_only
-implemented: false
-axes:
-  bit_width: [4, 8, 16, 32]
-  depth_p: [1, 2, 3]
-  shots: [1024, 4096]
-notes: Large statevector runs require an explicit resource budget.
+status: active
+scaling_sequence_qubits: [6, 12, 24, 48, 80, 109]
+implemented_through_qubits: 12
+depth_p: [1]
+shots: [4096]
+parameter_optimization: ideal_statevector
+hardware_sampling: fixed_parameters
+notes: Each point requires a real optimization instance and an explicit resource gate.

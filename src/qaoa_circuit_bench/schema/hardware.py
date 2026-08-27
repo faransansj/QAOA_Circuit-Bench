@@ -5,6 +5,7 @@ from typing import Literal, Self
 from pydantic import BaseModel, Field, model_validator
 
 HARDWARE_RESULT_SCHEMA_VERSION = "1.0"
+HARDWARE_REPEAT_SCHEMA_VERSION = "1.0"
 
 
 class TranspilationMetadata(BaseModel):
@@ -22,6 +23,41 @@ class TranspilationMetadata(BaseModel):
     backend_calibration_timestamp: str | None = None
     mean_readout_error: float | None = None
     mean_two_qubit_gate_error: float | None = None
+
+
+class MetricSummary(BaseModel):
+    values: list[float] = Field(min_length=1)
+    mean: float
+    sample_stddev: float | None = Field(default=None, ge=0.0)
+    minimum: float
+    maximum: float
+
+
+class HardwareRepeatSummary(BaseModel):
+    schema_version: str = HARDWARE_REPEAT_SCHEMA_VERSION
+    run_count: int = Field(ge=1)
+    run_paths: list[str]
+    run_digests: list[str]
+    job_ids: list[str]
+    problem_id: str
+    formulation_id: str
+    benchmark_digest: str
+    simulator_result_sha256: str
+    backend_name: str
+    depth_p: int = Field(ge=1)
+    parameters: list[float]
+    shots: int = Field(ge=1)
+    optimization_level: int = Field(ge=0, le=3)
+    transpiler_seed: int
+    clean_git_runs: int = Field(ge=0)
+    runs_with_feasible_solution: int = Field(ge=0)
+    mean_sampled_qubo_energy: MetricSummary
+    feasible_probability: MetricSummary
+    best_feasible_application_cost: MetricSummary | None = None
+    transpiled_depth: MetricSummary
+    two_qubit_gate_count: MetricSummary
+    mean_readout_error: MetricSummary | None = None
+    mean_two_qubit_gate_error: MetricSummary | None = None
 
 
 class HardwareQaoaRunResult(BaseModel):

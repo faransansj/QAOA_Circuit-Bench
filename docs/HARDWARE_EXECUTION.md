@@ -66,3 +66,17 @@ results/hardware/<run>/
 ```
 
 Unavailable backend calibration or QPU timing fields remain null. A smoke run demonstrates pipeline connectivity only; it is not evidence of quantum advantage or measured physical PPA.
+
+## Repeat summaries
+
+Use `protocols/hardware/repeat_v0.1.yaml` before spending additional QPU time. After each separately approved run, aggregate only runs with identical benchmark, simulator source, backend, parameters, shots, and transpiler settings:
+
+```bash
+uv run qcb summarize-qpu-repeats \
+  --run results/hardware/<run-1> \
+  --run results/hardware/<run-2> \
+  --run results/hardware/<run-3> \
+  --output results/hardware/qpu-repeat-summary
+```
+
+The command rejects protocol drift and duplicate job IDs, then writes `summary.json`, `report.md`, and `checksums.sha256`. A single-run summary is valid but reports sample standard deviation as unavailable.

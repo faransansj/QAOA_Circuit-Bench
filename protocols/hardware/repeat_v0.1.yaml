@@ -1,0 +1,42 @@
+id: ibm_qpu_repeat_v0.1
+status: ready
+purpose: measure run-to-run variation after the successful 6Q connectivity smoke
+execution_requires_explicit_hardware_confirmation: true
+target_runs: 3
+completed_runs: 1
+remaining_runs: 2
+fixed:
+  benchmark: benchmarks/v0.1.0
+  benchmark_digest: 4e696a2c6bb26e83519fa6d59f5634601c80f4aa4a04a9ebce58ad8be4252993
+  problem_id: adder_block_select_n4_b2_seed0001
+  formulation_id: qubo_v1
+  simulator_result: results/simulator/qpu-source-20260826T035950Z/qaoa_result.json
+  simulator_result_sha256: ad450da2d1e9b2bf1d064933c16d60cfddd859fe6664ca67102b40569deaaca9
+  backend: ibm_pittsburgh
+  depth_p: 1
+  parameters: [-1.0093323978847741, 0.3722837824379105]
+  shots: 4096
+  transpiler_optimization_level: 1
+  transpiler_seed: 0
+baseline_run:
+  job_id: da76cke0ukec7382sl40
+  path: results/hardware/qpu-smoke-20260826T035950Z
+  git_dirty: true
+required_metrics:
+  - mean_sampled_qubo_energy
+  - feasible_probability
+  - best_feasible_application_cost
+  - transpiled_depth
+  - two_qubit_gate_count
+  - mean_readout_error
+  - mean_two_qubit_gate_error
+acceptance:
+  raw_counts_preserved: true
+  checksums_required: true
+  unique_job_ids: true
+  minimum_clean_git_runs: 2
+  report_mean_and_sample_stddev: true
+interpretation_limits:
+  - repeatability only
+  - no quantum advantage claim
+  - no physical PPA claim

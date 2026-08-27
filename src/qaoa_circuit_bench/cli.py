@@ -33,6 +33,10 @@ from qaoa_circuit_bench.qaoa.hardware import (
     evaluate_hardware_counts,
     normalize_qiskit_counts,
 )
+from qaoa_circuit_bench.qaoa.repeats import (
+    hardware_repeat_report,
+    summarize_hardware_runs,
+)
 from qaoa_circuit_bench.schema.benchmark import BenchmarkManifest
 from qaoa_circuit_bench.schema.hardware import HardwareQaoaRunResult
 from qaoa_circuit_bench.schema.ising import IsingArtifact
@@ -363,6 +367,38 @@ def run_qpu_command(
     write_json(output / "run.json", hardware_result.model_dump(mode="json"))
     write_json(output / "evaluation.json", asdict(evaluation))
     console.print(f"IBM Runtime job {job_id}; hardware result: {output / 'run.json'}")
+
+
+@app.command("summarize-qpu-repeats")
+def summarize_qpu_repeats_command(
+    runs: Annotated[list[Path], typer.Option("--run", exists=True, file_okay=False)],
+    output: Annotated[Path, typer.Option("--output")],
+) -> None:
+    """Aggregate comparable hardware runs without modifying their raw artifacts."""
+    _require_under(output, "results/hardware")
+    if output.exists() and any(output.iterdir()):
+        raise typer.BadParameter(f"result output is not empty: {output}")
+    for run in runs:
+        _require_under(run, "results/hardware")
+    results = [
+        HardwareQaoaRunResult.model_validate_json((run / "run.json").read_text(encoding="utf-8"))
+        for run in runs
+    ]
+    portable_runs = [
+        Path(run.resolve().relative_to(Path.cwd().resolve()).as_posix()) for run in runs
+    ]
+    summary = summarize_hardware_runs(results, portable_runs)
+    output.mkdir(parents=True, exist_ok=True)
+    summary_path = output / "summary.json"
+    report_path = output / "report.md"
+    write_json(summary_path, summary.model_dump(mode="json"))
+    report_path.write_text(hardware_repeat_report(summary), encoding="utf-8")
+    (output / "checksums.sha256").write_text(
+        "\n".join(f"{sha256_file(path)}  {path.name}" for path in (report_path, summary_path))
+        + "\n",
+        encoding="utf-8",
+    )
+    console.print(f"QPU repeat summary: {summary_path}; runs {summary.run_count}")
 
 
 @app.command()

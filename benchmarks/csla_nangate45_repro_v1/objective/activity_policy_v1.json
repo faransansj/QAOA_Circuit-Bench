@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "policy_id": "activity_policy_v1",
+  "status": "FIXED_FOR_BENCHMARK_V1",
+  "switching_activity": {
+    "mode": "NONE",
+    "vectors_generated": false,
+    "synthetic_workload_used": false,
+    "seed": null
+  },
+  "dynamic_power": {
+    "included_in_objective": false,
+    "reported_as_benchmark_metric": false,
+    "weight": 0.0
+  },
+  "included_physical_metrics": [
+    "cell_arc_delay_without_parasitics",
+    "liberty_cell_area",
+    "liberty_cell_leakage_power"
+  ],
+  "rationale": "No provenance-backed workload or switching activity exists. A synthetic workload would add an arbitrary workload-dependent objective term, so benchmark v1 excludes dynamic power instead of fabricating activity.",
+  "change_policy": "Adding dynamic power requires a new benchmark version, a provenance-backed or explicitly approved activity protocol, regeneration, validation, and a new freeze. QPU results cannot trigger this change."
+}

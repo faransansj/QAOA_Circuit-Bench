@@ -1,0 +1,340 @@
+{
+  "formulation_id": "compact_v1_restricted",
+  "linear": {
+    "0": 0.002557379198517569,
+    "1": 0.007672142321388241,
+    "10": 0.002557379198517569,
+    "11": 0.007672142321388241,
+    "12": 0.0023987437433563106,
+    "13": 0.008564444045381862,
+    "14": 0.004534132766124686,
+    "15": 0.002814347113180007,
+    "16": 0.00844304208217132,
+    "17": 0.0022417076717351596,
+    "18": 0.008090308190228837,
+    "19": 0.0062088092443950416,
+    "2": 0.005241372037442614,
+    "20": 0.019346568672209408,
+    "21": 0.005241372037442614,
+    "22": 0.004103538189280442,
+    "23": 0.010591557492271697,
+    "24": 0.004105681655172055,
+    "25": 0.012365052345094552,
+    "26": 0.005241372037442614,
+    "27": 0.0023987437433563106,
+    "28": 0.008564444045381862,
+    "29": 0.005380754572810897,
+    "3": 0.0022417076717351596,
+    "30": 0.005380754572810897,
+    "31": 0.005241372037442614,
+    "32": 0.004534132766124686,
+    "33": 0.0022417076717351596,
+    "34": 0.008090308190228837,
+    "35": 0.004534132766124686,
+    "4": 0.008090308190228837,
+    "5": 0.0022417076717351596,
+    "6": 0.008090308190228837,
+    "7": 0.004772574359047432,
+    "8": 0.010306597642185444,
+    "9": 0.005380754572810897
+  },
+  "metadata": {
+    "num_auxiliary_variables": 0,
+    "num_design_variables": 36,
+    "num_total_variables": 36,
+    "objective_range": null,
+    "penalty": 6.3820856459043185,
+    "penalty_strategy": "invalid_11_code_penalty",
+    "safety_factor": 1.0,
+    "scaling_factor": 1.0
+  },
+  "offset": 0.1932538852881848,
+  "problem_id": "csla_nangate45_sizing_only_v1",
+  "quadratic": [
+    {
+      "i": 0,
+      "j": 1,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 3,
+      "j": 4,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 5,
+      "j": 6,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 7,
+      "j": 8,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 10,
+      "j": 11,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 12,
+      "j": 13,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 15,
+      "j": 16,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 17,
+      "j": 18,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 19,
+      "j": 20,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 22,
+      "j": 23,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 24,
+      "j": 25,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 27,
+      "j": 28,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 33,
+      "j": 34,
+      "value": 6.3820856459043185
+    }
+  ],
+  "schema_version": "1.0",
+  "sense": "minimize",
+  "variables": [
+    {
+      "index": 0,
+      "name": "_100_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 1,
+      "name": "_100_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 2,
+      "name": "_101_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 3,
+      "name": "_102_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 4,
+      "name": "_102_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 5,
+      "name": "_103_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 6,
+      "name": "_103_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 7,
+      "name": "_104_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 8,
+      "name": "_104_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 9,
+      "name": "_105_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 10,
+      "name": "_106_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 11,
+      "name": "_106_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 12,
+      "name": "_107_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 13,
+      "name": "_107_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 14,
+      "name": "_108_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 15,
+      "name": "_109_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 16,
+      "name": "_109_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 17,
+      "name": "_110_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 18,
+      "name": "_110_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 19,
+      "name": "_111_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 20,
+      "name": "_111_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 21,
+      "name": "_112_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 22,
+      "name": "_113_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 23,
+      "name": "_113_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 24,
+      "name": "_114_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 25,
+      "name": "_114_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 26,
+      "name": "_115_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 27,
+      "name": "_116_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 28,
+      "name": "_116_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 29,
+      "name": "_117_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 30,
+      "name": "_118_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 31,
+      "name": "_119_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 32,
+      "name": "_120_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 33,
+      "name": "_121_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 34,
+      "name": "_121_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 35,
+      "name": "_127_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+schema_version: 1
+id: benchmark_validation_v1
+benchmark: benchmarks/csla_nangate45_repro_v1
+status: FROZEN
+allowed_states: [DRAFT, PARTIAL_BLOCKED, VALIDATED, FROZEN]
+freeze_policy:
+  all_gates_must_pass: true
+  blocked_or_failed_gate_prevents_freeze: true
+  post_result_definition_changes: forbidden
+provenance_per_stage:
+  - input_paths_and_sha256
+  - tool_and_version
+  - command_and_config_sha256
+  - output_paths_and_sha256
+  - deterministic_status
+validation_gates:
+  - rtl_functional_correctness
+  - mapped_netlist_validity
+  - variable_real_instance_or_net_mapping
+  - candidate_cells_exist_in_pinned_liberty
+  - one_hot_and_buffer_constraints
+  - reference_assignment_feasibility
+  - independent_full_objective_determinism
+  - qubo_independent_evaluator_parity
+  - qubo_ising_energy_parity_with_offset
+  - clean_regeneration_identical_digest
+  - small_extracted_problem_exhaustive_validation
+current_result:
+  status: PASS
+  evidence: benchmarks/csla_nangate45_repro_v1/validation/gates.json
+  freeze_allowed: true
+  benchmark_digest: 849571bae89a0b1af15139f72c6149ac0adf144e56f2c1f9863fd8057afe8974
+  canonical_counts:
+    one_hot_v1: 231
+    compact_v1: 142
+restrictions:
+  synthetic_missing_data_substitution: forbidden
+  legacy_109_placeholder_mapping: forbidden
+  qpu_submission: forbidden

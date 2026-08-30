@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN_BEFORE_RESULTS",
+  "benchmark_digest": "849571bae89a0b1af15139f72c6149ac0adf144e56f2c1f9863fd8057afe8974",
+  "selection_policy": {
+    "name": "balanced_nested_lexicographic",
+    "description": "For each scale, take the first k lexicographically sorted two-option instances and first k lexicographically sorted three-option instances, then sort their union.",
+    "k_by_scale": {"small": 2, "medium": 4, "large": 6},
+    "result_independent": true
+  },
+  "scales": {
+    "small": {
+      "active_instance_count": 4,
+      "active_instances": ["_100_", "_101_", "_102_", "_105_"],
+      "one_hot_qubits": 10,
+      "compact_qubits": 6
+    },
+    "medium": {
+      "active_instance_count": 8,
+      "active_instances": ["_100_", "_101_", "_102_", "_103_", "_104_", "_105_", "_108_", "_112_"],
+      "one_hot_qubits": 20,
+      "compact_qubits": 12
+    },
+    "large": {
+      "active_instance_count": 12,
+      "active_instances": ["_100_", "_101_", "_102_", "_103_", "_104_", "_105_", "_106_", "_107_", "_108_", "_112_", "_115_", "_117_"],
+      "one_hot_qubits": 30,
+      "compact_qubits": 18
+    }
+  }
+}

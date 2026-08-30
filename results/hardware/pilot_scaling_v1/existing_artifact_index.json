@@ -1,0 +1,308 @@
+{
+  "files": [
+    {
+      "path": "results/hardware/qpu-preview-20260826T035950Z/checksums.sha256",
+      "sha256": "0b355858b8b259990687de57c2c135c53dc3ed3a9c5560518ac92e6b451e7d03",
+      "size_bytes": 85
+    },
+    {
+      "path": "results/hardware/qpu-preview-20260826T035950Z/transpilation.json",
+      "sha256": "9662f42e1949883e52105a8c7883a5987b569a148659eadaca63b58968775b6d",
+      "size_bytes": 1121
+    },
+    {
+      "path": "results/hardware/qpu-smoke-20260826T035950Z/checksums.sha256",
+      "sha256": "59e5999d4c69cd6ac9a79caf63ec9a0ed3631e0e945847e248d4b190161c67e9",
+      "size_bytes": 320
+    },
+    {
+      "path": "results/hardware/qpu-smoke-20260826T035950Z/counts.json",
+      "sha256": "b9ef6a7c001c8c5e6c32f3bbd75ccf07cd909a497e7e43c4ca8d880463849359",
+      "size_bytes": 2318
+    },
+    {
+      "path": "results/hardware/qpu-smoke-20260826T035950Z/evaluation.json",
+      "sha256": "ab767e9c1f99584fdb37ee489eb7c9638705fb690c9ac9dd2c6b4ebb89fa0631",
+      "size_bytes": 311
+    },
+    {
+      "path": "results/hardware/qpu-smoke-20260826T035950Z/run.json",
+      "sha256": "70b4d060bcb04cdc3cf0c594294185b18d7e181b1cbc39f4add17659ef142702",
+      "size_bytes": 4187
+    },
+    {
+      "path": "results/hardware/qpu-smoke-20260826T035950Z/transpilation.json",
+      "sha256": "9662f42e1949883e52105a8c7883a5987b569a148659eadaca63b58968775b6d",
+      "size_bytes": 1121
+    },
+    {
+      "path": "results/hardware/qpu-repeat-2-20260827T071531Z/checksums.sha256",
+      "sha256": "b5bf2817a3fb65ec9db46ff7b80480e4ee8c599f37a776d95b18cddf50b65550",
+      "size_bytes": 320
+    },
+    {
+      "path": "results/hardware/qpu-repeat-2-20260827T071531Z/counts.json",
+      "sha256": "1b0d76a5285c96a20a429c828e854d563e05652cd988cf229e3e592a968ffd4c",
+      "size_bytes": 2392
+    },
+    {
+      "path": "results/hardware/qpu-repeat-2-20260827T071531Z/evaluation.json",
+      "sha256": "fab86379b2d04e3b353d78006807ae8b29327eb3ce8a8bb4278729f10a4f5b7f",
+      "size_bytes": 313
+    },
+    {
+      "path": "results/hardware/qpu-repeat-2-20260827T071531Z/run.json",
+      "sha256": "c46f72748b200ed3a7edbfb45258511f634ff84c312cffa74d6a30fcea39377c",
+      "size_bytes": 4258
+    },
+    {
+      "path": "results/hardware/qpu-repeat-2-20260827T071531Z/transpilation.json",
+      "sha256": "fedb856258bee9083b098f164ec3efd77faeaf0ffafcd65e0c256476ff9c09b9",
+      "size_bytes": 1115
+    },
+    {
+      "path": "results/hardware/qpu-repeat-3-20260827T071531Z/checksums.sha256",
+      "sha256": "91f11d515551f8bfb29f1287e2c608bb7f335a6a613ccf598e1c241b4bd58fed",
+      "size_bytes": 320
+    },
+    {
+      "path": "results/hardware/qpu-repeat-3-20260827T071531Z/counts.json",
+      "sha256": "cdf35f1ea3f1163b2d13a5bb6bd57420a20f150162433a929bcecfea20602590",
+      "size_bytes": 2324
+    },
+    {
+      "path": "results/hardware/qpu-repeat-3-20260827T071531Z/evaluation.json",
+      "sha256": "0fc2781e26b88ea4e4253b536a640e3f1682f723189b9d5629acd148746529cc",
+      "size_bytes": 311
+    },
+    {
+      "path": "results/hardware/qpu-repeat-3-20260827T071531Z/run.json",
+      "sha256": "b3a678c199368892c417abb3f29aff76c0a4e7913c710c89481635283b3b0d96",
+      "size_bytes": 4188
+    },
+    {
+      "path": "results/hardware/qpu-repeat-3-20260827T071531Z/transpilation.json",
+      "sha256": "fedb856258bee9083b098f164ec3efd77faeaf0ffafcd65e0c256476ff9c09b9",
+      "size_bytes": 1115
+    },
+    {
+      "path": "results/hardware/qpu-repeat-summary-20260827T071531Z/checksums.sha256",
+      "sha256": "11e574a8dc90179b527e15728c796ed04d9317edf80b3e312e56a957c6e8b6aa",
+      "size_bytes": 155
+    },
+    {
+      "path": "results/hardware/qpu-repeat-summary-20260827T071531Z/report.md",
+      "sha256": "e63893d36fc1dfd516b35333b5579240ab5e1afccd4afffa266cc7b55038ef1d",
+      "size_bytes": 736
+    },
+    {
+      "path": "results/hardware/qpu-repeat-summary-20260827T071531Z/summary.json",
+      "sha256": "658acf4caa8a950fc46e1d33b845243aaf09f4748df4bb984d9924383094c1a1",
+      "size_bytes": 2744
+    },
+    {
+      "path": "results/hardware/pittsburgh-smoke-preview/transpilation.json",
+      "sha256": "1fb7688010757f05c99eac625964ca75fc691d6c40b913175a15fec7ae431e71",
+      "size_bytes": 1091
+    },
+    {
+      "path": "results/hardware/pittsburgh-smoke/counts.json",
+      "sha256": "7415307c2916eeac6896675a6cea9bf46e9b6fb587a3a49c59ec90d3eb21eea9",
+      "size_bytes": 2320
+    },
+    {
+      "path": "results/hardware/pittsburgh-smoke/evaluation.json",
+      "sha256": "02140cd23153a56eb75c6c1d5fb3eb34120b1ac15abbd04753d4ef63cac03549",
+      "size_bytes": 311
+    },
+    {
+      "path": "results/hardware/pittsburgh-smoke/run.json",
+      "sha256": "a5a2318ee091e5a6ecc43de02da817fb86679d8d8b14b283c64ec6c725c72fcb",
+      "size_bytes": 4159
+    },
+    {
+      "path": "results/hardware/pittsburgh-smoke/transpilation.json",
+      "sha256": "1fb7688010757f05c99eac625964ca75fc691d6c40b913175a15fec7ae431e71",
+      "size_bytes": 1091
+    },
+    {
+      "path": "results/hardware/12q-preview-20260827T072605Z/checksums.sha256",
+      "sha256": "f2e27f8d59e24756880e362304ff717f8f627010e07d5d4b6eb1749fbef54798",
+      "size_bytes": 85
+    },
+    {
+      "path": "results/hardware/12q-preview-20260827T072605Z/transpilation.json",
+      "sha256": "2526c5aab117a4129e636df92df15e1d2453a0f55aefdd55cfa821a5847f3233",
+      "size_bytes": 1231
+    },
+    {
+      "path": "results/hardware/scaling_v1/012q/preview/checksums.sha256",
+      "sha256": "8872dde1fc1545b9c8d9db8844731a6b99d8b26a07d54bfd9af75d7b35a53278",
+      "size_bytes": 85
+    },
+    {
+      "path": "results/hardware/scaling_v1/012q/preview/transpilation.json",
+      "sha256": "24c7c9e07666366867a410d9f8a701ddf358970106e4e63ba601dd1a541e06cc",
+      "size_bytes": 1275
+    },
+    {
+      "path": "results/hardware/scaling_v1/012q/run_001/checksums.sha256",
+      "sha256": "a2a4097328464f5fffde78987cb1e89b079a865016fed26d372faa1f3b285236",
+      "size_bytes": 320
+    },
+    {
+      "path": "results/hardware/scaling_v1/012q/run_001/counts.json",
+      "sha256": "8f6f718a8346e050f8ecf770bf1b02fcdc69919df21b0be7b3054f2cef29ed92",
+      "size_bytes": 72330
+    },
+    {
+      "path": "results/hardware/scaling_v1/012q/run_001/evaluation.json",
+      "sha256": "ffbebf15e52c37d51356b75698ffb24c734a6243bc28a85ccb6925d5fe4b9ab3",
+      "size_bytes": 406
+    },
+    {
+      "path": "results/hardware/scaling_v1/012q/run_001/run.json",
+      "sha256": "fa98e691626ef6aff7a912474782f368bc954f8892c2cd9434367134436b673c",
+      "size_bytes": 74401
+    },
+    {
+      "path": "results/hardware/scaling_v1/012q/run_001/transpilation.json",
+      "sha256": "42ca4acf79972545a6cce780358686c928e76e8978227058b7e64096a119e4e3",
+      "size_bytes": 1275
+    },
+    {
+      "path": "results/hardware/scaling_v1/012q/simulator/checksums.sha256",
+      "sha256": "028e3b5e44ce60061279dfe54de4f0228268035323dc0f32f19de01963949cc7",
+      "size_bytes": 249
+    },
+    {
+      "path": "results/hardware/scaling_v1/012q/simulator/evaluation.json",
+      "sha256": "f10f7bffb1a262e52817d96d67e50c8b8e1437cdb84ef3892713f414c87ee073",
+      "size_bytes": 518
+    },
+    {
+      "path": "results/hardware/scaling_v1/012q/simulator/qaoa_result.json",
+      "sha256": "32252b396fffbfdcae67ba3e0445a95632a7601698220707f7df918214557ecf",
+      "size_bytes": 375089
+    },
+    {
+      "path": "results/hardware/scaling_v1/012q/simulator/run_manifest.json",
+      "sha256": "22884d4557b8ef4363a0ed1b867df57c555e7d0a53e2795e1b370b7549e8ada4",
+      "size_bytes": 729
+    },
+    {
+      "path": "results/hardware/scaling_v1/024q/preview/checksums.sha256",
+      "sha256": "f1dce592206476c7efd1beb28ba9ce6e6eccd103087e1a999ff23e622bdff5a7",
+      "size_bytes": 85
+    },
+    {
+      "path": "results/hardware/scaling_v1/024q/preview/transpilation.json",
+      "sha256": "6b3f3fe28204ed0fadc4f327a933d4dfd8de9b214e6e7dc7d1a1bb7d98ac9e01",
+      "size_bytes": 1507
+    },
+    {
+      "path": "results/hardware/scaling_v1/024q/run_001/checksums.sha256",
+      "sha256": "97570858aed56a44f86ac495ef6ac1cb77b1915b6d6cc91fcafd60d09171bb40",
+      "size_bytes": 492
+    },
+    {
+      "path": "results/hardware/scaling_v1/024q/run_001/counts.json",
+      "sha256": "59be8c0b949c29e2ae129cd97e31b4c19d599ce799c3d7e0472069d49c6d89e0",
+      "size_bytes": 285803
+    },
+    {
+      "path": "results/hardware/scaling_v1/024q/run_001/counts_recovered.json",
+      "sha256": "81a3ef3220ee28dd08aeca2bcf36e32f812937b047d04c48d80074866d1514ed",
+      "size_bytes": 142928
+    },
+    {
+      "path": "results/hardware/scaling_v1/024q/run_001/evaluation.json",
+      "sha256": "1d5c51539b6f49529df0abec611a50a5488119b95f807620b9ad5a272a1707fa",
+      "size_bytes": 431
+    },
+    {
+      "path": "results/hardware/scaling_v1/024q/run_001/job_metadata.json",
+      "sha256": "c2ea5da686dac79e7b459a9fa1882409502cfdbb8193b08d900d466090805816",
+      "size_bytes": 442
+    },
+    {
+      "path": "results/hardware/scaling_v1/024q/run_001/run.json",
+      "sha256": "5ae3ea77b07714e27bf9c899d046a68748c263c8446986787e78cf9a637f72d8",
+      "size_bytes": 288086
+    },
+    {
+      "path": "results/hardware/scaling_v1/024q/run_001/transpilation.json",
+      "sha256": "6b3f3fe28204ed0fadc4f327a933d4dfd8de9b214e6e7dc7d1a1bb7d98ac9e01",
+      "size_bytes": 1507
+    },
+    {
+      "path": "results/hardware/scaling_v1/024q/simulator/checksums.sha256",
+      "sha256": "80ccb041bfb32d6c8e9afcb49e6e366bd113d0f162a0b1c7a15d889d5fd6e222",
+      "size_bytes": 167
+    },
+    {
+      "path": "results/hardware/scaling_v1/024q/simulator/qaoa_result.json",
+      "sha256": "e4ed3c6fbc3533863233e8429e435fd8e0332cecf59ebb63b5ff6365329cf586",
+      "size_bytes": 766
+    },
+    {
+      "path": "results/hardware/scaling_v1/024q/simulator/run_manifest.json",
+      "sha256": "3f32f99505a146f9c5086cd5a5be2f64bf606a56a17e3064e2a4ef69da813bc2",
+      "size_bytes": 766
+    },
+    {
+      "path": "results/simulator/qpu-source-20260826T035950Z/checksums.sha256",
+      "sha256": "b24725c0685be1c58dc0e5ff507dcd2a1a5b62a7f4bbb23a46ccceee34a4620d",
+      "size_bytes": 249
+    },
+    {
+      "path": "results/simulator/qpu-source-20260826T035950Z/evaluation.json",
+      "sha256": "46616c9eedbca7936d9a3a465189932a137ef56bd232c10ab443ee7b98ba822c",
+      "size_bytes": 514
+    },
+    {
+      "path": "results/simulator/qpu-source-20260826T035950Z/qaoa_result.json",
+      "sha256": "ad450da2d1e9b2bf1d064933c16d60cfddd859fe6664ca67102b40569deaaca9",
+      "size_bytes": 6164
+    },
+    {
+      "path": "results/simulator/qpu-source-20260826T035950Z/run_manifest.json",
+      "sha256": "6e77dd6f27898d4232daa3331b17d8c9cf82958e25f270bc589b9d38a4ad0e37",
+      "size_bytes": 729
+    },
+    {
+      "path": "results/simulator/qpu-source/qaoa_result.json",
+      "sha256": "ad0d6a90185571f4537005573d083f069b78f02303d20f534d688138e06d9469",
+      "size_bytes": 6164
+    },
+    {
+      "path": "results/simulator/qpu-source/run_manifest.json",
+      "sha256": "8993dcfe5e2bbf4a77aab33e5709f3e78bc045b2e6aae57949fdab0bfec9554a",
+      "size_bytes": 729
+    },
+    {
+      "path": "results/simulator/12q-source-20260827T072605Z/checksums.sha256",
+      "sha256": "6e76e2274dbea8fe3eaba0c90dd99ce5f0cc794aa7c5e1ddb8066a710ad10765",
+      "size_bytes": 249
+    },
+    {
+      "path": "results/simulator/12q-source-20260827T072605Z/evaluation.json",
+      "sha256": "f10f7bffb1a262e52817d96d67e50c8b8e1437cdb84ef3892713f414c87ee073",
+      "size_bytes": 518
+    },
+    {
+      "path": "results/simulator/12q-source-20260827T072605Z/qaoa_result.json",
+      "sha256": "d9a84fabf45c808207019b971e4ee6d524044d251146d8d6281434f83b9bad9d",
+      "size_bytes": 375088
+    },
+    {
+      "path": "results/simulator/12q-source-20260827T072605Z/run_manifest.json",
+      "sha256": "1e855e11ebdb0d340ce9c55220b01270918a44a4d91f5960041c50c5f9d722cf",
+      "size_bytes": 729
+    }
+  ],
+  "pilot_only": true,
+  "reason": "different logical-qubit scales use different adder problem instances",
+  "schema_version": "1.0"
+}
+

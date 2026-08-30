@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "status": "BENCHMARK_DEFINED_SYNTHETIC_CONSTRAINTS",
+  "toolchain": {
+    "container": "openroad/orfs@sha256:16470cea1d346bfa245e402108995a4f04a1e54fe7c7bb7441774d7f6a2ece29",
+    "platform": "linux/amd64",
+    "yosys": "0.67 (git sha1 2d1509d1b)",
+    "openroad": "26Q3-1510-g6cb3f2b704",
+    "opensta": "3.1.0"
+  },
+  "design": {
+    "top": "carry_select_adder",
+    "parameters": {"DATA_WIDTH": 16, "BLOCK_SIZE": 4}
+  },
+  "liberty": {
+    "path": "../csla4_nangate45_v1/library/NangateOpenCellLibrary_typical.lib",
+    "container_path": "/work/benchmarks/csla4_nangate45_v1/library/NangateOpenCellLibrary_typical.lib",
+    "sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "corner": "typical/TypTyp",
+    "voltage_v": 1.1,
+    "temperature_c": 25.0
+  },
+  "synthesis": {
+    "hierarchy": "flatten",
+    "mapping": "yosys synth; dfflibmap; abc -liberty",
+    "optimization": "default deterministic Yosys synth/ABC passes; no retiming",
+    "random_seed": null
+  },
+  "constraints": {
+    "provenance": "BENCHMARK-DEFINED SYNTHETIC; original study conditions unavailable",
+    "virtual_clock_period_ns": 10.0,
+    "input_delay_ns": 0.0,
+    "output_delay_ns": 0.0,
+    "input_driver_cell": "BUF_X1",
+    "input_driver_pin": "A",
+    "output_load_ff": 3.898636,
+    "max_fanout": 10,
+    "max_transition_ns": 0.5,
+    "parasitics": "NONE; zero interconnect parasitic delay/capacitance",
+    "activity_model": "NONE; activity_policy_v1 excludes dynamic power from benchmark v1"
+  }
+}

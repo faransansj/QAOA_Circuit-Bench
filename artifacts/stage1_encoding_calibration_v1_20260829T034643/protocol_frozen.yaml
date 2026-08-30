@@ -1,0 +1,77 @@
+schema_version: 1
+id: encoding_development_v1
+stage: 1_ENCODING_DEVELOPMENT_AND_CALIBRATION
+status: READY_FOR_STAGE_1
+research_question: >-
+  RQ-E: for the same circuit-optimization search space, how do one-hot and compact
+  encodings change the QAOA landscape and hardware execution cost and quality?
+benchmark: benchmarks/csla_nangate45_repro_v1
+comparison_unit:
+  primary: SAME_UNDERLYING_OPTIMIZATION_SUBPROBLEM
+  fixed:
+    - active_instances
+    - legal_sizing_options
+    - objective
+  equal_qubit_count_required: false
+scale_classes:
+  active_set_artifact: protocols/stage1_active_sets_v1.json
+  selection_policy: balanced_nested_lexicographic
+  nested: true
+  balanced_option_arities: true
+  sizes:
+    Small: {active_instances: 4, one_hot_qubits: 10, compact_qubits: 6}
+    Medium: {active_instances: 8, one_hot_qubits: 20, compact_qubits: 12}
+    Large: {active_instances: 12, one_hot_qubits: 30, compact_qubits: 18}
+encodings:
+  one_hot:
+    status: FROZEN_REFERENCE_V1
+    sizing_variables: 231
+  compact_v1:
+    status: FROZEN_V1
+    two_option_instances: 36
+    bits_per_two_option_instance: 1
+    three_option_instances: 53
+    bits_per_three_option_instance: 2
+    final_variable_count: 142
+required_validation:
+  - legal_assignment_bijection_and_decoding
+  - classical_objective_energy_parity
+  - exact_optimum_parity
+  - invalid_compact_state_handling
+  - qubo_coefficient_range
+  - qubo_interaction_edge_count
+  - ideal_qaoa_expectation
+  - feasible_probability
+  - optimum_and_near_optimum_hit_probability
+  - transpiled_depth
+  - two_qubit_gate_count
+entry_gate:
+  classical_problem_preservation: PASS
+  evidence: benchmarks/csla_nangate45_repro_v1/validation/encoding_parity_v1.json
+  benchmark_state: FROZEN
+  compact_encoding_state: FROZEN_V1
+qaoa_protocol:
+  depth_p: 1
+  optimizer: COBYLA
+  max_iterations_per_restart: 40
+  restarts: 8
+  initialization_seed: 0
+  optimizer_seed: 0
+  same_initial_points_across_encodings: true
+  optimize_each_encoding_independently: true
+  primary_parameter_rule: lowest_ideal_expectation_across_restarts
+near_optimum:
+  threshold: E <= E_exact_min + 0.01 * (E_legal_max - E_exact_min)
+  exact_optimum_hit_probability: report_separately
+transpilation:
+  backend: ibm_pittsburgh
+  optimization_level: 1
+  seed_transpiler: 0
+  physical_layout: record
+  unavailable_policy: BLOCKED_NO_SUBSTITUTION
+stage_1_execution_state: PROTOCOL_FROZEN_READY_TO_RUN
+restrictions:
+  encoder_changes_after_freeze: forbidden
+  arbitrary_search_space_reduction: forbidden
+  qpu_result_driven_changes: forbidden
+  qpu_submission: forbidden

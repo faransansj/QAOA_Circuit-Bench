@@ -1,0 +1,1139 @@
+{
+  "buffer_analysis": {
+    "cell_output_net_count": 89,
+    "internal_cell_output_net_count": 71,
+    "internal_fanout_distribution": {
+      "1": 47,
+      "2": 21,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "internal_nets_fanout_at_least_2": 24,
+    "internal_nets_fanout_at_least_3": 3,
+    "internal_nets_over_current_max_fanout_10": 0,
+    "n_buffer_range": [
+      0,
+      89
+    ],
+    "primary_output_facing_net_count": 18,
+    "range_basis": "lower bound selects no insertion candidates; upper bound permits one binary insertion decision on every cell-output net, including output-facing nets",
+    "rule_status": "NOT_FROZEN"
+  },
+  "capacity_note": "capacity comparison only; routing and depth are not evaluated",
+  "equivalence_rule": "same Liberty input-pin set and exact normalized Boolean function per output pin",
+  "family_instance_count": {
+    "AND2": 9,
+    "AOI21": 10,
+    "MUX2": 5,
+    "NAND2": 10,
+    "NOR2": 8,
+    "OAI21": 8,
+    "OR2": 8,
+    "XNOR2": 24,
+    "XOR2": 7
+  },
+  "family_legal_sizing_options": {
+    "AND2": [
+      "AND2_X1",
+      "AND2_X2",
+      "AND2_X4"
+    ],
+    "AOI21": [
+      "AOI21_X1",
+      "AOI21_X2",
+      "AOI21_X4"
+    ],
+    "MUX2": [
+      "MUX2_X1",
+      "MUX2_X2"
+    ],
+    "NAND2": [
+      "NAND2_X1",
+      "NAND2_X2",
+      "NAND2_X4"
+    ],
+    "NOR2": [
+      "NOR2_X1",
+      "NOR2_X2",
+      "NOR2_X4"
+    ],
+    "OAI21": [
+      "OAI21_X1",
+      "OAI21_X2",
+      "OAI21_X4"
+    ],
+    "OR2": [
+      "OR2_X1",
+      "OR2_X2",
+      "OR2_X4"
+    ],
+    "XNOR2": [
+      "XNOR2_X1",
+      "XNOR2_X2"
+    ],
+    "XOR2": [
+      "XOR2_X1",
+      "XOR2_X2"
+    ]
+  },
+  "full_qaoa_capacity_156": false,
+  "instances": [
+    {
+      "current_cell": "NAND2_X1",
+      "family": "NAND2",
+      "instance": "_100_",
+      "legal_sizing_options": [
+        "NAND2_X1",
+        "NAND2_X2",
+        "NAND2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_101_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "OR2_X1",
+      "family": "OR2",
+      "instance": "_102_",
+      "legal_sizing_options": [
+        "OR2_X1",
+        "OR2_X2",
+        "OR2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "OR2_X1",
+      "family": "OR2",
+      "instance": "_103_",
+      "legal_sizing_options": [
+        "OR2_X1",
+        "OR2_X2",
+        "OR2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "OAI21_X1",
+      "family": "OAI21",
+      "instance": "_104_",
+      "legal_sizing_options": [
+        "OAI21_X1",
+        "OAI21_X2",
+        "OAI21_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_105_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "NAND2_X1",
+      "family": "NAND2",
+      "instance": "_106_",
+      "legal_sizing_options": [
+        "NAND2_X1",
+        "NAND2_X2",
+        "NAND2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "AND2_X1",
+      "family": "AND2",
+      "instance": "_107_",
+      "legal_sizing_options": [
+        "AND2_X1",
+        "AND2_X2",
+        "AND2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XOR2_X1",
+      "family": "XOR2",
+      "instance": "_108_",
+      "legal_sizing_options": [
+        "XOR2_X1",
+        "XOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "NOR2_X1",
+      "family": "NOR2",
+      "instance": "_109_",
+      "legal_sizing_options": [
+        "NOR2_X1",
+        "NOR2_X2",
+        "NOR2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "OR2_X1",
+      "family": "OR2",
+      "instance": "_110_",
+      "legal_sizing_options": [
+        "OR2_X1",
+        "OR2_X2",
+        "OR2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "AOI21_X1",
+      "family": "AOI21",
+      "instance": "_111_",
+      "legal_sizing_options": [
+        "AOI21_X1",
+        "AOI21_X2",
+        "AOI21_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_112_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "OAI21_X1",
+      "family": "OAI21",
+      "instance": "_113_",
+      "legal_sizing_options": [
+        "OAI21_X1",
+        "OAI21_X2",
+        "OAI21_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "AOI21_X1",
+      "family": "AOI21",
+      "instance": "_114_",
+      "legal_sizing_options": [
+        "AOI21_X1",
+        "AOI21_X2",
+        "AOI21_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_115_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "AND2_X1",
+      "family": "AND2",
+      "instance": "_116_",
+      "legal_sizing_options": [
+        "AND2_X1",
+        "AND2_X2",
+        "AND2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_117_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_118_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_119_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "XOR2_X1",
+      "family": "XOR2",
+      "instance": "_120_",
+      "legal_sizing_options": [
+        "XOR2_X1",
+        "XOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "OR2_X1",
+      "family": "OR2",
+      "instance": "_121_",
+      "legal_sizing_options": [
+        "OR2_X1",
+        "OR2_X2",
+        "OR2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "NOR2_X1",
+      "family": "NOR2",
+      "instance": "_122_",
+      "legal_sizing_options": [
+        "NOR2_X1",
+        "NOR2_X2",
+        "NOR2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "OAI21_X1",
+      "family": "OAI21",
+      "instance": "_123_",
+      "legal_sizing_options": [
+        "OAI21_X1",
+        "OAI21_X2",
+        "OAI21_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "AOI21_X1",
+      "family": "AOI21",
+      "instance": "_124_",
+      "legal_sizing_options": [
+        "AOI21_X1",
+        "AOI21_X2",
+        "AOI21_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "AOI21_X1",
+      "family": "AOI21",
+      "instance": "_125_",
+      "legal_sizing_options": [
+        "AOI21_X1",
+        "AOI21_X2",
+        "AOI21_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "NOR2_X1",
+      "family": "NOR2",
+      "instance": "_126_",
+      "legal_sizing_options": [
+        "NOR2_X1",
+        "NOR2_X2",
+        "NOR2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XOR2_X1",
+      "family": "XOR2",
+      "instance": "_127_",
+      "legal_sizing_options": [
+        "XOR2_X1",
+        "XOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "NOR2_X1",
+      "family": "NOR2",
+      "instance": "_128_",
+      "legal_sizing_options": [
+        "NOR2_X1",
+        "NOR2_X2",
+        "NOR2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XOR2_X1",
+      "family": "XOR2",
+      "instance": "_129_",
+      "legal_sizing_options": [
+        "XOR2_X1",
+        "XOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "AOI21_X1",
+      "family": "AOI21",
+      "instance": "_130_",
+      "legal_sizing_options": [
+        "AOI21_X1",
+        "AOI21_X2",
+        "AOI21_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "MUX2_X1",
+      "family": "MUX2",
+      "instance": "_131_",
+      "legal_sizing_options": [
+        "MUX2_X1",
+        "MUX2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "MUX2_X1",
+      "family": "MUX2",
+      "instance": "_132_",
+      "legal_sizing_options": [
+        "MUX2_X1",
+        "MUX2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_133_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_134_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "OR2_X1",
+      "family": "OR2",
+      "instance": "_135_",
+      "legal_sizing_options": [
+        "OR2_X1",
+        "OR2_X2",
+        "OR2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "NAND2_X1",
+      "family": "NAND2",
+      "instance": "_136_",
+      "legal_sizing_options": [
+        "NAND2_X1",
+        "NAND2_X2",
+        "NAND2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "AND2_X1",
+      "family": "AND2",
+      "instance": "_137_",
+      "legal_sizing_options": [
+        "AND2_X1",
+        "AND2_X2",
+        "AND2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "NOR2_X1",
+      "family": "NOR2",
+      "instance": "_138_",
+      "legal_sizing_options": [
+        "NOR2_X1",
+        "NOR2_X2",
+        "NOR2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "MUX2_X1",
+      "family": "MUX2",
+      "instance": "_139_",
+      "legal_sizing_options": [
+        "MUX2_X1",
+        "MUX2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "MUX2_X1",
+      "family": "MUX2",
+      "instance": "_140_",
+      "legal_sizing_options": [
+        "MUX2_X1",
+        "MUX2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "NAND2_X1",
+      "family": "NAND2",
+      "instance": "_141_",
+      "legal_sizing_options": [
+        "NAND2_X1",
+        "NAND2_X2",
+        "NAND2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "AND2_X1",
+      "family": "AND2",
+      "instance": "_142_",
+      "legal_sizing_options": [
+        "AND2_X1",
+        "AND2_X2",
+        "AND2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_143_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "NAND2_X1",
+      "family": "NAND2",
+      "instance": "_144_",
+      "legal_sizing_options": [
+        "NAND2_X1",
+        "NAND2_X2",
+        "NAND2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "AND2_X1",
+      "family": "AND2",
+      "instance": "_145_",
+      "legal_sizing_options": [
+        "AND2_X1",
+        "AND2_X2",
+        "AND2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "OR2_X1",
+      "family": "OR2",
+      "instance": "_146_",
+      "legal_sizing_options": [
+        "OR2_X1",
+        "OR2_X2",
+        "OR2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_147_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "AND2_X1",
+      "family": "AND2",
+      "instance": "_148_",
+      "legal_sizing_options": [
+        "AND2_X1",
+        "AND2_X2",
+        "AND2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "NAND2_X1",
+      "family": "NAND2",
+      "instance": "_149_",
+      "legal_sizing_options": [
+        "NAND2_X1",
+        "NAND2_X2",
+        "NAND2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "OAI21_X1",
+      "family": "OAI21",
+      "instance": "_150_",
+      "legal_sizing_options": [
+        "OAI21_X1",
+        "OAI21_X2",
+        "OAI21_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "AOI21_X1",
+      "family": "AOI21",
+      "instance": "_151_",
+      "legal_sizing_options": [
+        "AOI21_X1",
+        "AOI21_X2",
+        "AOI21_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "NAND2_X1",
+      "family": "NAND2",
+      "instance": "_152_",
+      "legal_sizing_options": [
+        "NAND2_X1",
+        "NAND2_X2",
+        "NAND2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "OAI21_X1",
+      "family": "OAI21",
+      "instance": "_153_",
+      "legal_sizing_options": [
+        "OAI21_X1",
+        "OAI21_X2",
+        "OAI21_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XOR2_X1",
+      "family": "XOR2",
+      "instance": "_154_",
+      "legal_sizing_options": [
+        "XOR2_X1",
+        "XOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "NOR2_X1",
+      "family": "NOR2",
+      "instance": "_155_",
+      "legal_sizing_options": [
+        "NOR2_X1",
+        "NOR2_X2",
+        "NOR2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_156_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "AOI21_X1",
+      "family": "AOI21",
+      "instance": "_157_",
+      "legal_sizing_options": [
+        "AOI21_X1",
+        "AOI21_X2",
+        "AOI21_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "OAI21_X1",
+      "family": "OAI21",
+      "instance": "_158_",
+      "legal_sizing_options": [
+        "OAI21_X1",
+        "OAI21_X2",
+        "OAI21_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "MUX2_X1",
+      "family": "MUX2",
+      "instance": "_159_",
+      "legal_sizing_options": [
+        "MUX2_X1",
+        "MUX2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_71_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "OR2_X1",
+      "family": "OR2",
+      "instance": "_72_",
+      "legal_sizing_options": [
+        "OR2_X1",
+        "OR2_X2",
+        "OR2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "NAND2_X1",
+      "family": "NAND2",
+      "instance": "_73_",
+      "legal_sizing_options": [
+        "NAND2_X1",
+        "NAND2_X2",
+        "NAND2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XOR2_X1",
+      "family": "XOR2",
+      "instance": "_74_",
+      "legal_sizing_options": [
+        "XOR2_X1",
+        "XOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "NOR2_X1",
+      "family": "NOR2",
+      "instance": "_75_",
+      "legal_sizing_options": [
+        "NOR2_X1",
+        "NOR2_X2",
+        "NOR2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "AND2_X1",
+      "family": "AND2",
+      "instance": "_76_",
+      "legal_sizing_options": [
+        "AND2_X1",
+        "AND2_X2",
+        "AND2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "AOI21_X1",
+      "family": "AOI21",
+      "instance": "_77_",
+      "legal_sizing_options": [
+        "AOI21_X1",
+        "AOI21_X2",
+        "AOI21_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_78_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_79_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_80_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_81_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "AND2_X1",
+      "family": "AND2",
+      "instance": "_82_",
+      "legal_sizing_options": [
+        "AND2_X1",
+        "AND2_X2",
+        "AND2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "NAND2_X1",
+      "family": "NAND2",
+      "instance": "_83_",
+      "legal_sizing_options": [
+        "NAND2_X1",
+        "NAND2_X2",
+        "NAND2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_84_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "AOI21_X1",
+      "family": "AOI21",
+      "instance": "_85_",
+      "legal_sizing_options": [
+        "AOI21_X1",
+        "AOI21_X2",
+        "AOI21_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_86_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "NAND2_X1",
+      "family": "NAND2",
+      "instance": "_87_",
+      "legal_sizing_options": [
+        "NAND2_X1",
+        "NAND2_X2",
+        "NAND2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "OR2_X1",
+      "family": "OR2",
+      "instance": "_88_",
+      "legal_sizing_options": [
+        "OR2_X1",
+        "OR2_X2",
+        "OR2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_89_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "OAI21_X1",
+      "family": "OAI21",
+      "instance": "_90_",
+      "legal_sizing_options": [
+        "OAI21_X1",
+        "OAI21_X2",
+        "OAI21_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_91_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_92_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "OAI21_X1",
+      "family": "OAI21",
+      "instance": "_93_",
+      "legal_sizing_options": [
+        "OAI21_X1",
+        "OAI21_X2",
+        "OAI21_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XOR2_X1",
+      "family": "XOR2",
+      "instance": "_94_",
+      "legal_sizing_options": [
+        "XOR2_X1",
+        "XOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "NOR2_X1",
+      "family": "NOR2",
+      "instance": "_95_",
+      "legal_sizing_options": [
+        "NOR2_X1",
+        "NOR2_X2",
+        "NOR2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_96_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    },
+    {
+      "current_cell": "AOI21_X1",
+      "family": "AOI21",
+      "instance": "_97_",
+      "legal_sizing_options": [
+        "AOI21_X1",
+        "AOI21_X2",
+        "AOI21_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "AND2_X1",
+      "family": "AND2",
+      "instance": "_98_",
+      "legal_sizing_options": [
+        "AND2_X1",
+        "AND2_X2",
+        "AND2_X4"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 3
+    },
+    {
+      "current_cell": "XNOR2_X1",
+      "family": "XNOR2",
+      "instance": "_99_",
+      "legal_sizing_options": [
+        "XNOR2_X1",
+        "XNOR2_X2"
+      ],
+      "non_optimizable_reason": null,
+      "option_count": 2
+    }
+  ],
+  "n_aux": 0,
+  "n_aux_reason": "one-hot exactly-one penalties are quadratic and need no auxiliary bits",
+  "n_natural_range": [
+    231,
+    320
+  ],
+  "n_sizing": 231,
+  "n_total_range": [
+    231,
+    320
+  ],
+  "non_optimizable_instance_count": 0,
+  "non_optimizable_reasons": {},
+  "optimizable_instance_count": 89,
+  "option_count_distribution": {
+    "2": 36,
+    "3": 53
+  },
+  "schema_version": 1,
+  "source_sha256": {
+    "liberty": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "mapped_json": "f499934d7de5be553bef909f0f15cfd2141ba731ad46b715bf14c70f50aa7c5a"
+  },
+  "status": "ENUMERATED_NOT_FROZEN"
+}

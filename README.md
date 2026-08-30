@@ -49,6 +49,12 @@ uv run qcb freeze benchmarks/draft/v0.1.0 \
 
 Generation performs an independent seeded regeneration and compares canonical content hashes. Freeze fails unless mandatory gates pass, writes SHA-256 checksums, and refuses to overwrite an existing semantic version.
 
+## Research roadmap
+
+Path A keeps the legacy 109-variable CSLA as non-blocking forensic recovery; no core provenance artifact has been found. Path B sizing-only benchmark v1 is frozen from the approved 16-bit CSLA RTL, pinned NanGate45 Liberty, and deterministic 89-cell mapped netlist. Canonical counts are `N_onehot=231` and `N_compact=142`, with no auxiliary variables. Buffer insertion is deferred to v2 and dynamic power is excluded from v1.
+
+Research is separated into: (1) problem-matched one-hot/compact encoding calibration under RQ-E, (2) main scaling with one frozen compact encoding under RQ-S, and (3) a post-scaling problem-matched encoding cross-check. The archived 6Q/12Q/24Q `pilot_scaling_v1` runs validate only the pipeline because they use different problem instances. See [`docs/research-objectives.md`](docs/research-objectives.md), [`docs/RQ_QAOA_SCALING_SWEET_SPOT.md`](docs/RQ_QAOA_SCALING_SWEET_SPOT.md), and [`docs/BENCHMARK_CONSTRUCTION.md`](docs/BENCHMARK_CONSTRUCTION.md).
+
 ## IBM QPU path
 
 `qcb run-qpu` loads fixed parameters from a verified ideal simulator result. Use `--transpile-only` for a no-submission preflight; real submission additionally requires `--confirm-hardware`. Raw Qiskit counts and canonical variable-order counts are both preserved under `results/hardware/`. See [`docs/HARDWARE_EXECUTION.md`](docs/HARDWARE_EXECUTION.md), the first [IBM QPU smoke report](docs/HARDWARE_SMOKE_20260826.md), the [12Q validation](docs/HARDWARE_12Q_PREFLIGHT_20260827.md), and the [24Q preflight](docs/HARDWARE_24Q_PREFLIGHT_20260827.md).

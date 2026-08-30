@@ -1,5 +1,8 @@
 id: scaling_v1_024q
-status: preflight_complete
+status: archived_as_pilot
+pilot_only: true
+pilot_reason: different adder problem instance from 6Q and 12Q; not a restriction of one fixed full QUBO
+main_sweet_spot_conclusion_eligible: false
 parent_protocol: protocols/scaling/protocol.yaml
 benchmark: benchmarks/v0.1.0
 problem_id: adder_block_select_n32_b8_seed0004
@@ -38,6 +41,15 @@ transpile_result:
   mean_readout_error: 0.006505330403645833
   mean_two_qubit_gate_error: 0.0020535424719292654
   routing_growth_gate: pass
+hardware_result:
+  job_id: da80v7esidac73aftslg
+  status: DONE
+  retrieved_without_resubmission: true
+  mean_sampled_qubo_energy: 19.44364853517138
+  simulator_expectation: 17.95230516981058
+  energy_gap: 1.4913433653608017
+  feasible_probability: 0.03564453125
+  best_feasible_application_cost: 0.8875
 hardware:
   backend: ibm_pittsburgh
   shots: 4096

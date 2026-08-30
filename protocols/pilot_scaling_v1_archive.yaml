@@ -1,0 +1,31 @@
+schema_version: 1
+id: pilot_scaling_v1_archive
+status: archived
+pilot_only: true
+reason: 6Q, 12Q, and 24Q used different adder instances instead of one frozen Path B benchmark and encoding
+main_sweet_spot_conclusion_eligible: false
+raw_artifact_policy:
+  move_existing_files: false
+  modify_existing_raw_counts: false
+  index_paths_and_sha256: true
+  automatic_resubmission: false
+archive_root: results/hardware/pilot_scaling_v1
+archive_artifacts:
+  manifest: results/hardware/pilot_scaling_v1/manifest.json
+  summary: results/hardware/pilot_scaling_v1/summary.json
+  artifact_index: results/hardware/pilot_scaling_v1/existing_artifact_index.json
+pilot_scales:
+  - logical_qubits: 6
+    problem_id: adder_block_select_n4_b2_seed0001
+    classification: pipeline_and_repeatability_pilot
+  - logical_qubits: 12
+    problem_id: adder_block_select_n8_b4_seed0002
+    classification: hardware_scaling_pilot
+  - logical_qubits: 24
+    problem_id: adder_block_select_n32_b8_seed0004
+    classification: hardware_scaling_pilot
+    job_id: da80v7esidac73aftslg
+    job_status: DONE
+    automatic_resubmission: false
+exclusion_reason: problem identity changes with scale, so observed differences confound active scale with application instance
+superseded_by: protocols/csla109_scaling_v1.yaml

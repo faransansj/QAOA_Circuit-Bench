@@ -1,0 +1,1239 @@
+{
+  "backend_error": null,
+  "backend_substitution": null,
+  "cases": [
+    {
+      "active_instances": [
+        "_100_",
+        "_101_",
+        "_102_",
+        "_105_"
+      ],
+      "calibration": {
+        "exact_legal_maximum": 0.21963846241052565,
+        "exact_legal_minimum": 0.19325388528865162,
+        "exact_optimum_hit_probability": 0.009180268496621485,
+        "feasible_probability": 0.3278592850926689,
+        "ideal_expectation": 7.5327314554753,
+        "legal_assignment_count": 36,
+        "near_optimum_hit_probability": 0.009180268496621485,
+        "near_optimum_threshold": 0.19351773105987036,
+        "primary_parameters": [
+          1.0796466962601803,
+          2.787080922914215
+        ],
+        "restarts": [
+          {
+            "evaluations": 40,
+            "ideal_expectation": 15.578604260326236,
+            "initial_parameters": [
+              2.669044568875218,
+              1.742337736751427
+            ],
+            "optimal_parameters": [
+              2.7076090653182314,
+              1.904578806936993
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 13.017196530384277,
+            "initial_parameters": [
+              0.23726047354031882,
+              1.0536503869655947
+            ],
+            "optimal_parameters": [
+              0.24708424141394122,
+              1.1636607213122911
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 14.993276851997548,
+            "initial_parameters": [
+              1.9978948088264865,
+              0.10114615632630007
+            ],
+            "optimal_parameters": [
+              2.2211662668165344,
+              1.2701439745147896
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 10.036487062980818,
+            "initial_parameters": [
+              2.8793066324201018,
+              0.8417023984439729
+            ],
+            "optimal_parameters": [
+              4.026938540673188,
+              2.8157086591298355
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 7.919841198365134,
+            "initial_parameters": [
+              1.070000983125982,
+              1.950352056770911
+            ],
+            "optimal_parameters": [
+              1.379675910908864,
+              2.793067420522026
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 39,
+            "ideal_expectation": 14.876284584561457,
+            "initial_parameters": [
+              2.1994601548875052,
+              1.4052726783145526
+            ],
+            "optimal_parameters": [
+              2.215192172491352,
+              1.2207806893050452
+            ],
+            "optimizer_success": true
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 8.376842420297304,
+            "initial_parameters": [
+              1.934770171552224,
+              0.38990846110570165
+            ],
+            "optimal_parameters": [
+              1.8723848053405363,
+              0.34301760953094307
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 7.5327314554753,
+            "initial_parameters": [
+              0.16199218723358536,
+              1.9242757634463539
+            ],
+            "optimal_parameters": [
+              1.0796466962601803,
+              2.787080922914215
+            ],
+            "optimizer_success": false
+          }
+        ]
+      },
+      "encoding": "one_hot_v1",
+      "qubits": 10,
+      "qubo_coefficient_maximum": 12.764171291808637,
+      "qubo_coefficient_maximum_absolute": 12.764171291808637,
+      "qubo_coefficient_minimum": -6.3788366976974995,
+      "qubo_interaction_edge_count": 8,
+      "qubo_offset": 25.328015715108723,
+      "scale": "small",
+      "transpilation": {
+        "backend_calibration_timestamp": "2026-08-29T03:30:55+09:00",
+        "backend_name": "ibm_pittsburgh",
+        "backend_num_qubits": 156,
+        "gate_counts": {
+          "barrier": 1,
+          "cz": 22,
+          "measure": 10,
+          "rz": 84,
+          "sx": 60
+        },
+        "initial_layout": [
+          3,
+          2,
+          4,
+          73,
+          74,
+          25,
+          37,
+          24,
+          47,
+          46
+        ],
+        "logical_qubits": 10,
+        "mean_readout_error": 0.00380859375,
+        "mean_two_qubit_gate_error": 0.001489636878716498,
+        "optimization_level": 1,
+        "physical_qubits": [
+          4,
+          2,
+          3,
+          73,
+          74,
+          37,
+          25,
+          24,
+          47,
+          46
+        ],
+        "transpiled_depth": 45,
+        "transpiled_size": 176,
+        "transpiler_seed": 0,
+        "two_qubit_gate_count": 22
+      }
+    },
+    {
+      "active_instances": [
+        "_100_",
+        "_101_",
+        "_102_",
+        "_105_"
+      ],
+      "calibration": {
+        "exact_legal_maximum": 0.21963846241005539,
+        "exact_legal_minimum": 0.1932538852881848,
+        "exact_optimum_hit_probability": 0.038366014889992174,
+        "feasible_probability": 0.999986892057782,
+        "ideal_expectation": 0.20487387998722675,
+        "legal_assignment_count": 36,
+        "near_optimum_hit_probability": 0.038366014889992174,
+        "near_optimum_threshold": 0.1935177310594035,
+        "primary_parameters": [
+          2.1757563882314295,
+          2.685996423141921
+        ],
+        "restarts": [
+          {
+            "evaluations": 37,
+            "ideal_expectation": 0.20511364798579443,
+            "initial_parameters": [
+              2.669044568875218,
+              1.742337736751427
+            ],
+            "optimal_parameters": [
+              3.7259221455680995,
+              0.45099902969582784
+            ],
+            "optimizer_success": true
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 0.20493931441607557,
+            "initial_parameters": [
+              0.23726047354031882,
+              1.0536503869655947
+            ],
+            "optimal_parameters": [
+              0.2089477209398599,
+              2.6904110299173927
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 0.2049275359706959,
+            "initial_parameters": [
+              1.9978948088264865,
+              0.10114615632630007
+            ],
+            "optimal_parameters": [
+              1.1922287543370398,
+              -0.4551443577506061
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 0.2050628634397105,
+            "initial_parameters": [
+              2.8793066324201018,
+              0.8417023984439729
+            ],
+            "optimal_parameters": [
+              2.7423163963940023,
+              0.45151512497789525
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 0.20492480943115862,
+            "initial_parameters": [
+              1.070000983125982,
+              1.950352056770911
+            ],
+            "optimal_parameters": [
+              2.1760398758369743,
+              2.6909896080560993
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 0.20487387998722675,
+            "initial_parameters": [
+              2.1994601548875052,
+              1.4052726783145526
+            ],
+            "optimal_parameters": [
+              2.1757563882314295,
+              2.685996423141921
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 0.20507732096748754,
+            "initial_parameters": [
+              1.934770171552224,
+              0.38990846110570165
+            ],
+            "optimal_parameters": [
+              1.7583407703911387,
+              0.44961123929681457
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 0.20493056867535495,
+            "initial_parameters": [
+              0.16199218723358536,
+              1.9242757634463539
+            ],
+            "optimal_parameters": [
+              0.20849419662476035,
+              2.69015856885325
+            ],
+            "optimizer_success": false
+          }
+        ]
+      },
+      "encoding": "compact_v1",
+      "qubits": 6,
+      "qubo_coefficient_maximum": 6.3820856459043185,
+      "qubo_coefficient_maximum_absolute": 6.3820856459043185,
+      "qubo_coefficient_minimum": 0.0022417076717351596,
+      "qubo_interaction_edge_count": 2,
+      "qubo_offset": 0.1932538852881848,
+      "scale": "small",
+      "transpilation": {
+        "backend_calibration_timestamp": "2026-08-29T03:30:55+09:00",
+        "backend_name": "ibm_pittsburgh",
+        "backend_num_qubits": 156,
+        "gate_counts": {
+          "barrier": 1,
+          "cz": 4,
+          "measure": 6,
+          "rz": 32,
+          "sx": 20
+        },
+        "initial_layout": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "logical_qubits": 6,
+        "mean_readout_error": 0.00445556640625,
+        "mean_two_qubit_gate_error": 0.0026355237418047685,
+        "optimization_level": 1,
+        "physical_qubits": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "transpiled_depth": 18,
+        "transpiled_size": 62,
+        "transpiler_seed": 0,
+        "two_qubit_gate_count": 4
+      }
+    },
+    {
+      "active_instances": [
+        "_100_",
+        "_101_",
+        "_102_",
+        "_103_",
+        "_104_",
+        "_105_",
+        "_108_",
+        "_112_"
+      ],
+      "calibration": {
+        "exact_legal_maximum": 0.24781087304651805,
+        "exact_legal_minimum": 0.19325388528866938,
+        "exact_optimum_hit_probability": 7.432495235022825e-05,
+        "feasible_probability": 0.09618277957312447,
+        "ideal_expectation": 14.557201819366039,
+        "legal_assignment_count": 1296,
+        "near_optimum_hit_probability": 7.432495235022825e-05,
+        "near_optimum_threshold": 0.19379945516624786,
+        "primary_parameters": [
+          0.0873225570091609,
+          2.7736528319341165
+        ],
+        "restarts": [
+          {
+            "evaluations": 40,
+            "ideal_expectation": 29.72509532516843,
+            "initial_parameters": [
+              2.669044568875218,
+              1.742337736751427
+            ],
+            "optimal_parameters": [
+              3.8619436340957787,
+              1.8511272252817028
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 29.52043742260426,
+            "initial_parameters": [
+              0.23726047354031882,
+              1.0536503869655947
+            ],
+            "optimal_parameters": [
+              1.2262910195132988,
+              1.1246068734252623
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 29.618275528322798,
+            "initial_parameters": [
+              1.9978948088264865,
+              0.10114615632630007
+            ],
+            "optimal_parameters": [
+              2.0793831365981696,
+              1.3066667490860355
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 34,
+            "ideal_expectation": 29.725029111624274,
+            "initial_parameters": [
+              2.8793066324201018,
+              0.8417023984439729
+            ],
+            "optimal_parameters": [
+              3.8620768961014136,
+              1.851858305672026
+            ],
+            "optimizer_success": true
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 17.645813338830074,
+            "initial_parameters": [
+              1.070000983125982,
+              1.950352056770911
+            ],
+            "optimal_parameters": [
+              1.0978543535095011,
+              2.7999138344475973
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 29.618250623677724,
+            "initial_parameters": [
+              2.1994601548875052,
+              1.4052726783145526
+            ],
+            "optimal_parameters": [
+              2.0792697907765794,
+              1.3065568252388218
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 19.55514626843485,
+            "initial_parameters": [
+              1.934770171552224,
+              0.38990846110570165
+            ],
+            "optimal_parameters": [
+              1.3553767491993534,
+              -0.3401284000405054
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 14.557201819366039,
+            "initial_parameters": [
+              0.16199218723358536,
+              1.9242757634463539
+            ],
+            "optimal_parameters": [
+              0.0873225570091609,
+              2.7736528319341165
+            ],
+            "optimizer_success": false
+          }
+        ]
+      },
+      "encoding": "one_hot_v1",
+      "qubits": 20,
+      "qubo_coefficient_maximum": 12.764171291808637,
+      "qubo_coefficient_maximum_absolute": 12.764171291808637,
+      "qubo_coefficient_minimum": -6.3788366976974995,
+      "qubo_interaction_edge_count": 16,
+      "qubo_offset": 45.61750876865957,
+      "scale": "medium",
+      "transpilation": {
+        "backend_calibration_timestamp": "2026-08-29T03:30:55+09:00",
+        "backend_name": "ibm_pittsburgh",
+        "backend_num_qubits": 156,
+        "gate_counts": {
+          "barrier": 1,
+          "cz": 44,
+          "measure": 20,
+          "rz": 172,
+          "sx": 122
+        },
+        "initial_layout": [
+          3,
+          2,
+          4,
+          1,
+          0,
+          23,
+          16,
+          22,
+          6,
+          5,
+          7,
+          21,
+          36,
+          20,
+          46,
+          47,
+          73,
+          74,
+          59,
+          55
+        ],
+        "logical_qubits": 20,
+        "mean_readout_error": 0.0073974609375,
+        "mean_two_qubit_gate_error": 0.0025203836419961803,
+        "optimization_level": 1,
+        "physical_qubits": [
+          4,
+          2,
+          3,
+          1,
+          0,
+          22,
+          16,
+          23,
+          7,
+          5,
+          6,
+          36,
+          21,
+          20,
+          46,
+          47,
+          73,
+          74,
+          59,
+          55
+        ],
+        "transpiled_depth": 45,
+        "transpiled_size": 358,
+        "transpiler_seed": 0,
+        "two_qubit_gate_count": 44
+      }
+    },
+    {
+      "active_instances": [
+        "_100_",
+        "_101_",
+        "_102_",
+        "_103_",
+        "_104_",
+        "_105_",
+        "_108_",
+        "_112_"
+      ],
+      "calibration": {
+        "exact_legal_maximum": 0.24781087304603697,
+        "exact_legal_minimum": 0.1932538852881848,
+        "exact_optimum_hit_probability": 0.0014597810283344477,
+        "feasible_probability": 0.999995890808011,
+        "ideal_expectation": 0.21742978078133327,
+        "legal_assignment_count": 1296,
+        "near_optimum_hit_probability": 0.0014597810283344477,
+        "near_optimum_threshold": 0.19379945516576333,
+        "primary_parameters": [
+          2.1756607342169283,
+          2.6880363538892427
+        ],
+        "restarts": [
+          {
+            "evaluations": 38,
+            "ideal_expectation": 0.21816111951281186,
+            "initial_parameters": [
+              2.669044568875218,
+              1.742337736751427
+            ],
+            "optimal_parameters": [
+              3.7254765549601996,
+              0.4507117315013221
+            ],
+            "optimizer_success": true
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 0.21766199071281297,
+            "initial_parameters": [
+              0.23726047354031882,
+              1.0536503869655947
+            ],
+            "optimal_parameters": [
+              0.20859344493583323,
+              2.6899501600395372
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 0.21753928457042102,
+            "initial_parameters": [
+              1.9978948088264865,
+              0.10114615632630007
+            ],
+            "optimal_parameters": [
+              1.1922233315780477,
+              -0.4536178901687182
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 0.2180159767147092,
+            "initial_parameters": [
+              2.8793066324201018,
+              0.8417023984439729
+            ],
+            "optimal_parameters": [
+              2.741913216747672,
+              0.45133435358062846
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 0.21743535426945926,
+            "initial_parameters": [
+              1.070000983125982,
+              1.950352056770911
+            ],
+            "optimal_parameters": [
+              2.1758209634403682,
+              2.6879634503902357
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 36,
+            "ideal_expectation": 0.21742978078133327,
+            "initial_parameters": [
+              2.1994601548875052,
+              1.4052726783145526
+            ],
+            "optimal_parameters": [
+              2.1756607342169283,
+              2.6880363538892427
+            ],
+            "optimizer_success": true
+          },
+          {
+            "evaluations": 39,
+            "ideal_expectation": 0.21787750571630457,
+            "initial_parameters": [
+              1.934770171552224,
+              0.38990846110570165
+            ],
+            "optimal_parameters": [
+              1.758480922457642,
+              0.4517340516169824
+            ],
+            "optimizer_success": true
+          },
+          {
+            "evaluations": 38,
+            "ideal_expectation": 0.2176342088495275,
+            "initial_parameters": [
+              0.16199218723358536,
+              1.9242757634463539
+            ],
+            "optimal_parameters": [
+              0.20859618499321034,
+              2.688856866775047
+            ],
+            "optimizer_success": true
+          }
+        ]
+      },
+      "encoding": "compact_v1",
+      "qubits": 12,
+      "qubo_coefficient_maximum": 6.3820856459043185,
+      "qubo_coefficient_maximum_absolute": 6.3820856459043185,
+      "qubo_coefficient_minimum": 0.0022417076717351596,
+      "qubo_interaction_edge_count": 4,
+      "qubo_offset": 0.1932538852881848,
+      "scale": "medium",
+      "transpilation": {
+        "backend_calibration_timestamp": "2026-08-29T03:30:55+09:00",
+        "backend_name": "ibm_pittsburgh",
+        "backend_num_qubits": 156,
+        "gate_counts": {
+          "barrier": 1,
+          "cz": 8,
+          "measure": 12,
+          "rz": 64,
+          "sx": 40
+        },
+        "initial_layout": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "logical_qubits": 12,
+        "mean_readout_error": 0.012980143229166666,
+        "mean_two_qubit_gate_error": 0.007648395136366492,
+        "optimization_level": 1,
+        "physical_qubits": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "transpiled_depth": 18,
+        "transpiled_size": 124,
+        "transpiler_seed": 0,
+        "two_qubit_gate_count": 8
+      }
+    },
+    {
+      "active_instances": [
+        "_100_",
+        "_101_",
+        "_102_",
+        "_103_",
+        "_104_",
+        "_105_",
+        "_106_",
+        "_107_",
+        "_108_",
+        "_112_",
+        "_115_",
+        "_117_"
+      ],
+      "calibration": {
+        "exact_legal_maximum": 0.27466958602363434,
+        "exact_legal_minimum": 0.19325388528875465,
+        "exact_optimum_hit_probability": 7.433131487078333e-07,
+        "feasible_probability": 0.034602905619027555,
+        "ideal_expectation": 21.64208041375069,
+        "legal_assignment_count": 46656,
+        "near_optimum_hit_probability": 7.433131487078333e-07,
+        "near_optimum_threshold": 0.19406804229610344,
+        "primary_parameters": [
+          0.09036135895593127,
+          2.7722383454503134
+        ],
+        "restarts": [
+          {
+            "evaluations": 40,
+            "ideal_expectation": 49.97145476461557,
+            "initial_parameters": [
+              2.669044568875218,
+              1.742337736751427
+            ],
+            "optimal_parameters": [
+              3.690468621984299,
+              1.8921106856676073
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 42.62193018317937,
+            "initial_parameters": [
+              0.23726047354031882,
+              1.0536503869655947
+            ],
+            "optimal_parameters": [
+              1.2321370031673307,
+              1.1803378642164248
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 46.00095935290428,
+            "initial_parameters": [
+              1.9978948088264865,
+              0.10114615632630007
+            ],
+            "optimal_parameters": [
+              2.0859001366435628,
+              1.3288224274385143
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 46.85765123268334,
+            "initial_parameters": [
+              2.8793066324201018,
+              0.8417023984439729
+            ],
+            "optimal_parameters": [
+              3.8566980514563003,
+              1.8203382316917058
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 25.219429225863223,
+            "initial_parameters": [
+              1.070000983125982,
+              1.950352056770911
+            ],
+            "optimal_parameters": [
+              1.0927348132102985,
+              2.7967310236325367
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 38,
+            "ideal_expectation": 46.00072893079158,
+            "initial_parameters": [
+              2.1994601548875052,
+              1.4052726783145526
+            ],
+            "optimal_parameters": [
+              2.0856856314047283,
+              1.3279008198011508
+            ],
+            "optimizer_success": true
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 25.218861228070068,
+            "initial_parameters": [
+              1.934770171552224,
+              0.38990846110570165
+            ],
+            "optimal_parameters": [
+              1.0930372578072685,
+              -0.34451154736301454
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 21.64208041375069,
+            "initial_parameters": [
+              0.16199218723358536,
+              1.9242757634463539
+            ],
+            "optimal_parameters": [
+              0.09036135895593127,
+              2.7722383454503134
+            ],
+            "optimizer_success": false
+          }
+        ]
+      },
+      "encoding": "one_hot_v1",
+      "qubits": 30,
+      "qubo_coefficient_maximum": 12.764171291808637,
+      "qubo_coefficient_maximum_absolute": 12.764171291808637,
+      "qubo_coefficient_minimum": -6.3788366976974995,
+      "qubo_interaction_edge_count": 24,
+      "qubo_offset": 70.7521105216705,
+      "scale": "large",
+      "transpilation": {
+        "backend_calibration_timestamp": "2026-08-29T03:30:55+09:00",
+        "backend_name": "ibm_pittsburgh",
+        "backend_num_qubits": 156,
+        "gate_counts": {
+          "barrier": 1,
+          "cz": 66,
+          "measure": 30,
+          "rz": 255,
+          "sx": 183
+        },
+        "initial_layout": [
+          4,
+          3,
+          2,
+          1,
+          0,
+          22,
+          23,
+          16,
+          6,
+          5,
+          7,
+          20,
+          21,
+          36,
+          8,
+          9,
+          25,
+          24,
+          26,
+          27,
+          17,
+          28,
+          37,
+          45,
+          47,
+          46,
+          73,
+          74,
+          59,
+          55
+        ],
+        "logical_qubits": 30,
+        "mean_readout_error": 0.009456380208333334,
+        "mean_two_qubit_gate_error": 0.004182615271072233,
+        "optimization_level": 1,
+        "physical_qubits": [
+          4,
+          2,
+          3,
+          1,
+          0,
+          22,
+          16,
+          23,
+          7,
+          5,
+          6,
+          20,
+          36,
+          21,
+          8,
+          9,
+          26,
+          24,
+          25,
+          28,
+          17,
+          27,
+          37,
+          45,
+          47,
+          46,
+          73,
+          74,
+          59,
+          55
+        ],
+        "transpiled_depth": 45,
+        "transpiled_size": 534,
+        "transpiler_seed": 0,
+        "two_qubit_gate_count": 66
+      }
+    },
+    {
+      "active_instances": [
+        "_100_",
+        "_101_",
+        "_102_",
+        "_103_",
+        "_104_",
+        "_105_",
+        "_106_",
+        "_107_",
+        "_108_",
+        "_112_",
+        "_115_",
+        "_117_"
+      ],
+      "calibration": {
+        "exact_legal_maximum": 0.2746695860230606,
+        "exact_legal_minimum": 0.1932538852881848,
+        "exact_optimum_hit_probability": 5.576582849095595e-05,
+        "feasible_probability": 0.9999947860524256,
+        "ideal_expectation": 0.22917384907505198,
+        "legal_assignment_count": 46656,
+        "near_optimum_hit_probability": 5.576582849095595e-05,
+        "near_optimum_threshold": 0.19406804229553357,
+        "primary_parameters": [
+          2.175762073145753,
+          2.6879688837687676
+        ],
+        "restarts": [
+          {
+            "evaluations": 40,
+            "ideal_expectation": 0.23025178727853876,
+            "initial_parameters": [
+              2.669044568875218,
+              1.742337736751427
+            ],
+            "optimal_parameters": [
+              3.7257184360461695,
+              0.45142278957551774
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 0.22988866282800294,
+            "initial_parameters": [
+              0.23726047354031882,
+              1.0536503869655947
+            ],
+            "optimal_parameters": [
+              0.20877730233257996,
+              2.686188776602812
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 0.22932886669675032,
+            "initial_parameters": [
+              1.9978948088264865,
+              0.10114615632630007
+            ],
+            "optimal_parameters": [
+              1.1921599789832977,
+              -0.45266410508971267
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 0.2300262244323267,
+            "initial_parameters": [
+              2.8793066324201018,
+              0.8417023984439729
+            ],
+            "optimal_parameters": [
+              2.7420399381420046,
+              0.45131359551953215
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 0.22924232622852214,
+            "initial_parameters": [
+              1.070000983125982,
+              1.950352056770911
+            ],
+            "optimal_parameters": [
+              2.175911514290515,
+              2.689279227377262
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 0.22917384907505198,
+            "initial_parameters": [
+              2.1994601548875052,
+              1.4052726783145526
+            ],
+            "optimal_parameters": [
+              2.175762073145753,
+              2.6879688837687676
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 40,
+            "ideal_expectation": 0.23008842858418163,
+            "initial_parameters": [
+              1.934770171552224,
+              0.38990846110570165
+            ],
+            "optimal_parameters": [
+              1.7584603951015318,
+              0.44931432799288945
+            ],
+            "optimizer_success": false
+          },
+          {
+            "evaluations": 33,
+            "ideal_expectation": 0.229481575036746,
+            "initial_parameters": [
+              0.16199218723358536,
+              1.9242757634463539
+            ],
+            "optimal_parameters": [
+              0.20859588789674274,
+              2.6890424358638754
+            ],
+            "optimizer_success": true
+          }
+        ]
+      },
+      "encoding": "compact_v1",
+      "qubits": 18,
+      "qubo_coefficient_maximum": 6.3820856459043185,
+      "qubo_coefficient_maximum_absolute": 6.3820856459043185,
+      "qubo_coefficient_minimum": 0.0022417076717351596,
+      "qubo_interaction_edge_count": 6,
+      "qubo_offset": 0.1932538852881848,
+      "scale": "large",
+      "transpilation": {
+        "backend_calibration_timestamp": "2026-08-29T03:30:55+09:00",
+        "backend_name": "ibm_pittsburgh",
+        "backend_num_qubits": 156,
+        "gate_counts": {
+          "barrier": 1,
+          "cz": 12,
+          "measure": 18,
+          "rz": 96,
+          "sx": 60
+        },
+        "initial_layout": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "logical_qubits": 18,
+        "mean_readout_error": 0.011467827690972222,
+        "mean_two_qubit_gate_error": 0.006178256178950613,
+        "optimization_level": 1,
+        "physical_qubits": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "transpiled_depth": 18,
+        "transpiled_size": 186,
+        "transpiler_seed": 0,
+        "two_qubit_gate_count": 12
+      }
+    }
+  ],
+  "initial_points": [
+    [
+      2.669044568875218,
+      1.742337736751427
+    ],
+    [
+      0.23726047354031882,
+      1.0536503869655947
+    ],
+    [
+      1.9978948088264865,
+      0.10114615632630007
+    ],
+    [
+      2.8793066324201018,
+      0.8417023984439729
+    ],
+    [
+      1.070000983125982,
+      1.950352056770911
+    ],
+    [
+      2.1994601548875052,
+      1.4052726783145526
+    ],
+    [
+      1.934770171552224,
+      0.38990846110570165
+    ],
+    [
+      0.16199218723358536,
+      1.9242757634463539
+    ]
+  ],
+  "protocol": {
+    "backend": "ibm_pittsburgh",
+    "depth_p": 1,
+    "initialization_seed": 0,
+    "max_iterations_per_restart": 40,
+    "near_optimum_fraction_of_legal_range": 0.01,
+    "optimization_level": 1,
+    "optimize_each_encoding_independently": true,
+    "optimizer": "COBYLA",
+    "optimizer_seed": 0,
+    "restarts": 8,
+    "same_initial_points_across_encodings": true,
+    "seed_transpiler": 0
+  },
+  "qpu_jobs_submitted": 0,
+  "schema_version": 1,
+  "source_sha256": {
+    "active_sets": "bd70c35b53c6d917d830308a63640dc116587f07f1f6ead9e538173b3e7c842f",
+    "benchmark_manifest": "19962f5a607a2a2fabf837a9e79a52716328247480157b0552c420e4df959833",
+    "protocol": "cacd042c2da0e7cdcc9678b05b7739160c4dff178f7160de2b9412183cfddb90",
+    "runner": "66025982a424bbf1633c4f4b57d07d647019f3d1c46047a80a177d49322c1fb4"
+  },
+  "status": "PASS"
+}

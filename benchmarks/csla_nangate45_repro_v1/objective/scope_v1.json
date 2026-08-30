@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "scope_id": "csla_nangate45_sizing_only_v1",
+  "status": "FROZEN_SCOPE",
+  "optimization_decisions": "gate sizing only",
+  "instance_count": 89,
+  "buffer_insertion": {
+    "included": false,
+    "disposition": "DEFERRED_TO_V2_EXTENSION",
+    "v1_variables": 0
+  },
+  "dynamic_power": {
+    "included": false,
+    "policy": "objective/activity_policy_v1.json"
+  },
+  "natural_one_hot_sizing_variables": 231,
+  "compact_sizing_estimate": 142,
+  "compact_sizing_estimate_is_final": false,
+  "final_compact_count_source": "future canonical compact encoder registry",
+  "change_policy": "Changing v1 scope requires a new benchmark version and a new validation/freeze cycle; hardware results cannot trigger a scope change."
+}

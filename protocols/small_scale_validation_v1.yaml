@@ -1,0 +1,19 @@
+schema_version: 1
+id: small_scale_validation_v1
+status: SUPERSEDED_AS_RESEARCH_PLAN
+superseded_by: protocols/encoding_development_v1.yaml
+reason: >-
+  Encoding calibration must compare one-hot and compact representations of the same
+  underlying subproblem; exact Small/Medium/Large sizes are intentionally not fixed yet.
+retained_checks:
+  - active_inactive_variable_handling
+  - frozen_reference_assignment_fixing
+  - qubo_slicing_with_offset_preservation
+  - qaoa_bit_ordering
+  - candidate_decoding
+  - full_assignment_merge
+  - feasibility_calculation
+  - independent_full_objective_evaluation
+  - simulator_hardware_artifact_schema_compatibility
+execution_authorized: false
+qpu_submission: forbidden

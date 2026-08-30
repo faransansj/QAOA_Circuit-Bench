@@ -1,0 +1,63 @@
+{
+  "benchmark_status": "FROZEN",
+  "freeze_allowed": true,
+  "gates": [
+    {
+      "evidence": "validation/functional_equivalence.json",
+      "id": "rtl_functional_correctness",
+      "status": "PASS"
+    },
+    {
+      "evidence": "validation/functional_equivalence.json",
+      "id": "mapped_netlist_validity",
+      "status": "PASS"
+    },
+    {
+      "evidence": "mapping/sizing_instances.csv",
+      "id": "variable_real_mapping",
+      "status": "PASS"
+    },
+    {
+      "evidence": "objective/option_coefficients.csv",
+      "id": "candidate_cells_in_liberty",
+      "status": "PASS"
+    },
+    {
+      "evidence": "validation/encoding_parity_v1.json",
+      "id": "one_hot_buffer_constraints",
+      "note": "sizing exactly-one checked; buffer excluded from v1",
+      "status": "PASS"
+    },
+    {
+      "evidence": "reference/reference_evaluation.json",
+      "id": "reference_assignment_feasible",
+      "status": "PASS"
+    },
+    {
+      "evidence": "validation/deterministic_regeneration.json",
+      "id": "full_objective_deterministic",
+      "status": "PASS"
+    },
+    {
+      "evidence": "validation/encoding_parity_v1.json",
+      "id": "qubo_independent_evaluator_parity",
+      "status": "PASS"
+    },
+    {
+      "evidence": "validation/encoding_parity_v1.json",
+      "id": "qubo_ising_parity",
+      "status": "PASS"
+    },
+    {
+      "evidence": "validation/deterministic_regeneration.json",
+      "id": "clean_regeneration_digest",
+      "status": "PASS"
+    },
+    {
+      "evidence": "validation/encoding_parity_v1.json",
+      "id": "small_extracted_exhaustive_validation",
+      "status": "PASS"
+    }
+  ],
+  "schema_version": "1.0"
+}

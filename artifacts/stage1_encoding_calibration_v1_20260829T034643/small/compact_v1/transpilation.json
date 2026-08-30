@@ -1,0 +1,36 @@
+{
+  "backend_calibration_timestamp": "2026-08-29T03:30:55+09:00",
+  "backend_name": "ibm_pittsburgh",
+  "backend_num_qubits": 156,
+  "gate_counts": {
+    "barrier": 1,
+    "cz": 4,
+    "measure": 6,
+    "rz": 32,
+    "sx": 20
+  },
+  "initial_layout": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "logical_qubits": 6,
+  "mean_readout_error": 0.00445556640625,
+  "mean_two_qubit_gate_error": 0.0026355237418047685,
+  "optimization_level": 1,
+  "physical_qubits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "transpiled_depth": 18,
+  "transpiled_size": 62,
+  "transpiler_seed": 0,
+  "two_qubit_gate_count": 4
+}

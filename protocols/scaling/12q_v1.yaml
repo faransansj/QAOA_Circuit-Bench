@@ -1,5 +1,8 @@
 id: scaling_v1_012q
-status: hardware_validated
+status: archived_as_pilot
+pilot_only: true
+pilot_reason: different adder problem instance from 6Q and 24Q; not a restriction of one fixed full QUBO
+main_sweet_spot_conclusion_eligible: false
 parent_protocol: protocols/scaling/protocol.yaml
 benchmark: benchmarks/v0.1.0
 problem_id: adder_block_select_n8_b4_seed0002

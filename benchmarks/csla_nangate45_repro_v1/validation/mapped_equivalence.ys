@@ -1,0 +1,12 @@
+read_liberty -ignore_miss_func -ignore_miss_dir /work/benchmarks/csla4_nangate45_v1/library/NangateOpenCellLibrary_typical.lib
+read_verilog /work/benchmarks/csla_nangate45_repro_v1/netlist/mapped.v
+hierarchy -check -top carry_select_adder
+flatten
+rename carry_select_adder gold
+read_verilog /work/benchmarks/csla_nangate45_repro_v1/validation/csla_reference.v
+rename csla_reference gate
+equiv_make gold gate equiv
+hierarchy -top equiv
+prep -top equiv
+equiv_simple
+equiv_status -assert

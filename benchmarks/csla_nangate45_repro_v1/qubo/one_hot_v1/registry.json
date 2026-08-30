@@ -1,0 +1,1614 @@
+{
+  "auxiliary_variable_count": 0,
+  "encoding_id": "one_hot_v1",
+  "instances": [
+    {
+      "instance": "_100_",
+      "variables": [
+        {
+          "cell": "NAND2_X1",
+          "index": 0,
+          "option_index": 0
+        },
+        {
+          "cell": "NAND2_X2",
+          "index": 1,
+          "option_index": 1
+        },
+        {
+          "cell": "NAND2_X4",
+          "index": 2,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_101_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 3,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 4,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_102_",
+      "variables": [
+        {
+          "cell": "OR2_X1",
+          "index": 5,
+          "option_index": 0
+        },
+        {
+          "cell": "OR2_X2",
+          "index": 6,
+          "option_index": 1
+        },
+        {
+          "cell": "OR2_X4",
+          "index": 7,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_103_",
+      "variables": [
+        {
+          "cell": "OR2_X1",
+          "index": 8,
+          "option_index": 0
+        },
+        {
+          "cell": "OR2_X2",
+          "index": 9,
+          "option_index": 1
+        },
+        {
+          "cell": "OR2_X4",
+          "index": 10,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_104_",
+      "variables": [
+        {
+          "cell": "OAI21_X1",
+          "index": 11,
+          "option_index": 0
+        },
+        {
+          "cell": "OAI21_X2",
+          "index": 12,
+          "option_index": 1
+        },
+        {
+          "cell": "OAI21_X4",
+          "index": 13,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_105_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 14,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 15,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_106_",
+      "variables": [
+        {
+          "cell": "NAND2_X1",
+          "index": 16,
+          "option_index": 0
+        },
+        {
+          "cell": "NAND2_X2",
+          "index": 17,
+          "option_index": 1
+        },
+        {
+          "cell": "NAND2_X4",
+          "index": 18,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_107_",
+      "variables": [
+        {
+          "cell": "AND2_X1",
+          "index": 19,
+          "option_index": 0
+        },
+        {
+          "cell": "AND2_X2",
+          "index": 20,
+          "option_index": 1
+        },
+        {
+          "cell": "AND2_X4",
+          "index": 21,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_108_",
+      "variables": [
+        {
+          "cell": "XOR2_X1",
+          "index": 22,
+          "option_index": 0
+        },
+        {
+          "cell": "XOR2_X2",
+          "index": 23,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_109_",
+      "variables": [
+        {
+          "cell": "NOR2_X1",
+          "index": 24,
+          "option_index": 0
+        },
+        {
+          "cell": "NOR2_X2",
+          "index": 25,
+          "option_index": 1
+        },
+        {
+          "cell": "NOR2_X4",
+          "index": 26,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_110_",
+      "variables": [
+        {
+          "cell": "OR2_X1",
+          "index": 27,
+          "option_index": 0
+        },
+        {
+          "cell": "OR2_X2",
+          "index": 28,
+          "option_index": 1
+        },
+        {
+          "cell": "OR2_X4",
+          "index": 29,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_111_",
+      "variables": [
+        {
+          "cell": "AOI21_X1",
+          "index": 30,
+          "option_index": 0
+        },
+        {
+          "cell": "AOI21_X2",
+          "index": 31,
+          "option_index": 1
+        },
+        {
+          "cell": "AOI21_X4",
+          "index": 32,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_112_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 33,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 34,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_113_",
+      "variables": [
+        {
+          "cell": "OAI21_X1",
+          "index": 35,
+          "option_index": 0
+        },
+        {
+          "cell": "OAI21_X2",
+          "index": 36,
+          "option_index": 1
+        },
+        {
+          "cell": "OAI21_X4",
+          "index": 37,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_114_",
+      "variables": [
+        {
+          "cell": "AOI21_X1",
+          "index": 38,
+          "option_index": 0
+        },
+        {
+          "cell": "AOI21_X2",
+          "index": 39,
+          "option_index": 1
+        },
+        {
+          "cell": "AOI21_X4",
+          "index": 40,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_115_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 41,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 42,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_116_",
+      "variables": [
+        {
+          "cell": "AND2_X1",
+          "index": 43,
+          "option_index": 0
+        },
+        {
+          "cell": "AND2_X2",
+          "index": 44,
+          "option_index": 1
+        },
+        {
+          "cell": "AND2_X4",
+          "index": 45,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_117_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 46,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 47,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_118_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 48,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 49,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_119_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 50,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 51,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_120_",
+      "variables": [
+        {
+          "cell": "XOR2_X1",
+          "index": 52,
+          "option_index": 0
+        },
+        {
+          "cell": "XOR2_X2",
+          "index": 53,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_121_",
+      "variables": [
+        {
+          "cell": "OR2_X1",
+          "index": 54,
+          "option_index": 0
+        },
+        {
+          "cell": "OR2_X2",
+          "index": 55,
+          "option_index": 1
+        },
+        {
+          "cell": "OR2_X4",
+          "index": 56,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_122_",
+      "variables": [
+        {
+          "cell": "NOR2_X1",
+          "index": 57,
+          "option_index": 0
+        },
+        {
+          "cell": "NOR2_X2",
+          "index": 58,
+          "option_index": 1
+        },
+        {
+          "cell": "NOR2_X4",
+          "index": 59,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_123_",
+      "variables": [
+        {
+          "cell": "OAI21_X1",
+          "index": 60,
+          "option_index": 0
+        },
+        {
+          "cell": "OAI21_X2",
+          "index": 61,
+          "option_index": 1
+        },
+        {
+          "cell": "OAI21_X4",
+          "index": 62,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_124_",
+      "variables": [
+        {
+          "cell": "AOI21_X1",
+          "index": 63,
+          "option_index": 0
+        },
+        {
+          "cell": "AOI21_X2",
+          "index": 64,
+          "option_index": 1
+        },
+        {
+          "cell": "AOI21_X4",
+          "index": 65,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_125_",
+      "variables": [
+        {
+          "cell": "AOI21_X1",
+          "index": 66,
+          "option_index": 0
+        },
+        {
+          "cell": "AOI21_X2",
+          "index": 67,
+          "option_index": 1
+        },
+        {
+          "cell": "AOI21_X4",
+          "index": 68,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_126_",
+      "variables": [
+        {
+          "cell": "NOR2_X1",
+          "index": 69,
+          "option_index": 0
+        },
+        {
+          "cell": "NOR2_X2",
+          "index": 70,
+          "option_index": 1
+        },
+        {
+          "cell": "NOR2_X4",
+          "index": 71,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_127_",
+      "variables": [
+        {
+          "cell": "XOR2_X1",
+          "index": 72,
+          "option_index": 0
+        },
+        {
+          "cell": "XOR2_X2",
+          "index": 73,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_128_",
+      "variables": [
+        {
+          "cell": "NOR2_X1",
+          "index": 74,
+          "option_index": 0
+        },
+        {
+          "cell": "NOR2_X2",
+          "index": 75,
+          "option_index": 1
+        },
+        {
+          "cell": "NOR2_X4",
+          "index": 76,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_129_",
+      "variables": [
+        {
+          "cell": "XOR2_X1",
+          "index": 77,
+          "option_index": 0
+        },
+        {
+          "cell": "XOR2_X2",
+          "index": 78,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_130_",
+      "variables": [
+        {
+          "cell": "AOI21_X1",
+          "index": 79,
+          "option_index": 0
+        },
+        {
+          "cell": "AOI21_X2",
+          "index": 80,
+          "option_index": 1
+        },
+        {
+          "cell": "AOI21_X4",
+          "index": 81,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_131_",
+      "variables": [
+        {
+          "cell": "MUX2_X1",
+          "index": 82,
+          "option_index": 0
+        },
+        {
+          "cell": "MUX2_X2",
+          "index": 83,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_132_",
+      "variables": [
+        {
+          "cell": "MUX2_X1",
+          "index": 84,
+          "option_index": 0
+        },
+        {
+          "cell": "MUX2_X2",
+          "index": 85,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_133_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 86,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 87,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_134_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 88,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 89,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_135_",
+      "variables": [
+        {
+          "cell": "OR2_X1",
+          "index": 90,
+          "option_index": 0
+        },
+        {
+          "cell": "OR2_X2",
+          "index": 91,
+          "option_index": 1
+        },
+        {
+          "cell": "OR2_X4",
+          "index": 92,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_136_",
+      "variables": [
+        {
+          "cell": "NAND2_X1",
+          "index": 93,
+          "option_index": 0
+        },
+        {
+          "cell": "NAND2_X2",
+          "index": 94,
+          "option_index": 1
+        },
+        {
+          "cell": "NAND2_X4",
+          "index": 95,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_137_",
+      "variables": [
+        {
+          "cell": "AND2_X1",
+          "index": 96,
+          "option_index": 0
+        },
+        {
+          "cell": "AND2_X2",
+          "index": 97,
+          "option_index": 1
+        },
+        {
+          "cell": "AND2_X4",
+          "index": 98,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_138_",
+      "variables": [
+        {
+          "cell": "NOR2_X1",
+          "index": 99,
+          "option_index": 0
+        },
+        {
+          "cell": "NOR2_X2",
+          "index": 100,
+          "option_index": 1
+        },
+        {
+          "cell": "NOR2_X4",
+          "index": 101,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_139_",
+      "variables": [
+        {
+          "cell": "MUX2_X1",
+          "index": 102,
+          "option_index": 0
+        },
+        {
+          "cell": "MUX2_X2",
+          "index": 103,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_140_",
+      "variables": [
+        {
+          "cell": "MUX2_X1",
+          "index": 104,
+          "option_index": 0
+        },
+        {
+          "cell": "MUX2_X2",
+          "index": 105,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_141_",
+      "variables": [
+        {
+          "cell": "NAND2_X1",
+          "index": 106,
+          "option_index": 0
+        },
+        {
+          "cell": "NAND2_X2",
+          "index": 107,
+          "option_index": 1
+        },
+        {
+          "cell": "NAND2_X4",
+          "index": 108,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_142_",
+      "variables": [
+        {
+          "cell": "AND2_X1",
+          "index": 109,
+          "option_index": 0
+        },
+        {
+          "cell": "AND2_X2",
+          "index": 110,
+          "option_index": 1
+        },
+        {
+          "cell": "AND2_X4",
+          "index": 111,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_143_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 112,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 113,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_144_",
+      "variables": [
+        {
+          "cell": "NAND2_X1",
+          "index": 114,
+          "option_index": 0
+        },
+        {
+          "cell": "NAND2_X2",
+          "index": 115,
+          "option_index": 1
+        },
+        {
+          "cell": "NAND2_X4",
+          "index": 116,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_145_",
+      "variables": [
+        {
+          "cell": "AND2_X1",
+          "index": 117,
+          "option_index": 0
+        },
+        {
+          "cell": "AND2_X2",
+          "index": 118,
+          "option_index": 1
+        },
+        {
+          "cell": "AND2_X4",
+          "index": 119,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_146_",
+      "variables": [
+        {
+          "cell": "OR2_X1",
+          "index": 120,
+          "option_index": 0
+        },
+        {
+          "cell": "OR2_X2",
+          "index": 121,
+          "option_index": 1
+        },
+        {
+          "cell": "OR2_X4",
+          "index": 122,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_147_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 123,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 124,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_148_",
+      "variables": [
+        {
+          "cell": "AND2_X1",
+          "index": 125,
+          "option_index": 0
+        },
+        {
+          "cell": "AND2_X2",
+          "index": 126,
+          "option_index": 1
+        },
+        {
+          "cell": "AND2_X4",
+          "index": 127,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_149_",
+      "variables": [
+        {
+          "cell": "NAND2_X1",
+          "index": 128,
+          "option_index": 0
+        },
+        {
+          "cell": "NAND2_X2",
+          "index": 129,
+          "option_index": 1
+        },
+        {
+          "cell": "NAND2_X4",
+          "index": 130,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_150_",
+      "variables": [
+        {
+          "cell": "OAI21_X1",
+          "index": 131,
+          "option_index": 0
+        },
+        {
+          "cell": "OAI21_X2",
+          "index": 132,
+          "option_index": 1
+        },
+        {
+          "cell": "OAI21_X4",
+          "index": 133,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_151_",
+      "variables": [
+        {
+          "cell": "AOI21_X1",
+          "index": 134,
+          "option_index": 0
+        },
+        {
+          "cell": "AOI21_X2",
+          "index": 135,
+          "option_index": 1
+        },
+        {
+          "cell": "AOI21_X4",
+          "index": 136,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_152_",
+      "variables": [
+        {
+          "cell": "NAND2_X1",
+          "index": 137,
+          "option_index": 0
+        },
+        {
+          "cell": "NAND2_X2",
+          "index": 138,
+          "option_index": 1
+        },
+        {
+          "cell": "NAND2_X4",
+          "index": 139,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_153_",
+      "variables": [
+        {
+          "cell": "OAI21_X1",
+          "index": 140,
+          "option_index": 0
+        },
+        {
+          "cell": "OAI21_X2",
+          "index": 141,
+          "option_index": 1
+        },
+        {
+          "cell": "OAI21_X4",
+          "index": 142,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_154_",
+      "variables": [
+        {
+          "cell": "XOR2_X1",
+          "index": 143,
+          "option_index": 0
+        },
+        {
+          "cell": "XOR2_X2",
+          "index": 144,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_155_",
+      "variables": [
+        {
+          "cell": "NOR2_X1",
+          "index": 145,
+          "option_index": 0
+        },
+        {
+          "cell": "NOR2_X2",
+          "index": 146,
+          "option_index": 1
+        },
+        {
+          "cell": "NOR2_X4",
+          "index": 147,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_156_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 148,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 149,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_157_",
+      "variables": [
+        {
+          "cell": "AOI21_X1",
+          "index": 150,
+          "option_index": 0
+        },
+        {
+          "cell": "AOI21_X2",
+          "index": 151,
+          "option_index": 1
+        },
+        {
+          "cell": "AOI21_X4",
+          "index": 152,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_158_",
+      "variables": [
+        {
+          "cell": "OAI21_X1",
+          "index": 153,
+          "option_index": 0
+        },
+        {
+          "cell": "OAI21_X2",
+          "index": 154,
+          "option_index": 1
+        },
+        {
+          "cell": "OAI21_X4",
+          "index": 155,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_159_",
+      "variables": [
+        {
+          "cell": "MUX2_X1",
+          "index": 156,
+          "option_index": 0
+        },
+        {
+          "cell": "MUX2_X2",
+          "index": 157,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_71_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 158,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 159,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_72_",
+      "variables": [
+        {
+          "cell": "OR2_X1",
+          "index": 160,
+          "option_index": 0
+        },
+        {
+          "cell": "OR2_X2",
+          "index": 161,
+          "option_index": 1
+        },
+        {
+          "cell": "OR2_X4",
+          "index": 162,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_73_",
+      "variables": [
+        {
+          "cell": "NAND2_X1",
+          "index": 163,
+          "option_index": 0
+        },
+        {
+          "cell": "NAND2_X2",
+          "index": 164,
+          "option_index": 1
+        },
+        {
+          "cell": "NAND2_X4",
+          "index": 165,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_74_",
+      "variables": [
+        {
+          "cell": "XOR2_X1",
+          "index": 166,
+          "option_index": 0
+        },
+        {
+          "cell": "XOR2_X2",
+          "index": 167,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_75_",
+      "variables": [
+        {
+          "cell": "NOR2_X1",
+          "index": 168,
+          "option_index": 0
+        },
+        {
+          "cell": "NOR2_X2",
+          "index": 169,
+          "option_index": 1
+        },
+        {
+          "cell": "NOR2_X4",
+          "index": 170,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_76_",
+      "variables": [
+        {
+          "cell": "AND2_X1",
+          "index": 171,
+          "option_index": 0
+        },
+        {
+          "cell": "AND2_X2",
+          "index": 172,
+          "option_index": 1
+        },
+        {
+          "cell": "AND2_X4",
+          "index": 173,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_77_",
+      "variables": [
+        {
+          "cell": "AOI21_X1",
+          "index": 174,
+          "option_index": 0
+        },
+        {
+          "cell": "AOI21_X2",
+          "index": 175,
+          "option_index": 1
+        },
+        {
+          "cell": "AOI21_X4",
+          "index": 176,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_78_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 177,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 178,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_79_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 179,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 180,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_80_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 181,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 182,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_81_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 183,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 184,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_82_",
+      "variables": [
+        {
+          "cell": "AND2_X1",
+          "index": 185,
+          "option_index": 0
+        },
+        {
+          "cell": "AND2_X2",
+          "index": 186,
+          "option_index": 1
+        },
+        {
+          "cell": "AND2_X4",
+          "index": 187,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_83_",
+      "variables": [
+        {
+          "cell": "NAND2_X1",
+          "index": 188,
+          "option_index": 0
+        },
+        {
+          "cell": "NAND2_X2",
+          "index": 189,
+          "option_index": 1
+        },
+        {
+          "cell": "NAND2_X4",
+          "index": 190,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_84_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 191,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 192,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_85_",
+      "variables": [
+        {
+          "cell": "AOI21_X1",
+          "index": 193,
+          "option_index": 0
+        },
+        {
+          "cell": "AOI21_X2",
+          "index": 194,
+          "option_index": 1
+        },
+        {
+          "cell": "AOI21_X4",
+          "index": 195,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_86_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 196,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 197,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_87_",
+      "variables": [
+        {
+          "cell": "NAND2_X1",
+          "index": 198,
+          "option_index": 0
+        },
+        {
+          "cell": "NAND2_X2",
+          "index": 199,
+          "option_index": 1
+        },
+        {
+          "cell": "NAND2_X4",
+          "index": 200,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_88_",
+      "variables": [
+        {
+          "cell": "OR2_X1",
+          "index": 201,
+          "option_index": 0
+        },
+        {
+          "cell": "OR2_X2",
+          "index": 202,
+          "option_index": 1
+        },
+        {
+          "cell": "OR2_X4",
+          "index": 203,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_89_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 204,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 205,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_90_",
+      "variables": [
+        {
+          "cell": "OAI21_X1",
+          "index": 206,
+          "option_index": 0
+        },
+        {
+          "cell": "OAI21_X2",
+          "index": 207,
+          "option_index": 1
+        },
+        {
+          "cell": "OAI21_X4",
+          "index": 208,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_91_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 209,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 210,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_92_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 211,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 212,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_93_",
+      "variables": [
+        {
+          "cell": "OAI21_X1",
+          "index": 213,
+          "option_index": 0
+        },
+        {
+          "cell": "OAI21_X2",
+          "index": 214,
+          "option_index": 1
+        },
+        {
+          "cell": "OAI21_X4",
+          "index": 215,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_94_",
+      "variables": [
+        {
+          "cell": "XOR2_X1",
+          "index": 216,
+          "option_index": 0
+        },
+        {
+          "cell": "XOR2_X2",
+          "index": 217,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_95_",
+      "variables": [
+        {
+          "cell": "NOR2_X1",
+          "index": 218,
+          "option_index": 0
+        },
+        {
+          "cell": "NOR2_X2",
+          "index": 219,
+          "option_index": 1
+        },
+        {
+          "cell": "NOR2_X4",
+          "index": 220,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_96_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 221,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 222,
+          "option_index": 1
+        }
+      ]
+    },
+    {
+      "instance": "_97_",
+      "variables": [
+        {
+          "cell": "AOI21_X1",
+          "index": 223,
+          "option_index": 0
+        },
+        {
+          "cell": "AOI21_X2",
+          "index": 224,
+          "option_index": 1
+        },
+        {
+          "cell": "AOI21_X4",
+          "index": 225,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_98_",
+      "variables": [
+        {
+          "cell": "AND2_X1",
+          "index": 226,
+          "option_index": 0
+        },
+        {
+          "cell": "AND2_X2",
+          "index": 227,
+          "option_index": 1
+        },
+        {
+          "cell": "AND2_X4",
+          "index": 228,
+          "option_index": 2
+        }
+      ]
+    },
+    {
+      "instance": "_99_",
+      "variables": [
+        {
+          "cell": "XNOR2_X1",
+          "index": 229,
+          "option_index": 0
+        },
+        {
+          "cell": "XNOR2_X2",
+          "index": 230,
+          "option_index": 1
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "sources_sha256": {
+    "coefficients": "2d6d2cf5ac067b08d88f336bc69a57b00e198e57dec305e570f48b5548088054",
+    "encoder": "8a94dff08f2b802562533b1d5ceb1e092f437615a65a84acc5d5853a0c63be25",
+    "objective": "1e799b6cf638c2e301b63c9536ccd11f167ee61d2b6d04fe0b266a373325359b"
+  },
+  "status": "FROZEN_REFERENCE_V1",
+  "variable_count": 231
+}

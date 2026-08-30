@@ -1,0 +1,59 @@
+{
+   "creator": "Yosys 0.67 (git sha1 2d1509d1b, Release, GNU /usr/local/bin/wrapped-cc/g++ 11.4.0)",
+   "invocation": "stat -liberty /work/benchmarks/csla4_nangate45_v1/library/NangateOpenCellLibrary_typical.lib -json ",
+   "modules": {
+      "\\carry_select_adder": {
+         "num_wires":         81,
+         "num_wire_bits":     126,
+         "num_pub_wires":     81,
+         "num_pub_wire_bits": 126,
+         "num_ports":         6,
+         "num_port_bits":     51,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         89,
+         "num_submodules":       0,
+         "area":              110.390000,
+         "sequential_area":    0.000000,
+         "num_cells_by_type": {
+            "AND2_X1": 9,
+            "AOI21_X1": 10,
+            "MUX2_X1": 5,
+            "NAND2_X1": 10,
+            "NOR2_X1": 8,
+            "OAI21_X1": 8,
+            "OR2_X1": 8,
+            "XNOR2_X1": 24,
+            "XOR2_X1": 7
+         }
+      }
+   },
+      "design": {
+         "num_wires":         81,
+         "num_wire_bits":     126,
+         "num_pub_wires":     81,
+         "num_pub_wire_bits": 126,
+         "num_ports":         6,
+         "num_port_bits":     51,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         89,
+         "num_submodules":       0,
+         "area":              110.390000,
+         "sequential_area":    0.000000,
+         "num_cells_by_type": {
+            "AND2_X1": 9,
+            "AOI21_X1": 10,
+            "MUX2_X1": 5,
+            "NAND2_X1": 10,
+            "NOR2_X1": 8,
+            "OAI21_X1": 8,
+            "OR2_X1": 8,
+            "XNOR2_X1": 24,
+            "XOR2_X1": 7
+         }
+      }
+}
+

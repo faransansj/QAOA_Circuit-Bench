@@ -1,0 +1,15 @@
+{
+  "absolute_optimality_gap": 0.0,
+  "best_feasible_application_cost": 0.975,
+  "epsilon_optimal_probability": 0.012744173527729993,
+  "feasibility_probability": 0.21814779408947524,
+  "mean_feasible_application_cost": 1.0943432784106146,
+  "normalized_area": 1.2,
+  "normalized_delay": 0.75,
+  "normalized_regret": 0.0,
+  "optimal_design_probability": 0.0025427236351931587,
+  "problem_id": "adder_block_select_n8_b4_seed0002",
+  "qaoa_expectation_value": 10.597754851926817,
+  "raw_area": 9.6,
+  "raw_delay": 6.0
+}

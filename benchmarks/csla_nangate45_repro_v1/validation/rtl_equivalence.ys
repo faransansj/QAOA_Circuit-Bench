@@ -1,0 +1,13 @@
+read_verilog -I /work/benchmarks/csla_nangate45_repro_v1/rtl/upstream/primitives /work/benchmarks/csla_nangate45_repro_v1/rtl/upstream/carry_select_adder/carry_select_adder.v
+chparam -set DATA_WIDTH 16 -set BLOCK_SIZE 4 carry_select_adder
+hierarchy -check -top carry_select_adder
+proc
+flatten
+rename carry_select_adder gold
+read_verilog /work/benchmarks/csla_nangate45_repro_v1/validation/csla_reference.v
+rename csla_reference gate
+equiv_make gold gate equiv
+hierarchy -top equiv
+prep -top equiv
+equiv_simple
+equiv_status -assert

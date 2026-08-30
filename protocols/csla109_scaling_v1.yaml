@@ -1,0 +1,25 @@
+schema_version: 1
+id: legacy_csla109_forensic_recovery
+research_path: A_BACKGROUND
+status: BACKGROUND_FORENSIC_ONLY
+blocks_main_path_b: false
+legacy_variable_count: 109
+reconstruction_without_evidence: forbidden
+report_only_if_provenance_backed_artifact_found:
+  - original_q_matrix_and_variable_ordering
+  - qubo_generator_and_config
+  - gate_level_netlist_and_instance_mapping
+  - buffer_mapping
+  - reference_assignment_or_constraints
+current_findings:
+  original_q_matrix_and_variable_ordering: NOT_FOUND
+  qubo_generator_and_config: NOT_FOUND
+  gate_level_netlist_and_instance_mapping: NOT_FOUND
+  buffer_mapping: NOT_FOUND
+  reference_assignment_or_constraints: NOT_FOUND
+available_evidence:
+  status: STRUCTURAL_PLACEHOLDERS_ONLY
+  path: benchmarks/csla4_nangate45_v1/mapping/structural_registry.json
+  eligible_for_path_b_reuse: false
+main_path: protocols/benchmark_validation_v1.yaml
+qpu_submission: forbidden

@@ -1,0 +1,10 @@
+{
+  "status": "ACQUIRED",
+  "asset": "../csla4_nangate45_v1/library/NangateOpenCellLibrary_typical.lib",
+  "source_metadata": "../csla4_nangate45_v1/library/SOURCE.json",
+  "sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "corner": "typical/TypTyp",
+  "voltage_v": 1.1,
+  "temperature_c": 25.0,
+  "repository_commit": "be0dca0b1fd41df54792b3012350cd52bccd99bb"
+}

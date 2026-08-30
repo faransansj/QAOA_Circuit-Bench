@@ -1,0 +1,136 @@
+{
+  "benchmark_id": "csla4_nangate45_v1",
+  "blockers": [
+    "exact 109-variable source RTL and gate-level netlist",
+    "authoritative placeholder-option to NanGate-cell mapping",
+    "buffer insertion site to net/cell mapping",
+    "SDC and analysis conditions",
+    "proof of exact Liberty identity used by the original study"
+  ],
+  "constraints": {
+    "loads_drivers_activity_parasitics": "MISSING",
+    "sdc": "MISSING",
+    "status": "BLOCKED"
+  },
+  "extraction": {
+    "status": "COMPLETE_FOR_UNASSIGNED_CANDIDATE_FAMILIES",
+    "warning": "timing extrema are Liberty table values, not STA path delays"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "78eba545e3f6c21e5b79edf3b0c6041e4541bf685333ea0b5b96d354f5fc284a",
+      "size_bytes": 1856,
+      "status": "ACQUIRED_OR_GENERATED"
+    },
+    {
+      "path": "constraints/MISSING.md",
+      "sha256": "4f2f754844aa2e487220b578edb8c5750a3b8a3cd90f506f774ef15cfb96e1a1",
+      "size_bytes": 622,
+      "status": "BLOCKED"
+    },
+    {
+      "path": "extracted/candidate_cells.csv",
+      "sha256": "8c2696903bf5d3813404e2b30861dd580af72433c42c63ff0fdc80016488dbb0",
+      "size_bytes": 1261,
+      "status": "ACQUIRED_OR_GENERATED"
+    },
+    {
+      "path": "extracted/candidate_cells.json",
+      "sha256": "22085142ea314f34af7dea9b5477dd5300753edb3e2c5fafa3b6b512520a4209",
+      "size_bytes": 5640,
+      "status": "ACQUIRED_OR_GENERATED"
+    },
+    {
+      "path": "extracted/extract_liberty.py",
+      "sha256": "f39671aecdd798a1f35f1ad2e309a341a31604cb1ef2e4f5eb4329559bd27c60",
+      "size_bytes": 7961,
+      "status": "ACQUIRED_OR_GENERATED"
+    },
+    {
+      "path": "extracted/input_pin_capacitance.csv",
+      "sha256": "ae7d7a6977b19a03cb7da8ab772409023933e86fb00b2f493cd5564444e31bc6",
+      "size_bytes": 1263,
+      "status": "ACQUIRED_OR_GENERATED"
+    },
+    {
+      "path": "extracted/timing_arc_summary.csv",
+      "sha256": "b2cfd5a2494e4103a0ae3c9488e334939bc0e5319e773300c75688d48c8660db",
+      "size_bytes": 2810,
+      "status": "ACQUIRED_OR_GENERATED"
+    },
+    {
+      "path": "library/NangateOpenCellLibrary_typical.lib",
+      "sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+      "size_bytes": 6692032,
+      "status": "ACQUIRED_OR_GENERATED"
+    },
+    {
+      "path": "library/OpenROAD_nangate45_config.mk",
+      "sha256": "1d8e639ccc138e72b5fe02dc0130e167455aee1c53b5aa3ee50ff442dc47d6cc",
+      "size_bytes": 3628,
+      "status": "ACQUIRED_OR_GENERATED"
+    },
+    {
+      "path": "library/SOURCE.json",
+      "sha256": "6a8a1d1c9f0cb731dee7a11fc2c1d2c1cc945097d6f385c6abd0a9b714836a0b",
+      "size_bytes": 2050,
+      "status": "ACQUIRED_OR_GENERATED"
+    },
+    {
+      "path": "mapping/instance_option_mapping.csv",
+      "sha256": "53bae56bae40bfb5f6a20585d7394b9b3475d9c4599b2ae0febe39e4e6372781",
+      "size_bytes": 18438,
+      "status": "BLOCKED"
+    },
+    {
+      "path": "mapping/structural_registry.json",
+      "sha256": "566d8dcc8c2015b7112e2e7573d896f1974189791faaff703800be0209ca84ae",
+      "size_bytes": 21272,
+      "status": "ACQUIRED_OR_GENERATED"
+    },
+    {
+      "path": "netlist/MISSING.md",
+      "sha256": "bb74e9f44543255e13beb64af0e7bb37f174fed41a0adc874d43a1c145b6a1c9",
+      "size_bytes": 901,
+      "status": "BLOCKED"
+    }
+  ],
+  "library": {
+    "corner": "typical/TypTyp",
+    "exact_original_study_identity": "BLOCKED",
+    "file": "library/NangateOpenCellLibrary_typical.lib",
+    "repository_commit": "be0dca0b1fd41df54792b3012350cd52bccd99bb",
+    "sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "status": "ACQUIRED_FROM_PINNED_MIRROR",
+    "temperature_c": 25.0,
+    "voltage_v": 1.1
+  },
+  "mapping": {
+    "buffer_insertion_net_mapping": "MISSING",
+    "netlist_instance_mapping": "MISSING",
+    "option_to_standard_cell_mapping": "MISSING",
+    "status": "BLOCKED",
+    "structural_registry": "ACQUIRED"
+  },
+  "netlist": {
+    "gate_level_netlist": "MISSING",
+    "source_rtl": "MISSING",
+    "status": "BLOCKED"
+  },
+  "qpu_job_submitted": false,
+  "qubo_generated": false,
+  "retrieved_at_utc": "2026-08-28T02:29:24Z",
+  "schema_version": "1.0",
+  "stage": "PRE_QUBO_RAW_PROVENANCE",
+  "status": "PARTIAL_BLOCKED",
+  "structural_definition": {
+    "registry_sha256": "97b6df967908dcbd4c37df13c7914094b5c6c5e1dc6bb4f0db6f2c987ea772",
+    "source_commit": "930b461c5f206355aa0e617d8b5812d89d3d877b",
+    "source_repository": "QAOA_CSLA-Optimization",
+    "source_worktree_dirty": true,
+    "status": "STRUCTURAL_ONLY",
+    "variable_count": 109
+  },
+  "synthetic_substitution": false
+}

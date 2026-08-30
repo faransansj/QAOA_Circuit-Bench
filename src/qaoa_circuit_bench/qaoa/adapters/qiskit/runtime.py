@@ -2,9 +2,11 @@
 
 from __future__ import annotations
 
+import os
 import time
 from collections.abc import Sequence
 from dataclasses import dataclass
+from pathlib import Path
 from typing import cast
 
 from qiskit import QuantumCircuit
@@ -116,10 +118,30 @@ def prepare_hardware_circuit(
     return PreparedHardwareCircuit(circuit=isa_circuit, metadata=metadata)
 
 
+def _credential(name: str, env_path: Path | None = None) -> str | None:
+    if value := os.getenv(name):
+        return value
+    env_path = env_path or Path(__file__).resolve().parents[5] / ".env"
+    if not env_path.exists():
+        return None
+    for raw_line in env_path.read_text().splitlines():
+        key, separator, value = raw_line.strip().removeprefix("export ").partition("=")
+        if separator and key == name:
+            return value.strip().strip("'\"") or None
+    return None
+
+
 def load_ibm_backend(name: str) -> BackendV2:
     from qiskit_ibm_runtime import QiskitRuntimeService
 
-    backend = cast(BackendV2, QiskitRuntimeService().backend(name))
+    token = _credential("QISKIT_IBM_TOKEN")
+    instance = _credential("QISKIT_IBM_INSTANCE")
+    service = (
+        QiskitRuntimeService(channel="ibm_quantum_platform", token=token, instance=instance)
+        if token
+        else QiskitRuntimeService()
+    )
+    backend = cast(BackendV2, service.backend(name))
     if _backend_name(backend) != name:
         raise ValueError(f"requested backend {name!r}, Runtime returned {_backend_name(backend)!r}")
     return backend

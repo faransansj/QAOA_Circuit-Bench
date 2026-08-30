@@ -1,0 +1,526 @@
+{
+  "candidate_count": 24,
+  "candidate_rule": {
+    "candidate_order": "ascending Yosys mapped net-bit integer",
+    "driver": "mapped standard-cell output",
+    "minimum_cell_sink_fanout": 2,
+    "scope": "internal nets only; primary-output-facing nets excluded",
+    "uses_qpu_capacity": false,
+    "uses_qpu_results": false,
+    "uses_timing_results": false
+  },
+  "candidates": [
+    {
+      "candidate_id": "buffer_netbit_000053",
+      "driver_instance": "_100_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_40_"
+      ],
+      "net_bit": 53,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_152_",
+          "pin": "A1"
+        },
+        {
+          "instance": "_87_",
+          "pin": "A1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000058",
+      "driver_instance": "_111_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_70_"
+      ],
+      "net_bit": 58,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_104_",
+          "pin": "B1"
+        },
+        {
+          "instance": "_79_",
+          "pin": "A"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000060",
+      "driver_instance": "_104_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_67_"
+      ],
+      "net_bit": 60,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_78_",
+          "pin": "A"
+        },
+        {
+          "instance": "_97_",
+          "pin": "B1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000063",
+      "driver_instance": "_107_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_41_"
+      ],
+      "net_bit": 63,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_151_",
+          "pin": "A"
+        },
+        {
+          "instance": "_85_",
+          "pin": "A"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000065",
+      "driver_instance": "_110_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_42_"
+      ],
+      "net_bit": 65,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_151_",
+          "pin": "B2"
+        },
+        {
+          "instance": "_85_",
+          "pin": "B2"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000067",
+      "driver_instance": "_123_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_2_"
+      ],
+      "net_bit": 67,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_111_",
+          "pin": "B1"
+        },
+        {
+          "instance": "_80_",
+          "pin": "A"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000071",
+      "driver_instance": "_125_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_46_"
+      ],
+      "net_bit": 71,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_113_",
+          "pin": "B1"
+        },
+        {
+          "instance": "_84_",
+          "pin": "A"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000073",
+      "driver_instance": "_113_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_43_"
+      ],
+      "net_bit": 73,
+      "sink_count": 5,
+      "sinks": [
+        {
+          "instance": "_124_",
+          "pin": "B2"
+        },
+        {
+          "instance": "_131_",
+          "pin": "S"
+        },
+        {
+          "instance": "_132_",
+          "pin": "S"
+        },
+        {
+          "instance": "_139_",
+          "pin": "S"
+        },
+        {
+          "instance": "_99_",
+          "pin": "A"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000074",
+      "driver_instance": "_126_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_22_"
+      ],
+      "net_bit": 74,
+      "sink_count": 4,
+      "sinks": [
+        {
+          "instance": "_114_",
+          "pin": "A"
+        },
+        {
+          "instance": "_138_",
+          "pin": "A1"
+        },
+        {
+          "instance": "_140_",
+          "pin": "A"
+        },
+        {
+          "instance": "_159_",
+          "pin": "A"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000075",
+      "driver_instance": "_132_",
+      "driver_pin": "Z",
+      "net_aliases": [
+        "_31_"
+      ],
+      "net_bit": 75,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_114_",
+          "pin": "B2"
+        },
+        {
+          "instance": "_118_",
+          "pin": "A"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000083",
+      "driver_instance": "_130_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_5_"
+      ],
+      "net_bit": 83,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_123_",
+          "pin": "B1"
+        },
+        {
+          "instance": "_89_",
+          "pin": "A"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000085",
+      "driver_instance": "_98_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_39_"
+      ],
+      "net_bit": 85,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_124_",
+          "pin": "A"
+        },
+        {
+          "instance": "_93_",
+          "pin": "A"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000086",
+      "driver_instance": "_72_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_35_"
+      ],
+      "net_bit": 86,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_124_",
+          "pin": "B1"
+        },
+        {
+          "instance": "_158_",
+          "pin": "A"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000089",
+      "driver_instance": "_150_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_49_"
+      ],
+      "net_bit": 89,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_125_",
+          "pin": "B1"
+        },
+        {
+          "instance": "_147_",
+          "pin": "A"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000095",
+      "driver_instance": "_87_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_37_"
+      ],
+      "net_bit": 95,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_131_",
+          "pin": "A"
+        },
+        {
+          "instance": "_85_",
+          "pin": "B1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000096",
+      "driver_instance": "_152_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_33_"
+      ],
+      "net_bit": 96,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_131_",
+          "pin": "B"
+        },
+        {
+          "instance": "_151_",
+          "pin": "B1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000097",
+      "driver_instance": "_85_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_36_"
+      ],
+      "net_bit": 97,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_132_",
+          "pin": "A"
+        },
+        {
+          "instance": "_159_",
+          "pin": "S"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000098",
+      "driver_instance": "_151_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_32_"
+      ],
+      "net_bit": 98,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_132_",
+          "pin": "B"
+        },
+        {
+          "instance": "_140_",
+          "pin": "S"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000101",
+      "driver_instance": "_145_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_21_"
+      ],
+      "net_bit": 101,
+      "sink_count": 3,
+      "sinks": [
+        {
+          "instance": "_138_",
+          "pin": "A2"
+        },
+        {
+          "instance": "_140_",
+          "pin": "B"
+        },
+        {
+          "instance": "_159_",
+          "pin": "B"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000104",
+      "driver_instance": "_157_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_52_"
+      ],
+      "net_bit": 104,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_143_",
+          "pin": "A"
+        },
+        {
+          "instance": "_150_",
+          "pin": "B1"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000111",
+      "driver_instance": "_77_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_58_"
+      ],
+      "net_bit": 111,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_153_",
+          "pin": "B1"
+        },
+        {
+          "instance": "_156_",
+          "pin": "A"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000113",
+      "driver_instance": "_153_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_55_"
+      ],
+      "net_bit": 113,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_157_",
+          "pin": "B1"
+        },
+        {
+          "instance": "_71_",
+          "pin": "A"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000117",
+      "driver_instance": "_90_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_61_"
+      ],
+      "net_bit": 117,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_77_",
+          "pin": "B1"
+        },
+        {
+          "instance": "_91_",
+          "pin": "A"
+        }
+      ]
+    },
+    {
+      "candidate_id": "buffer_netbit_000120",
+      "driver_instance": "_97_",
+      "driver_pin": "ZN",
+      "net_aliases": [
+        "_64_"
+      ],
+      "net_bit": 120,
+      "sink_count": 2,
+      "sinks": [
+        {
+          "instance": "_86_",
+          "pin": "A"
+        },
+        {
+          "instance": "_90_",
+          "pin": "B1"
+        }
+      ]
+    }
+  ],
+  "encoding_intent": "one insertion bit per candidate net",
+  "fixed_buffer_cell": "TBD_REQUIRES_APPROVAL",
+  "insertion_semantics": "BLOCKED_UNTIL_FIXED_BUFFER_CELL_APPROVED",
+  "n_buffer_expected_after_cell_approval": 24,
+  "registry_status": "NOT_FINAL",
+  "schema_version": 1,
+  "source_mapped_json_sha256": "f499934d7de5be553bef909f0f15cfd2141ba731ad46b715bf14c70f50aa7c5a",
+  "status": "CANDIDATE_NETS_FIXED_BUFFER_CELL_BLOCKED"
+}

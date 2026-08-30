@@ -1,0 +1,129 @@
+{
+  "backend": "ibm_pittsburgh",
+  "qpu_jobs_submitted": 24,
+  "repeats_per_scale": 3,
+  "shots_per_job": 4096,
+  "status": "SUBMITTED",
+  "submissions": [
+    {
+      "compact_qubits": 6,
+      "job_id": "da8tkh4e74ec73aj36ag",
+      "repeat": 1
+    },
+    {
+      "compact_qubits": 6,
+      "job_id": "da8tkhhqtnsc73d0tjig",
+      "repeat": 2
+    },
+    {
+      "compact_qubits": 6,
+      "job_id": "da8tkhurbfbs73cgvh9g",
+      "repeat": 3
+    },
+    {
+      "compact_qubits": 12,
+      "job_id": "da8tkicjbipc73fe6570",
+      "repeat": 1
+    },
+    {
+      "compact_qubits": 12,
+      "job_id": "da8tkike74ec73aj36fg",
+      "repeat": 2
+    },
+    {
+      "compact_qubits": 12,
+      "job_id": "da8tkj1qtnsc73d0tjl0",
+      "repeat": 3
+    },
+    {
+      "compact_qubits": 24,
+      "job_id": "da8tkj9qtnsc73d0tjmg",
+      "repeat": 1
+    },
+    {
+      "compact_qubits": 24,
+      "job_id": "da8tkjmrbfbs73cgvhdg",
+      "repeat": 2
+    },
+    {
+      "compact_qubits": 24,
+      "job_id": "da8tkk6rbfbs73cgvheg",
+      "repeat": 3
+    },
+    {
+      "compact_qubits": 32,
+      "job_id": "da8tkkce74ec73aj36j0",
+      "repeat": 1
+    },
+    {
+      "compact_qubits": 32,
+      "job_id": "da8tkkurbfbs73cgvhfg",
+      "repeat": 2
+    },
+    {
+      "compact_qubits": 32,
+      "job_id": "da8tkl6rbfbs73cgvhg0",
+      "repeat": 3
+    },
+    {
+      "compact_qubits": 36,
+      "job_id": "da8tklcjbipc73fe65e0",
+      "repeat": 1
+    },
+    {
+      "compact_qubits": 36,
+      "job_id": "da8tklurbfbs73cgvhi0",
+      "repeat": 2
+    },
+    {
+      "compact_qubits": 36,
+      "job_id": "da8tkm4jbipc73fe65gg",
+      "repeat": 3
+    },
+    {
+      "compact_qubits": 48,
+      "job_id": "da8tkmce74ec73aj36n0",
+      "repeat": 1
+    },
+    {
+      "compact_qubits": 48,
+      "job_id": "da8tkmhqtnsc73d0tjt0",
+      "repeat": 2
+    },
+    {
+      "compact_qubits": 48,
+      "job_id": "da8tkn1qtnsc73d0tjug",
+      "repeat": 3
+    },
+    {
+      "compact_qubits": 80,
+      "job_id": "da8tkncjbipc73fe65ig",
+      "repeat": 1
+    },
+    {
+      "compact_qubits": 80,
+      "job_id": "da8tknmrbfbs73cgvho0",
+      "repeat": 2
+    },
+    {
+      "compact_qubits": 80,
+      "job_id": "da8tko1qtnsc73d0tk20",
+      "repeat": 3
+    },
+    {
+      "compact_qubits": 142,
+      "job_id": "da8tkocjbipc73fe65ng",
+      "repeat": 1
+    },
+    {
+      "compact_qubits": 142,
+      "job_id": "da8tkosjbipc73fe65o0",
+      "repeat": 2
+    },
+    {
+      "compact_qubits": 142,
+      "job_id": "da8tkp4e74ec73aj36t0",
+      "repeat": 3
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "benchmark_digest": "4e696a2c6bb26e83519fa6d59f5634601c80f4aa4a04a9ebce58ad8be4252993",
+  "depth_p": 1,
+  "parameters": [
+    -1.0093323978847741,
+    0.3722837824379105
+  ],
+  "shots": 4096,
+  "simulator_result_path": "results/simulator/qpu-source/qaoa_result.json",
+  "simulator_result_sha256": "ad0d6a90185571f4537005573d083f069b78f02303d20f534d688138e06d9469",
+  "transpilation": {
+    "backend_calibration_timestamp": "2026-08-27T16:54:28+09:00",
+    "backend_name": "ibm_pittsburgh",
+    "backend_num_qubits": 156,
+    "gate_counts": {
+      "barrier": 1,
+      "cz": 18,
+      "measure": 6,
+      "rz": 56,
+      "sx": 44
+    },
+    "initial_layout": [
+      74,
+      75,
+      59,
+      38,
+      29,
+      28
+    ],
+    "logical_qubits": 6,
+    "mean_readout_error": 0.00244140625,
+    "mean_two_qubit_gate_error": 0.0013793001796605572,
+    "optimization_level": 1,
+    "physical_qubits": [
+      74,
+      59,
+      75,
+      38,
+      28,
+      29
+    ],
+    "transpiled_depth": 43,
+    "transpiled_size": 124,
+    "transpiler_seed": 0,
+    "two_qubit_gate_count": 18
+  }
+}

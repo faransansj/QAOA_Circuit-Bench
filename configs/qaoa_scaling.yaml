@@ -1,4 +1,6 @@
-status: active
+status: archived_as_pilot
+pilot_only: true
+superseded_by: protocols/csla109_scaling_v1.yaml
 scaling_sequence_qubits: [6, 12, 24, 48, 80, 109]
 implemented_through_qubits: 24
 depth_p: [1]

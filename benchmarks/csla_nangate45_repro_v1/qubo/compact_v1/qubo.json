@@ -1,0 +1,1282 @@
+{
+  "formulation_id": "compact_v1",
+  "linear": {
+    "0": 0.002557379198517569,
+    "1": 0.007672142321388241,
+    "10": 0.002557379198517569,
+    "100": 0.008090308190228837,
+    "101": 0.002557379198517569,
+    "102": 0.007672142321388241,
+    "103": 0.004534132766124686,
+    "104": 0.002814347113180007,
+    "105": 0.00844304208217132,
+    "106": 0.0023987437433563106,
+    "107": 0.008564444045381862,
+    "108": 0.005607915647474648,
+    "109": 0.01735184972160475,
+    "11": 0.007672142321388241,
+    "110": 0.005380754572810897,
+    "111": 0.005380754572810897,
+    "112": 0.005380754572810897,
+    "113": 0.005241372037442614,
+    "114": 0.0023987437433563106,
+    "115": 0.008564444045381862,
+    "116": 0.002557379198517569,
+    "117": 0.007672142321388241,
+    "118": 0.005380754572810897,
+    "119": 0.003955458255941799,
+    "12": 0.0023987437433563106,
+    "120": 0.011866372607443441,
+    "121": 0.005380754572810897,
+    "122": 0.002557379198517569,
+    "123": 0.007672142321388241,
+    "124": 0.0022417076717351596,
+    "125": 0.008090308190228837,
+    "126": 0.005380754572810897,
+    "127": 0.004605315316605463,
+    "128": 0.010377837604706563,
+    "129": 0.005380754572810897,
+    "13": 0.008564444045381862,
+    "130": 0.005380754572810897,
+    "131": 0.00360176106195427,
+    "132": 0.010805277379836298,
+    "133": 0.004534132766124686,
+    "134": 0.002814347113180007,
+    "135": 0.00844304208217132,
+    "136": 0.005241372037442614,
+    "137": 0.005908362445934401,
+    "138": 0.018349209196906635,
+    "139": 0.0023987437433563106,
+    "14": 0.004534132766124686,
+    "140": 0.008564444045381862,
+    "141": 0.005380754572810897,
+    "15": 0.002814347113180007,
+    "16": 0.00844304208217132,
+    "17": 0.0022417076717351596,
+    "18": 0.008090308190228837,
+    "19": 0.0062088092443950416,
+    "2": 0.005241372037442614,
+    "20": 0.019346568672209408,
+    "21": 0.005241372037442614,
+    "22": 0.004103538189280442,
+    "23": 0.010591557492271697,
+    "24": 0.004105681655172055,
+    "25": 0.012365052345094552,
+    "26": 0.005241372037442614,
+    "27": 0.0023987437433563106,
+    "28": 0.008564444045381862,
+    "29": 0.005380754572810897,
+    "3": 0.0022417076717351596,
+    "30": 0.005380754572810897,
+    "31": 0.005241372037442614,
+    "32": 0.004534132766124686,
+    "33": 0.0022417076717351596,
+    "34": 0.008090308190228837,
+    "35": 0.002814347113180007,
+    "36": 0.00844304208217132,
+    "37": 0.004939833401488514,
+    "38": 0.010235357679663437,
+    "39": 0.004105681655172055,
+    "4": 0.008090308190228837,
+    "40": 0.012365052345094552,
+    "41": 0.005007022050554255,
+    "42": 0.015357130771001426,
+    "43": 0.002814347113180007,
+    "44": 0.00844304208217132,
+    "45": 0.004534132766124686,
+    "46": 0.002814347113180007,
+    "47": 0.00844304208217132,
+    "48": 0.004534132766124686,
+    "49": 0.006509256042855682,
+    "5": 0.0022417076717351596,
+    "50": 0.020343928147511292,
+    "51": 0.027414152287387583,
+    "52": 0.05123617627666999,
+    "53": 0.005241372037442614,
+    "54": 0.005380754572810897,
+    "55": -0.13642687937652642,
+    "56": -0.18281265833472826,
+    "57": 0.002557379198517569,
+    "58": 0.007672142321388241,
+    "59": 0.0023987437433563106,
+    "6": 0.008090308190228837,
+    "60": 0.008564444045381862,
+    "61": 0.002814347113180007,
+    "62": 0.00844304208217132,
+    "63": 0.027414152287387583,
+    "64": 0.0035921282981051707,
+    "65": 0.002557379198517569,
+    "66": 0.007672142321388241,
+    "67": 0.0023987437433563106,
+    "68": 0.008564444045381862,
+    "69": 0.005380754572810897,
+    "7": 0.004772574359047432,
+    "70": 0.002557379198517569,
+    "71": 0.007672142321388241,
+    "72": 0.0023987437433563106,
+    "73": 0.008564444045381862,
+    "74": 0.0022417076717351596,
+    "75": 0.008090308190228837,
+    "76": 0.005380754572810897,
+    "77": 0.0023987437433563106,
+    "78": 0.008564444045381862,
+    "79": 0.002557379198517569,
+    "8": 0.010306597642185444,
+    "80": 0.007672142321388241,
+    "81": 0.004270797231721968,
+    "82": 0.010520317529750134,
+    "83": 0.003955458255941799,
+    "84": 0.011866372607443441,
+    "85": 0.002557379198517569,
+    "86": 0.007672142321388241,
+    "87": 0.0044380562741648255,
+    "88": 0.01044907756722857,
+    "89": 0.004534132766124686,
+    "9": 0.005380754572810897,
+    "90": 0.002814347113180007,
+    "91": 0.00844304208217132,
+    "92": 0.005380754572810897,
+    "93": 0.005307468849014452,
+    "94": 0.01635449024630331,
+    "95": 0.00360176106195427,
+    "96": 0.010805277379836298,
+    "97": 0.0035921282981051707,
+    "98": 0.005380754572810897,
+    "99": 0.0022417076717351596
+  },
+  "metadata": {
+    "num_auxiliary_variables": 0,
+    "num_design_variables": 142,
+    "num_total_variables": 142,
+    "objective_range": null,
+    "penalty": 6.3820856459043185,
+    "penalty_strategy": "invalid_11_code_penalty",
+    "safety_factor": 1.0,
+    "scaling_factor": 1.0
+  },
+  "offset": 0.1932538852881848,
+  "problem_id": "csla_nangate45_sizing_only_v1",
+  "quadratic": [
+    {
+      "i": 0,
+      "j": 1,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 3,
+      "j": 4,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 5,
+      "j": 6,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 7,
+      "j": 8,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 10,
+      "j": 11,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 12,
+      "j": 13,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 15,
+      "j": 16,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 17,
+      "j": 18,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 19,
+      "j": 20,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 22,
+      "j": 23,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 24,
+      "j": 25,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 27,
+      "j": 28,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 33,
+      "j": 34,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 35,
+      "j": 36,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 37,
+      "j": 38,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 39,
+      "j": 40,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 41,
+      "j": 42,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 43,
+      "j": 44,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 46,
+      "j": 47,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 49,
+      "j": 50,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 55,
+      "j": 56,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 57,
+      "j": 58,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 59,
+      "j": 60,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 61,
+      "j": 62,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 65,
+      "j": 66,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 67,
+      "j": 68,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 70,
+      "j": 71,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 72,
+      "j": 73,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 74,
+      "j": 75,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 77,
+      "j": 78,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 79,
+      "j": 80,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 81,
+      "j": 82,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 83,
+      "j": 84,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 85,
+      "j": 86,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 87,
+      "j": 88,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 90,
+      "j": 91,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 93,
+      "j": 94,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 95,
+      "j": 96,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 99,
+      "j": 100,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 101,
+      "j": 102,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 104,
+      "j": 105,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 106,
+      "j": 107,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 108,
+      "j": 109,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 114,
+      "j": 115,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 116,
+      "j": 117,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 119,
+      "j": 120,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 122,
+      "j": 123,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 124,
+      "j": 125,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 127,
+      "j": 128,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 131,
+      "j": 132,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 134,
+      "j": 135,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 137,
+      "j": 138,
+      "value": 6.3820856459043185
+    },
+    {
+      "i": 139,
+      "j": 140,
+      "value": 6.3820856459043185
+    }
+  ],
+  "schema_version": "1.0",
+  "sense": "minimize",
+  "variables": [
+    {
+      "index": 0,
+      "name": "_100_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 1,
+      "name": "_100_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 2,
+      "name": "_101_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 3,
+      "name": "_102_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 4,
+      "name": "_102_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 5,
+      "name": "_103_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 6,
+      "name": "_103_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 7,
+      "name": "_104_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 8,
+      "name": "_104_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 9,
+      "name": "_105_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 10,
+      "name": "_106_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 11,
+      "name": "_106_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 12,
+      "name": "_107_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 13,
+      "name": "_107_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 14,
+      "name": "_108_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 15,
+      "name": "_109_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 16,
+      "name": "_109_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 17,
+      "name": "_110_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 18,
+      "name": "_110_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 19,
+      "name": "_111_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 20,
+      "name": "_111_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 21,
+      "name": "_112_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 22,
+      "name": "_113_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 23,
+      "name": "_113_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 24,
+      "name": "_114_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 25,
+      "name": "_114_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 26,
+      "name": "_115_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 27,
+      "name": "_116_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 28,
+      "name": "_116_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 29,
+      "name": "_117_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 30,
+      "name": "_118_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 31,
+      "name": "_119_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 32,
+      "name": "_120_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 33,
+      "name": "_121_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 34,
+      "name": "_121_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 35,
+      "name": "_122_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 36,
+      "name": "_122_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 37,
+      "name": "_123_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 38,
+      "name": "_123_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 39,
+      "name": "_124_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 40,
+      "name": "_124_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 41,
+      "name": "_125_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 42,
+      "name": "_125_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 43,
+      "name": "_126_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 44,
+      "name": "_126_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 45,
+      "name": "_127_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 46,
+      "name": "_128_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 47,
+      "name": "_128_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 48,
+      "name": "_129_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 49,
+      "name": "_130_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 50,
+      "name": "_130_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 51,
+      "name": "_131_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 52,
+      "name": "_132_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 53,
+      "name": "_133_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 54,
+      "name": "_134_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 55,
+      "name": "_135_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 56,
+      "name": "_135_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 57,
+      "name": "_136_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 58,
+      "name": "_136_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 59,
+      "name": "_137_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 60,
+      "name": "_137_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 61,
+      "name": "_138_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 62,
+      "name": "_138_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 63,
+      "name": "_139_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 64,
+      "name": "_140_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 65,
+      "name": "_141_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 66,
+      "name": "_141_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 67,
+      "name": "_142_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 68,
+      "name": "_142_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 69,
+      "name": "_143_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 70,
+      "name": "_144_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 71,
+      "name": "_144_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 72,
+      "name": "_145_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 73,
+      "name": "_145_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 74,
+      "name": "_146_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 75,
+      "name": "_146_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 76,
+      "name": "_147_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 77,
+      "name": "_148_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 78,
+      "name": "_148_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 79,
+      "name": "_149_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 80,
+      "name": "_149_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 81,
+      "name": "_150_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 82,
+      "name": "_150_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 83,
+      "name": "_151_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 84,
+      "name": "_151_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 85,
+      "name": "_152_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 86,
+      "name": "_152_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 87,
+      "name": "_153_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 88,
+      "name": "_153_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 89,
+      "name": "_154_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 90,
+      "name": "_155_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 91,
+      "name": "_155_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 92,
+      "name": "_156_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 93,
+      "name": "_157_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 94,
+      "name": "_157_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 95,
+      "name": "_158_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 96,
+      "name": "_158_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 97,
+      "name": "_159_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 98,
+      "name": "_71_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 99,
+      "name": "_72_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 100,
+      "name": "_72_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 101,
+      "name": "_73_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 102,
+      "name": "_73_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 103,
+      "name": "_74_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 104,
+      "name": "_75_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 105,
+      "name": "_75_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 106,
+      "name": "_76_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 107,
+      "name": "_76_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 108,
+      "name": "_77_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 109,
+      "name": "_77_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 110,
+      "name": "_78_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 111,
+      "name": "_79_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 112,
+      "name": "_80_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 113,
+      "name": "_81_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 114,
+      "name": "_82_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 115,
+      "name": "_82_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 116,
+      "name": "_83_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 117,
+      "name": "_83_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 118,
+      "name": "_84_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 119,
+      "name": "_85_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 120,
+      "name": "_85_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 121,
+      "name": "_86_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 122,
+      "name": "_87_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 123,
+      "name": "_87_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 124,
+      "name": "_88_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 125,
+      "name": "_88_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 126,
+      "name": "_89_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 127,
+      "name": "_90_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 128,
+      "name": "_90_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 129,
+      "name": "_91_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 130,
+      "name": "_92_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 131,
+      "name": "_93_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 132,
+      "name": "_93_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 133,
+      "name": "_94_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 134,
+      "name": "_95_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 135,
+      "name": "_95_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 136,
+      "name": "_96_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 137,
+      "name": "_97_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 138,
+      "name": "_97_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 139,
+      "name": "_98_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 140,
+      "name": "_98_::code_bit_1",
+      "role": "design",
+      "type": "binary"
+    },
+    {
+      "index": 141,
+      "name": "_99_::code_bit_0",
+      "role": "design",
+      "type": "binary"
+    }
+  ]
+}

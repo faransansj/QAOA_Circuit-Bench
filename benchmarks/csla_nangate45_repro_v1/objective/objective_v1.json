@@ -1,0 +1,91 @@
+{
+  "baseline": {
+    "normalized": {
+      "area": 0.0,
+      "delay": 0.5797616558645069,
+      "leakage": 0.0
+    },
+    "physical_objective": 0.19325388528816895,
+    "raw": {
+      "area": 110.39,
+      "delay": 2.349511222222222,
+      "leakage": 2517.5956300000003
+    }
+  },
+  "criticality": {
+    "definition": "number of baseline per-output worst paths containing instance / 18",
+    "endpoint_count": 18,
+    "source": "objective/endpoint_paths.txt"
+  },
+  "formula": "(D_norm + A_norm + L_norm) / 3 + one_hot_penalty",
+  "freeze_policy": "weights, normalization, criticality, and penalty cannot change after result observation; changes require a new benchmark version",
+  "metrics": {
+    "area": {
+      "definition": "sum selected-cell Liberty area",
+      "unit": "um^2"
+    },
+    "delay": {
+      "actual_sta_role": "independent validation metric only",
+      "definition": "sum(endpoint_path_frequency(instance) * max_Liberty_cell_arc_table_value(selected_cell))",
+      "kind": "frozen additive criticality surrogate",
+      "not_claimed_as": "STA critical-path delay"
+    },
+    "dynamic_power": {
+      "included": false,
+      "weight": 0.0
+    },
+    "leakage": {
+      "definition": "sum selected-cell Liberty cell_leakage_power",
+      "unit": "nW"
+    }
+  },
+  "minimize": true,
+  "normalization": {
+    "bounds": {
+      "area": {
+        "maximum": 238.602,
+        "minimum": 110.39,
+        "range": 128.212
+      },
+      "delay": {
+        "maximum": 2.3545362222222224,
+        "minimum": 2.342578722222222,
+        "range": 0.011957500000000287
+      },
+      "leakage": {
+        "maximum": 7454.994144,
+        "minimum": 2517.5956300000003,
+        "range": 4937.398514
+      }
+    },
+    "formula": "(metric - legal_minimum) / (legal_maximum - legal_minimum)",
+    "method": "legal-space independent-option min-max"
+  },
+  "objective_id": "sizing_only_minmax_equal_v1",
+  "option_registry": "objective/option_coefficients.csv",
+  "penalty": {
+    "constraint": "exactly one option per sizing instance",
+    "derivation": "largest per-instance minimum option coefficient plus a deterministic 1e-9 relative-or-absolute numerical margin; this dominates omission benefit, while positive physical coefficients make extra choices non-beneficial",
+    "form": "lambda * (sum(options_for_instance) - 1)^2",
+    "lambda": 6.3820856459043185,
+    "maximum_missing_choice_advantage": 6.3820856395222325,
+    "numerical_margin": 6.382085639522233e-09
+  },
+  "physical_linear_form": {
+    "coefficient_column": "physical_linear_coefficient",
+    "constant": -65.75987869299402
+  },
+  "schema_version": 1,
+  "scope": "objective/scope_v1.json",
+  "sources_sha256": {
+    "endpoint_paths": "32821f549ebd2ed0ecb33b0e91f038a05f18b62771489f158323347e57c29c00",
+    "liberty": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "mapping": "e84d8e269f64566dfc3f418e69cec6c5df8dd5f2c91d4a9a8ebb1b7eb989a15e"
+  },
+  "status": "FROZEN_OBJECTIVE_SEMANTICS",
+  "weights": {
+    "area": 0.3333333333333333,
+    "delay": 0.3333333333333333,
+    "leakage": 0.3333333333333333
+  }
+}

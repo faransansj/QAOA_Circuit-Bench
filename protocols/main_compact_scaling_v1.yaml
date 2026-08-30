@@ -1,0 +1,67 @@
+schema_version: 1
+id: main_compact_scaling_v1
+stage: 2_MAIN_COMPACT_QPU_SCALING
+status: QPU_JOBS_QUEUED
+research_question: >-
+  RQ-S: for one frozen CSLA benchmark and one frozen compact encoding, does increasing
+  active-problem scale expose a sweet spot between wider design-space exploration and
+  real-QPU degradation under merged full-circuit optimization utility?
+benchmark: benchmarks/csla_nangate45_repro_v1
+encoding:
+  id: compact_v1
+  required_state: FROZEN
+  immutable_during_main_scaling: true
+preconditions:
+  stage_1_encoding_validation: PASS
+  benchmark_state: FROZEN
+  compact_encoding_state: FROZEN_V1
+  buffer_rule_state: EXCLUDED_FROM_SIZING_ONLY_V1
+  objective_state: FROZEN
+scale_grid:
+  default: [6, 12, 24, 32, 36, 48, 80, N_compact]
+  active_set_artifact: protocols/stage2_active_sets_v1.json
+  active_set_rule: nested_lexicographic_whole_instance_greedy
+  remove_values_above_n_compact: true
+  preserve_transition_region: [32, 36]
+  n_compact: 142
+primary_metric:
+  name: full_objective_improvement
+  definition: reference_full_objective - merged_candidate_full_objective
+  evaluated_on: merged_full_assignment
+secondary_diagnostic:
+  - restricted_subproblem_energy
+freeze_rules:
+  encoding_changes_after_start: forbidden
+  objective_changes_after_start: forbidden
+  active_set_changes_after_results: forbidden
+  search_space_reduction_to_fit_hardware: forbidden
+parameter_protocol:
+  depth_p: 1
+  optimizer: COBYLA
+  max_iterations_per_restart: 40
+  restarts: 8
+  initialization_seed: 0
+  optimizer_seed: 0
+  method_all_scales: exact_factorized_simulation
+  parameters_optimized_independently_per_scale: true
+  modal_legal_assignment_rule: highest_probability_legal_assignment
+preview_protocol:
+  backend: ibm_pittsburgh
+  optimization_level: 1
+  seed_transpiler: 0
+  qpu_submission: forbidden
+preview_result:
+  status: PASS
+  artifact: artifacts/stage2_compact_scaling_preview_v1/report.json
+  frozen_protocol_snapshot: artifacts/stage2_compact_scaling_preview_v1/protocol_frozen.yaml
+  backend: ibm_pittsburgh
+  scales_completed: [6, 12, 24, 32, 36, 48, 80, 142]
+  qpu_jobs_submitted: 0
+submission_policy:
+  current_qpu_submission: submitted_24_jobs
+  hardware_protocol: protocols/stage2_hardware_execution_v1.yaml
+  submission_artifact: artifacts/stage2_compact_scaling_hardware_v1/submissions.json
+  future_submission_requires_explicit_approval: true
+pilot_exclusion:
+  protocol: protocols/pilot_scaling_v1_archive.yaml
+  eligible_for_rq_s: false

@@ -1,0 +1,56 @@
+{
+  "baseline_area_liberty_units": 110.39,
+  "baseline_cell_leakage_nw": 2517.59563,
+  "cell_family_breakdown": {
+    "AND2": 9,
+    "AOI21": 10,
+    "MUX2": 5,
+    "NAND2": 10,
+    "NOR2": 8,
+    "OAI21": 8,
+    "OR2": 8,
+    "XNOR2": 24,
+    "XOR2": 7
+  },
+  "cell_type_breakdown": {
+    "AND2_X1": 9,
+    "AOI21_X1": 10,
+    "MUX2_X1": 5,
+    "NAND2_X1": 10,
+    "NOR2_X1": 8,
+    "OAI21_X1": 8,
+    "OR2_X1": 8,
+    "XNOR2_X1": 24,
+    "XOR2_X1": 7
+  },
+  "constraint_provenance": "BENCHMARK-DEFINED SYNTHETIC",
+  "fanout": {
+    "driven_net_count": 122,
+    "maximum": 5,
+    "mean": 1.7950819672131149,
+    "minimum": 1,
+    "over_synthetic_limit_10": 0
+  },
+  "mapped_cell_count": 89,
+  "netname_count": 81,
+  "sha256": {
+    "liberty": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+    "mapped_json": "f499934d7de5be553bef909f0f15cfd2141ba731ad46b715bf14c70f50aa7c5a",
+    "mapped_verilog": "00baf61367ea098f10881b3edc92aab93225b8562920595b52b5417386d02fbf",
+    "sdc": "87b64c79ba3ba35cf3dd1a8ce93e4b40d43f10dc2b64599d2d170914823c283d",
+    "synthesis_config": "42cc64913f36b44b2668cee2b6cbcf6fa971e57d2fdb123c5b7ad5701737e819"
+  },
+  "status": "MAPPED_BASELINE",
+  "timing": {
+    "activity_model": "NONE; dynamic power excluded by activity_policy_v1",
+    "critical_path_delay_ns": 0.545623,
+    "parasitics": "NONE",
+    "report": "netlist/sta_report.txt",
+    "status": "MET",
+    "total_negative_slack_max_ns": 0.0,
+    "worst_slack_max_ns": 9.454377
+  },
+  "unique_net_bit_count": 122,
+  "unmapped_cell_count": 0,
+  "unsupported_cell_types": []
+}

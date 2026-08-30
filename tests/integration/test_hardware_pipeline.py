@@ -79,6 +79,20 @@ def _verified_inputs():
     )
 
 
+def test_ibm_credentials_use_environment_then_dotenv(tmp_path, monkeypatch):
+    env_file = tmp_path / ".env"
+    env_file.write_text(
+        f"{'QISKIT_IBM_TOKEN'}=file-token\n{'QISKIT_IBM_INSTANCE'}='file-instance'\n"
+    )
+    monkeypatch.delenv("QISKIT_IBM_TOKEN", raising=False)
+    monkeypatch.delenv("QISKIT_IBM_INSTANCE", raising=False)
+
+    assert runtime._credential("QISKIT_IBM_TOKEN", env_file) == "file-token"
+    assert runtime._credential("QISKIT_IBM_INSTANCE", env_file) == "file-instance"
+    monkeypatch.setenv("QISKIT_IBM_TOKEN", "process-token")
+    assert runtime._credential("QISKIT_IBM_TOKEN", env_file) == "process-token"
+
+
 def test_mock_runtime_pipeline_transpiles_samples_decodes_and_evaluates(monkeypatch):
     verified = _verified_inputs()
     feasible = encode_assignment(("rca", "rca"), verified.problem.architectures)

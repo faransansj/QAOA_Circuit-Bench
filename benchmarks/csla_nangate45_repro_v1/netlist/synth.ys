@@ -1,0 +1,13 @@
+read_liberty -lib /work/benchmarks/csla4_nangate45_v1/library/NangateOpenCellLibrary_typical.lib
+read_verilog -I /work/benchmarks/csla_nangate45_repro_v1/rtl/upstream/primitives /work/benchmarks/csla_nangate45_repro_v1/rtl/upstream/carry_select_adder/carry_select_adder.v
+chparam -set DATA_WIDTH 16 -set BLOCK_SIZE 4 carry_select_adder
+hierarchy -check -top carry_select_adder
+synth -top carry_select_adder -flatten -noabc
+dfflibmap -liberty /work/benchmarks/csla4_nangate45_v1/library/NangateOpenCellLibrary_typical.lib
+abc -liberty /work/benchmarks/csla4_nangate45_v1/library/NangateOpenCellLibrary_typical.lib
+clean -purge
+check -assert
+rename -enumerate
+tee -o /work/benchmarks/csla_nangate45_repro_v1/netlist/yosys_stat.json stat -liberty /work/benchmarks/csla4_nangate45_v1/library/NangateOpenCellLibrary_typical.lib -json
+write_json /work/benchmarks/csla_nangate45_repro_v1/netlist/mapped.json
+write_verilog -noattr -noexpr -nodec /work/benchmarks/csla_nangate45_repro_v1/netlist/mapped.v

@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "artifact": "NangateOpenCellLibrary_typical.lib",
+  "status": "ACQUIRED",
+  "source_role": "pinned OpenROAD mirror of the NanGate 45 nm Open Cell Library",
+  "repository": "https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts",
+  "repository_commit": "be0dca0b1fd41df54792b3012350cd52bccd99bb",
+  "source_url": "https://raw.githubusercontent.com/The-OpenROAD-Project/OpenROAD-flow-scripts/be0dca0b1fd41df54792b3012350cd52bccd99bb/flow/platforms/nangate45/lib/NangateOpenCellLibrary_typical.lib",
+  "upstream_distribution_reference": "https://si2.org/open-cell-and-free-pdk-libraries/",
+  "library_name": "NangateOpenCellLibrary",
+  "internal_revision": "revision 1.0",
+  "internal_date": "Thu 10 Feb 2011, 18:11:20",
+  "characterizer": "NGLibraryCharacterizer v2011.01-HR04-2011-01-19 build 201102050200",
+  "spice_engine": "Nanspice v2011.01-HR04-2011-01-19-1102050200",
+  "liberty_export_type": "conditional",
+  "characterization_corner": "typical",
+  "process_corner": "TypTyp",
+  "nominal_process": 1.0,
+  "voltage_v": 1.1,
+  "temperature_c": 25.0,
+  "units": {
+    "time": "1ns",
+    "leakage_power": "1nW",
+    "voltage": "1V",
+    "current": "1mA",
+    "capacitance": "1fF",
+    "pulling_resistance": "1kohm"
+  },
+  "sha256": "8d540a4d4cf6d09d27c87ad067857a9c0c2eeb023ab7a56e058cd3113db4e9b1",
+  "supporting_platform_config": {
+    "path": "OpenROAD_nangate45_config.mk",
+    "source_url": "https://raw.githubusercontent.com/The-OpenROAD-Project/OpenROAD-flow-scripts/be0dca0b1fd41df54792b3012350cd52bccd99bb/flow/platforms/nangate45/config.mk",
+    "sha256": "1d8e639ccc138e72b5fe02dc0130e167455aee1c53b5aa3ee50ff442dc47d6cc"
+  },
+  "provenance_limit": "The file is pinned to an OpenROAD mirror commit. The unavailable original 109-variable study did not identify its exact NanGate release or file digest, so identity with that study remains BLOCKED.",
+  "manufacturability_notice": "NanGate45/FreePDK45 is an open predictive research platform and is not a foundry-qualified manufacturable process."
+}

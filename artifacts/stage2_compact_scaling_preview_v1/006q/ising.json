@@ -1,0 +1,37 @@
+{
+  "convention": "x=(1-z)/2",
+  "converter_version": "1.0",
+  "formulation_id": "compact_v1_restricted",
+  "h": {
+    "0": -1.5968001010753383,
+    "1": -1.5993574826367738,
+    "2": -0.002620686018721307,
+    "3": -1.5966422653119472,
+    "4": -1.5995665655711941,
+    "5": -0.0026903772864054487
+  },
+  "j": [
+    {
+      "i": 0,
+      "j": 1,
+      "value": 1.5955214114760796
+    },
+    {
+      "i": 3,
+      "j": 4,
+      "value": 1.5955214114760796
+    }
+  ],
+  "offset": 3.3998885402364056,
+  "problem_id": "csla_nangate45_sizing_only_v1",
+  "schema_version": "1.0",
+  "source_qubo_sha256": "c2b0511147eee6ad2ee74d6a1ed943a8b5c5dfde4a1c1f0374ff7c3a9395b85c",
+  "variable_ordering": [
+    "_100_::code_bit_0",
+    "_100_::code_bit_1",
+    "_101_::code_bit_0",
+    "_102_::code_bit_0",
+    "_102_::code_bit_1",
+    "_105_::code_bit_0"
+  ]
+}

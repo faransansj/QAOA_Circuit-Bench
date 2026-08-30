@@ -1,0 +1,59 @@
+{
+  "benchmark_digest": "4e696a2c6bb26e83519fa6d59f5634601c80f4aa4a04a9ebce58ad8be4252993",
+  "depth_p": 1,
+  "parameters": [
+    0.8677958942134512,
+    3.4666811173277745
+  ],
+  "shots": 4096,
+  "simulator_result_path": "results/simulator/12q-source-20260827T072605Z/qaoa_result.json",
+  "simulator_result_sha256": "d9a84fabf45c808207019b971e4ee6d524044d251146d8d6281434f83b9bad9d",
+  "transpilation": {
+    "backend_calibration_timestamp": "2026-08-27T16:04:15+09:00",
+    "backend_name": "ibm_pittsburgh",
+    "backend_num_qubits": 156,
+    "gate_counts": {
+      "barrier": 1,
+      "cz": 36,
+      "measure": 12,
+      "rz": 120,
+      "sx": 90
+    },
+    "initial_layout": [
+      3,
+      2,
+      4,
+      23,
+      16,
+      24,
+      71,
+      72,
+      58,
+      75,
+      59,
+      74
+    ],
+    "logical_qubits": 12,
+    "mean_readout_error": 0.005879720052083333,
+    "mean_two_qubit_gate_error": 0.0012461097048014115,
+    "optimization_level": 1,
+    "physical_qubits": [
+      4,
+      2,
+      3,
+      24,
+      16,
+      23,
+      58,
+      72,
+      71,
+      59,
+      75,
+      74
+    ],
+    "transpiled_depth": 45,
+    "transpiled_size": 258,
+    "transpiler_seed": 0,
+    "two_qubit_gate_count": 36
+  }
+}

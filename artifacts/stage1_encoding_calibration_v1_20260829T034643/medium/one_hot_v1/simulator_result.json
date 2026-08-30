@@ -1,0 +1,141 @@
+{
+  "active_instances": [
+    "_100_",
+    "_101_",
+    "_102_",
+    "_103_",
+    "_104_",
+    "_105_",
+    "_108_",
+    "_112_"
+  ],
+  "calibration": {
+    "exact_legal_maximum": 0.24781087304651805,
+    "exact_legal_minimum": 0.19325388528866938,
+    "exact_optimum_hit_probability": 7.432495235022825e-05,
+    "feasible_probability": 0.09618277957312447,
+    "ideal_expectation": 14.557201819366039,
+    "legal_assignment_count": 1296,
+    "near_optimum_hit_probability": 7.432495235022825e-05,
+    "near_optimum_threshold": 0.19379945516624786,
+    "primary_parameters": [
+      0.0873225570091609,
+      2.7736528319341165
+    ],
+    "restarts": [
+      {
+        "evaluations": 40,
+        "ideal_expectation": 29.72509532516843,
+        "initial_parameters": [
+          2.669044568875218,
+          1.742337736751427
+        ],
+        "optimal_parameters": [
+          3.8619436340957787,
+          1.8511272252817028
+        ],
+        "optimizer_success": false
+      },
+      {
+        "evaluations": 40,
+        "ideal_expectation": 29.52043742260426,
+        "initial_parameters": [
+          0.23726047354031882,
+          1.0536503869655947
+        ],
+        "optimal_parameters": [
+          1.2262910195132988,
+          1.1246068734252623
+        ],
+        "optimizer_success": false
+      },
+      {
+        "evaluations": 40,
+        "ideal_expectation": 29.618275528322798,
+        "initial_parameters": [
+          1.9978948088264865,
+          0.10114615632630007
+        ],
+        "optimal_parameters": [
+          2.0793831365981696,
+          1.3066667490860355
+        ],
+        "optimizer_success": false
+      },
+      {
+        "evaluations": 34,
+        "ideal_expectation": 29.725029111624274,
+        "initial_parameters": [
+          2.8793066324201018,
+          0.8417023984439729
+        ],
+        "optimal_parameters": [
+          3.8620768961014136,
+          1.851858305672026
+        ],
+        "optimizer_success": true
+      },
+      {
+        "evaluations": 40,
+        "ideal_expectation": 17.645813338830074,
+        "initial_parameters": [
+          1.070000983125982,
+          1.950352056770911
+        ],
+        "optimal_parameters": [
+          1.0978543535095011,
+          2.7999138344475973
+        ],
+        "optimizer_success": false
+      },
+      {
+        "evaluations": 40,
+        "ideal_expectation": 29.618250623677724,
+        "initial_parameters": [
+          2.1994601548875052,
+          1.4052726783145526
+        ],
+        "optimal_parameters": [
+          2.0792697907765794,
+          1.3065568252388218
+        ],
+        "optimizer_success": false
+      },
+      {
+        "evaluations": 40,
+        "ideal_expectation": 19.55514626843485,
+        "initial_parameters": [
+          1.934770171552224,
+          0.38990846110570165
+        ],
+        "optimal_parameters": [
+          1.3553767491993534,
+          -0.3401284000405054
+        ],
+        "optimizer_success": false
+      },
+      {
+        "evaluations": 40,
+        "ideal_expectation": 14.557201819366039,
+        "initial_parameters": [
+          0.16199218723358536,
+          1.9242757634463539
+        ],
+        "optimal_parameters": [
+          0.0873225570091609,
+          2.7736528319341165
+        ],
+        "optimizer_success": false
+      }
+    ]
+  },
+  "encoding": "one_hot_v1",
+  "qubits": 20,
+  "qubo_coefficient_maximum": 12.764171291808637,
+  "qubo_coefficient_maximum_absolute": 12.764171291808637,
+  "qubo_coefficient_minimum": -6.3788366976974995,
+  "qubo_interaction_edge_count": 16,
+  "qubo_offset": 45.61750876865957,
+  "scale": "medium",
+  "transpilation": null
+}

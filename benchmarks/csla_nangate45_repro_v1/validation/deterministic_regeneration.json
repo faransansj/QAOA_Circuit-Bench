@@ -1,0 +1,19 @@
+{
+  "commands": [
+    "netlist/run.sh",
+    "mapping/enumerate_search_space.py",
+    "mapping/enumerate_buffer_candidates.py",
+    "objective/build_objective.py",
+    "reference/build_reference.py",
+    "qubo/build_encodings.py",
+    "ising/build_ising.py",
+    "validation/validate_encoding_parity.py",
+    "validation/freeze_v1.py"
+  ],
+  "first_benchmark_digest": "7e553572ff979448406c236d0a9026a44d9add74f95a9279b34936dcea0944ab",
+  "identical": true,
+  "runs": 2,
+  "scope": "clean semantic pipeline through freeze",
+  "second_benchmark_digest": "7e553572ff979448406c236d0a9026a44d9add74f95a9279b34936dcea0944ab",
+  "status": "PASS"
+}

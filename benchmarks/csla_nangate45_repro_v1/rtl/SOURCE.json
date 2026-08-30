@@ -1,0 +1,42 @@
+{
+  "files": [
+    {
+      "path": "upstream/LICENSE",
+      "sha256": "960042b7b69f6fa0335c8bcb61f3fbc1e9e6ccb98f7b833a9989274ce76b0ea5"
+    },
+    {
+      "path": "upstream/carry_select_adder/carry_select_adder.v",
+      "sha256": "6bcac7656428701c471ae0623ab3ef2d8b2c3264884523fe4638979853c8abab"
+    },
+    {
+      "path": "upstream/carry_select_adder/functional_verification/carry_select_adder_tb.v",
+      "sha256": "a999db61d9b77cfb9d2a07b3f204d93ac939b51f1ecce8deb3df171481a802aa"
+    },
+    {
+      "path": "upstream/primitives/full_adder.v",
+      "sha256": "1bb9ef2aab54a432d0c2f367d149448fc5364e9660dfec3141a6c68592cf76e1"
+    },
+    {
+      "path": "upstream/primitives/half_adder.v",
+      "sha256": "bd33f405840af7620eed9bcdd46ec7d8c520f91f20a2f2dd688c93d6af63a633"
+    },
+    {
+      "path": "upstream/primitives/multiplexer_2x1.v",
+      "sha256": "d24fb8113aae3e6c1a46c78c915fd39cfa69dd5c17cb21372a5524666b0eee8e"
+    },
+    {
+      "path": "upstream/ripple_carry_adder/ripple_carry_adder.v",
+      "sha256": "5ff750b359e18903e80211414c7c9099948eac7bd96342b084af16d30f18cf50"
+    }
+  ],
+  "license": "MIT",
+  "parameter_constraint": "DATA_WIDTH must be divisible by BLOCK_SIZE",
+  "parameters": {
+    "BLOCK_SIZE": 4,
+    "DATA_WIDTH": 16
+  },
+  "repository": "https://github.com/mostafa-elgendy22/Adder-Subtractor-Circuits",
+  "repository_commit": "bfde98cde3b7c827c58b8fbcf6af46432284653b",
+  "status": "APPROVED_AND_PINNED",
+  "top_module": "carry_select_adder"
+}

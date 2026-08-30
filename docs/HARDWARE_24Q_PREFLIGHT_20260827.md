@@ -64,15 +64,29 @@ The two-qubit count doubles with logical qubits while depth remains 45. Transpil
 
 Artifact: `results/hardware/scaling_v1/024q/preview/`
 
+## Hardware result and pilot classification
+
+The previously submitted job `da80v7esidac73aftslg` completed with status `DONE`. Its 4096 recovered raw counts were retained unchanged, normalized once into canonical variable order, and evaluated offline without resubmission.
+
+| Field | Value |
+|---|---:|
+| Mean sampled QUBO energy | 19.44364853517138 |
+| Simulator expectation | 17.95230516981058 |
+| Energy gap | 1.4913433653608017 |
+| Feasible probability | 0.03564453125 |
+| Best feasible application cost | 0.8875 |
+
+The result is now classified as `pilot_only: true` because 6Q, 12Q, and 24Q used different adder instances. It is excluded from the CSLA-109 sweet-spot conclusion.
+
 ## Verdict
 
-- Real 24-variable optimization instance: pass
-- Frozen benchmark validation: pass
+- Real 24-variable pilot instance: pass
+- Frozen pilot benchmark validation: pass
 - Statevector resource smoke: pass
 - Fixed-budget ideal optimization: complete, not converged
-- IBM Pittsburgh transpile-only: pass
-- Abnormal transpilation growth: not observed
-- QPU jobs submitted: zero
-- Next gate: commit and review before explicit approval of one 4096-shot run
+- IBM Pittsburgh hardware job: done
+- Raw and canonical count totals: 4096 each
+- Automatic resubmission: none
+- Main sweet-spot conclusion eligibility: false
 
-This preflight does not establish quantum advantage, circuit fidelity, or physical PPA.
+This pilot does not establish quantum advantage, circuit fidelity, physical PPA, or a CSLA-109 scaling sweet spot.

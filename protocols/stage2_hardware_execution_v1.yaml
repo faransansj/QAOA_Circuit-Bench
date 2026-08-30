@@ -1,0 +1,28 @@
+schema_version: 1
+id: stage2_hardware_execution_v1
+status: SUBMITTED
+source_preview: artifacts/stage2_compact_scaling_preview_v1/report.json
+backend: ibm_pittsburgh
+encoding: compact_v1
+depth_p: 1
+scales: [6, 12, 24, 32, 36, 48, 80, 142]
+shots_per_job: 4096
+repeats_per_scale: 3
+total_jobs: 24
+optimization_level: 1
+seed_transpiler: 0
+parameter_source: independently_optimized_ideal_parameters_from_source_preview
+submission_scope: FULL_8_SCALES
+explicit_user_approval: true
+requirements:
+  - refreshed_transpilation_must_match_reviewed_preview_depth_and_two_qubit_count
+  - save_exact_submitted_circuit_qpy
+  - checkpoint_every_job_id
+  - no_backend_substitution
+  - no_parameter_reoptimization
+  - no_active_set_changes
+  - no_objective_or_encoding_changes
+submission_result:
+  artifact: artifacts/stage2_compact_scaling_hardware_v1/submissions.json
+  qpu_jobs_submitted: 24
+  initial_status: QUEUED

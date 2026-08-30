@@ -1,0 +1,13 @@
+{
+  "best_feasible_application_cost": 0.8875,
+  "best_feasible_bitstring": "100010010010010100010010",
+  "best_sampled_bitstring": "100010010010010100010010",
+  "best_sampled_qubo_energy": 0.8874999999999957,
+  "energy_gap": 1.4913433653608017,
+  "feasible_probability": 0.03564453125,
+  "feasible_shots": 146,
+  "mean_sampled_qubo_energy": 19.44364853517138,
+  "simulator_expectation": 17.95230516981058,
+  "total_shots": 4096
+}
+

@@ -1,0 +1,842 @@
+BEGIN_ENDPOINT CF
+Startpoint: B[0] (input port clocked by virtual_clk)
+Endpoint: CF (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual_clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 v input external delay
+   0.000000    0.000000 v B[0] (in)
+   0.000000    0.000000 v _135_/A2 (OR2_X1)
+   0.045040    0.045040 v _135_/ZN (OR2_X1)
+   0.000000    0.045040 v _130_/B1 (AOI21_X1)
+   0.037264    0.082304 ^ _130_/ZN (AOI21_X1)
+   0.000000    0.082304 ^ _123_/B1 (OAI21_X1)
+   0.024272    0.106576 v _123_/ZN (OAI21_X1)
+   0.000000    0.106576 v _111_/B1 (AOI21_X1)
+   0.039538    0.146114 ^ _111_/ZN (AOI21_X1)
+   0.000000    0.146114 ^ _104_/B1 (OAI21_X1)
+   0.024271    0.170385 v _104_/ZN (OAI21_X1)
+   0.000000    0.170385 v _97_/B1 (AOI21_X1)
+   0.039538    0.209923 ^ _97_/ZN (AOI21_X1)
+   0.000000    0.209923 ^ _90_/B1 (OAI21_X1)
+   0.024271    0.234195 v _90_/ZN (OAI21_X1)
+   0.000000    0.234195 v _77_/B1 (AOI21_X1)
+   0.039538    0.273733 ^ _77_/ZN (AOI21_X1)
+   0.000000    0.273733 ^ _153_/B1 (OAI21_X1)
+   0.024271    0.298004 v _153_/ZN (OAI21_X1)
+   0.000000    0.298004 v _157_/B1 (AOI21_X1)
+   0.039538    0.337542 ^ _157_/ZN (AOI21_X1)
+   0.000000    0.337542 ^ _150_/B1 (OAI21_X1)
+   0.024271    0.361813 v _150_/ZN (OAI21_X1)
+   0.000000    0.361813 v _125_/B1 (AOI21_X1)
+   0.039538    0.401351 ^ _125_/ZN (AOI21_X1)
+   0.000000    0.401351 ^ _113_/B1 (OAI21_X1)
+   0.037511    0.438862 v _113_/ZN (OAI21_X1)
+   0.000000    0.438862 v _132_/S (MUX2_X1)
+   0.057521    0.496383 v _132_/Z (MUX2_X1)
+   0.000000    0.496383 v _114_/B2 (AOI21_X1)
+   0.043396    0.539779 ^ _114_/ZN (AOI21_X1)
+   0.000000    0.539779 ^ CF (out)
+               0.539779   data arrival time
+
+  10.000000   10.000000   clock virtual_clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+   0.000000   10.000000   output external delay
+              10.000000   data required time
+-----------------------------------------------------------------
+              10.000000   data required time
+              -0.539779   data arrival time
+-----------------------------------------------------------------
+               9.460221   slack (MET)
+
+
+BEGIN_ENDPOINT OF
+Startpoint: B[0] (input port clocked by virtual_clk)
+Endpoint: OF (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual_clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 v input external delay
+   0.000000    0.000000 v B[0] (in)
+   0.000000    0.000000 v _135_/A2 (OR2_X1)
+   0.045040    0.045040 v _135_/ZN (OR2_X1)
+   0.000000    0.045040 v _130_/B1 (AOI21_X1)
+   0.037264    0.082304 ^ _130_/ZN (AOI21_X1)
+   0.000000    0.082304 ^ _123_/B1 (OAI21_X1)
+   0.024272    0.106576 v _123_/ZN (OAI21_X1)
+   0.000000    0.106576 v _111_/B1 (AOI21_X1)
+   0.039538    0.146114 ^ _111_/ZN (AOI21_X1)
+   0.000000    0.146114 ^ _104_/B1 (OAI21_X1)
+   0.024271    0.170385 v _104_/ZN (OAI21_X1)
+   0.000000    0.170385 v _97_/B1 (AOI21_X1)
+   0.039538    0.209923 ^ _97_/ZN (AOI21_X1)
+   0.000000    0.209923 ^ _90_/B1 (OAI21_X1)
+   0.024271    0.234195 v _90_/ZN (OAI21_X1)
+   0.000000    0.234195 v _77_/B1 (AOI21_X1)
+   0.039538    0.273733 ^ _77_/ZN (AOI21_X1)
+   0.000000    0.273733 ^ _153_/B1 (OAI21_X1)
+   0.024271    0.298004 v _153_/ZN (OAI21_X1)
+   0.000000    0.298004 v _157_/B1 (AOI21_X1)
+   0.039538    0.337542 ^ _157_/ZN (AOI21_X1)
+   0.000000    0.337542 ^ _150_/B1 (OAI21_X1)
+   0.024271    0.361813 v _150_/ZN (OAI21_X1)
+   0.000000    0.361813 v _125_/B1 (AOI21_X1)
+   0.039538    0.401351 ^ _125_/ZN (AOI21_X1)
+   0.000000    0.401351 ^ _113_/B1 (OAI21_X1)
+   0.037511    0.438862 v _113_/ZN (OAI21_X1)
+   0.000000    0.438862 v _139_/S (MUX2_X1)
+   0.061883    0.500745 ^ _139_/Z (MUX2_X1)
+   0.000000    0.500745 ^ OF (out)
+               0.500745   data arrival time
+
+  10.000000   10.000000   clock virtual_clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+   0.000000   10.000000   output external delay
+              10.000000   data required time
+-----------------------------------------------------------------
+              10.000000   data required time
+              -0.500745   data arrival time
+-----------------------------------------------------------------
+               9.499255   slack (MET)
+
+
+BEGIN_ENDPOINT S[0]
+Startpoint: B[0] (input port clocked by virtual_clk)
+Endpoint: S[0] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual_clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 ^ input external delay
+   0.000000    0.000000 ^ B[0] (in)
+   0.000000    0.000000 ^ _134_/B (XNOR2_X1)
+   0.037513    0.037513 ^ _134_/ZN (XNOR2_X1)
+   0.000000    0.037513 ^ _105_/B (XNOR2_X1)
+   0.047522    0.085035 ^ _105_/ZN (XNOR2_X1)
+   0.000000    0.085035 ^ S[0] (out)
+               0.085035   data arrival time
+
+  10.000000   10.000000   clock virtual_clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+   0.000000   10.000000   output external delay
+              10.000000   data required time
+-----------------------------------------------------------------
+              10.000000   data required time
+              -0.085035   data arrival time
+-----------------------------------------------------------------
+               9.914965   slack (MET)
+
+
+BEGIN_ENDPOINT S[1]
+Startpoint: B[0] (input port clocked by virtual_clk)
+Endpoint: S[1] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual_clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 v input external delay
+   0.000000    0.000000 v B[0] (in)
+   0.000000    0.000000 v _135_/A2 (OR2_X1)
+   0.045040    0.045040 v _135_/ZN (OR2_X1)
+   0.000000    0.045040 v _130_/B1 (AOI21_X1)
+   0.037264    0.082304 ^ _130_/ZN (AOI21_X1)
+   0.000000    0.082304 ^ _89_/A (XNOR2_X1)
+   0.049890    0.132194 ^ _89_/ZN (XNOR2_X1)
+   0.000000    0.132194 ^ S[1] (out)
+               0.132194   data arrival time
+
+  10.000000   10.000000   clock virtual_clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+   0.000000   10.000000   output external delay
+              10.000000   data required time
+-----------------------------------------------------------------
+              10.000000   data required time
+              -0.132194   data arrival time
+-----------------------------------------------------------------
+               9.867806   slack (MET)
+
+
+BEGIN_ENDPOINT S[2]
+Startpoint: B[0] (input port clocked by virtual_clk)
+Endpoint: S[2] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual_clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 v input external delay
+   0.000000    0.000000 v B[0] (in)
+   0.000000    0.000000 v _135_/A2 (OR2_X1)
+   0.045040    0.045040 v _135_/ZN (OR2_X1)
+   0.000000    0.045040 v _130_/B1 (AOI21_X1)
+   0.037264    0.082304 ^ _130_/ZN (AOI21_X1)
+   0.000000    0.082304 ^ _123_/B1 (OAI21_X1)
+   0.024272    0.106576 v _123_/ZN (OAI21_X1)
+   0.000000    0.106576 v _80_/A (XNOR2_X1)
+   0.045025    0.151601 v _80_/ZN (XNOR2_X1)
+   0.000000    0.151601 v S[2] (out)
+               0.151601   data arrival time
+
+  10.000000   10.000000   clock virtual_clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+   0.000000   10.000000   output external delay
+              10.000000   data required time
+-----------------------------------------------------------------
+              10.000000   data required time
+              -0.151601   data arrival time
+-----------------------------------------------------------------
+               9.848400   slack (MET)
+
+
+BEGIN_ENDPOINT S[3]
+Startpoint: B[0] (input port clocked by virtual_clk)
+Endpoint: S[3] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual_clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 v input external delay
+   0.000000    0.000000 v B[0] (in)
+   0.000000    0.000000 v _135_/A2 (OR2_X1)
+   0.045040    0.045040 v _135_/ZN (OR2_X1)
+   0.000000    0.045040 v _130_/B1 (AOI21_X1)
+   0.037264    0.082304 ^ _130_/ZN (AOI21_X1)
+   0.000000    0.082304 ^ _123_/B1 (OAI21_X1)
+   0.024272    0.106576 v _123_/ZN (OAI21_X1)
+   0.000000    0.106576 v _111_/B1 (AOI21_X1)
+   0.039538    0.146114 ^ _111_/ZN (AOI21_X1)
+   0.000000    0.146114 ^ _79_/A (XNOR2_X1)
+   0.049889    0.196003 ^ _79_/ZN (XNOR2_X1)
+   0.000000    0.196003 ^ S[3] (out)
+               0.196003   data arrival time
+
+  10.000000   10.000000   clock virtual_clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+   0.000000   10.000000   output external delay
+              10.000000   data required time
+-----------------------------------------------------------------
+              10.000000   data required time
+              -0.196003   data arrival time
+-----------------------------------------------------------------
+               9.803997   slack (MET)
+
+
+BEGIN_ENDPOINT S[4]
+Startpoint: B[0] (input port clocked by virtual_clk)
+Endpoint: S[4] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual_clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 v input external delay
+   0.000000    0.000000 v B[0] (in)
+   0.000000    0.000000 v _135_/A2 (OR2_X1)
+   0.045040    0.045040 v _135_/ZN (OR2_X1)
+   0.000000    0.045040 v _130_/B1 (AOI21_X1)
+   0.037264    0.082304 ^ _130_/ZN (AOI21_X1)
+   0.000000    0.082304 ^ _123_/B1 (OAI21_X1)
+   0.024272    0.106576 v _123_/ZN (OAI21_X1)
+   0.000000    0.106576 v _111_/B1 (AOI21_X1)
+   0.039538    0.146114 ^ _111_/ZN (AOI21_X1)
+   0.000000    0.146114 ^ _104_/B1 (OAI21_X1)
+   0.024271    0.170385 v _104_/ZN (OAI21_X1)
+   0.000000    0.170385 v _78_/A (XNOR2_X1)
+   0.045025    0.215410 v _78_/ZN (XNOR2_X1)
+   0.000000    0.215410 v S[4] (out)
+               0.215410   data arrival time
+
+  10.000000   10.000000   clock virtual_clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+   0.000000   10.000000   output external delay
+              10.000000   data required time
+-----------------------------------------------------------------
+              10.000000   data required time
+              -0.215410   data arrival time
+-----------------------------------------------------------------
+               9.784591   slack (MET)
+
+
+BEGIN_ENDPOINT S[5]
+Startpoint: B[0] (input port clocked by virtual_clk)
+Endpoint: S[5] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual_clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 v input external delay
+   0.000000    0.000000 v B[0] (in)
+   0.000000    0.000000 v _135_/A2 (OR2_X1)
+   0.045040    0.045040 v _135_/ZN (OR2_X1)
+   0.000000    0.045040 v _130_/B1 (AOI21_X1)
+   0.037264    0.082304 ^ _130_/ZN (AOI21_X1)
+   0.000000    0.082304 ^ _123_/B1 (OAI21_X1)
+   0.024272    0.106576 v _123_/ZN (OAI21_X1)
+   0.000000    0.106576 v _111_/B1 (AOI21_X1)
+   0.039538    0.146114 ^ _111_/ZN (AOI21_X1)
+   0.000000    0.146114 ^ _104_/B1 (OAI21_X1)
+   0.024271    0.170385 v _104_/ZN (OAI21_X1)
+   0.000000    0.170385 v _97_/B1 (AOI21_X1)
+   0.039538    0.209923 ^ _97_/ZN (AOI21_X1)
+   0.000000    0.209923 ^ _86_/A (XNOR2_X1)
+   0.049889    0.259813 ^ _86_/ZN (XNOR2_X1)
+   0.000000    0.259813 ^ S[5] (out)
+               0.259813   data arrival time
+
+  10.000000   10.000000   clock virtual_clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+   0.000000   10.000000   output external delay
+              10.000000   data required time
+-----------------------------------------------------------------
+              10.000000   data required time
+              -0.259813   data arrival time
+-----------------------------------------------------------------
+               9.740188   slack (MET)
+
+
+BEGIN_ENDPOINT S[6]
+Startpoint: B[0] (input port clocked by virtual_clk)
+Endpoint: S[6] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual_clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 v input external delay
+   0.000000    0.000000 v B[0] (in)
+   0.000000    0.000000 v _135_/A2 (OR2_X1)
+   0.045040    0.045040 v _135_/ZN (OR2_X1)
+   0.000000    0.045040 v _130_/B1 (AOI21_X1)
+   0.037264    0.082304 ^ _130_/ZN (AOI21_X1)
+   0.000000    0.082304 ^ _123_/B1 (OAI21_X1)
+   0.024272    0.106576 v _123_/ZN (OAI21_X1)
+   0.000000    0.106576 v _111_/B1 (AOI21_X1)
+   0.039538    0.146114 ^ _111_/ZN (AOI21_X1)
+   0.000000    0.146114 ^ _104_/B1 (OAI21_X1)
+   0.024271    0.170385 v _104_/ZN (OAI21_X1)
+   0.000000    0.170385 v _97_/B1 (AOI21_X1)
+   0.039538    0.209923 ^ _97_/ZN (AOI21_X1)
+   0.000000    0.209923 ^ _90_/B1 (OAI21_X1)
+   0.024271    0.234195 v _90_/ZN (OAI21_X1)
+   0.000000    0.234195 v _91_/A (XNOR2_X1)
+   0.045025    0.279219 v _91_/ZN (XNOR2_X1)
+   0.000000    0.279219 v S[6] (out)
+               0.279219   data arrival time
+
+  10.000000   10.000000   clock virtual_clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+   0.000000   10.000000   output external delay
+              10.000000   data required time
+-----------------------------------------------------------------
+              10.000000   data required time
+              -0.279219   data arrival time
+-----------------------------------------------------------------
+               9.720781   slack (MET)
+
+
+BEGIN_ENDPOINT S[7]
+Startpoint: B[0] (input port clocked by virtual_clk)
+Endpoint: S[7] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual_clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 v input external delay
+   0.000000    0.000000 v B[0] (in)
+   0.000000    0.000000 v _135_/A2 (OR2_X1)
+   0.045040    0.045040 v _135_/ZN (OR2_X1)
+   0.000000    0.045040 v _130_/B1 (AOI21_X1)
+   0.037264    0.082304 ^ _130_/ZN (AOI21_X1)
+   0.000000    0.082304 ^ _123_/B1 (OAI21_X1)
+   0.024272    0.106576 v _123_/ZN (OAI21_X1)
+   0.000000    0.106576 v _111_/B1 (AOI21_X1)
+   0.039538    0.146114 ^ _111_/ZN (AOI21_X1)
+   0.000000    0.146114 ^ _104_/B1 (OAI21_X1)
+   0.024271    0.170385 v _104_/ZN (OAI21_X1)
+   0.000000    0.170385 v _97_/B1 (AOI21_X1)
+   0.039538    0.209923 ^ _97_/ZN (AOI21_X1)
+   0.000000    0.209923 ^ _90_/B1 (OAI21_X1)
+   0.024271    0.234195 v _90_/ZN (OAI21_X1)
+   0.000000    0.234195 v _77_/B1 (AOI21_X1)
+   0.039538    0.273733 ^ _77_/ZN (AOI21_X1)
+   0.000000    0.273733 ^ _156_/A (XNOR2_X1)
+   0.049889    0.323622 ^ _156_/ZN (XNOR2_X1)
+   0.000000    0.323622 ^ S[7] (out)
+               0.323622   data arrival time
+
+  10.000000   10.000000   clock virtual_clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+   0.000000   10.000000   output external delay
+              10.000000   data required time
+-----------------------------------------------------------------
+              10.000000   data required time
+              -0.323622   data arrival time
+-----------------------------------------------------------------
+               9.676378   slack (MET)
+
+
+BEGIN_ENDPOINT S[8]
+Startpoint: B[0] (input port clocked by virtual_clk)
+Endpoint: S[8] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual_clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 v input external delay
+   0.000000    0.000000 v B[0] (in)
+   0.000000    0.000000 v _135_/A2 (OR2_X1)
+   0.045040    0.045040 v _135_/ZN (OR2_X1)
+   0.000000    0.045040 v _130_/B1 (AOI21_X1)
+   0.037264    0.082304 ^ _130_/ZN (AOI21_X1)
+   0.000000    0.082304 ^ _123_/B1 (OAI21_X1)
+   0.024272    0.106576 v _123_/ZN (OAI21_X1)
+   0.000000    0.106576 v _111_/B1 (AOI21_X1)
+   0.039538    0.146114 ^ _111_/ZN (AOI21_X1)
+   0.000000    0.146114 ^ _104_/B1 (OAI21_X1)
+   0.024271    0.170385 v _104_/ZN (OAI21_X1)
+   0.000000    0.170385 v _97_/B1 (AOI21_X1)
+   0.039538    0.209923 ^ _97_/ZN (AOI21_X1)
+   0.000000    0.209923 ^ _90_/B1 (OAI21_X1)
+   0.024271    0.234195 v _90_/ZN (OAI21_X1)
+   0.000000    0.234195 v _77_/B1 (AOI21_X1)
+   0.039538    0.273733 ^ _77_/ZN (AOI21_X1)
+   0.000000    0.273733 ^ _153_/B1 (OAI21_X1)
+   0.024271    0.298004 v _153_/ZN (OAI21_X1)
+   0.000000    0.298004 v _71_/A (XNOR2_X1)
+   0.045025    0.343029 v _71_/ZN (XNOR2_X1)
+   0.000000    0.343029 v S[8] (out)
+               0.343029   data arrival time
+
+  10.000000   10.000000   clock virtual_clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+   0.000000   10.000000   output external delay
+              10.000000   data required time
+-----------------------------------------------------------------
+              10.000000   data required time
+              -0.343029   data arrival time
+-----------------------------------------------------------------
+               9.656972   slack (MET)
+
+
+BEGIN_ENDPOINT S[9]
+Startpoint: B[0] (input port clocked by virtual_clk)
+Endpoint: S[9] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual_clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 v input external delay
+   0.000000    0.000000 v B[0] (in)
+   0.000000    0.000000 v _135_/A2 (OR2_X1)
+   0.045040    0.045040 v _135_/ZN (OR2_X1)
+   0.000000    0.045040 v _130_/B1 (AOI21_X1)
+   0.037264    0.082304 ^ _130_/ZN (AOI21_X1)
+   0.000000    0.082304 ^ _123_/B1 (OAI21_X1)
+   0.024272    0.106576 v _123_/ZN (OAI21_X1)
+   0.000000    0.106576 v _111_/B1 (AOI21_X1)
+   0.039538    0.146114 ^ _111_/ZN (AOI21_X1)
+   0.000000    0.146114 ^ _104_/B1 (OAI21_X1)
+   0.024271    0.170385 v _104_/ZN (OAI21_X1)
+   0.000000    0.170385 v _97_/B1 (AOI21_X1)
+   0.039538    0.209923 ^ _97_/ZN (AOI21_X1)
+   0.000000    0.209923 ^ _90_/B1 (OAI21_X1)
+   0.024271    0.234195 v _90_/ZN (OAI21_X1)
+   0.000000    0.234195 v _77_/B1 (AOI21_X1)
+   0.039538    0.273733 ^ _77_/ZN (AOI21_X1)
+   0.000000    0.273733 ^ _153_/B1 (OAI21_X1)
+   0.024271    0.298004 v _153_/ZN (OAI21_X1)
+   0.000000    0.298004 v _157_/B1 (AOI21_X1)
+   0.039538    0.337542 ^ _157_/ZN (AOI21_X1)
+   0.000000    0.337542 ^ _143_/A (XNOR2_X1)
+   0.049889    0.387431 ^ _143_/ZN (XNOR2_X1)
+   0.000000    0.387431 ^ S[9] (out)
+               0.387431   data arrival time
+
+  10.000000   10.000000   clock virtual_clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+   0.000000   10.000000   output external delay
+              10.000000   data required time
+-----------------------------------------------------------------
+              10.000000   data required time
+              -0.387431   data arrival time
+-----------------------------------------------------------------
+               9.612569   slack (MET)
+
+
+BEGIN_ENDPOINT S[10]
+Startpoint: B[0] (input port clocked by virtual_clk)
+Endpoint: S[10] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual_clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 v input external delay
+   0.000000    0.000000 v B[0] (in)
+   0.000000    0.000000 v _135_/A2 (OR2_X1)
+   0.045040    0.045040 v _135_/ZN (OR2_X1)
+   0.000000    0.045040 v _130_/B1 (AOI21_X1)
+   0.037264    0.082304 ^ _130_/ZN (AOI21_X1)
+   0.000000    0.082304 ^ _123_/B1 (OAI21_X1)
+   0.024272    0.106576 v _123_/ZN (OAI21_X1)
+   0.000000    0.106576 v _111_/B1 (AOI21_X1)
+   0.039538    0.146114 ^ _111_/ZN (AOI21_X1)
+   0.000000    0.146114 ^ _104_/B1 (OAI21_X1)
+   0.024271    0.170385 v _104_/ZN (OAI21_X1)
+   0.000000    0.170385 v _97_/B1 (AOI21_X1)
+   0.039538    0.209923 ^ _97_/ZN (AOI21_X1)
+   0.000000    0.209923 ^ _90_/B1 (OAI21_X1)
+   0.024271    0.234195 v _90_/ZN (OAI21_X1)
+   0.000000    0.234195 v _77_/B1 (AOI21_X1)
+   0.039538    0.273733 ^ _77_/ZN (AOI21_X1)
+   0.000000    0.273733 ^ _153_/B1 (OAI21_X1)
+   0.024271    0.298004 v _153_/ZN (OAI21_X1)
+   0.000000    0.298004 v _157_/B1 (AOI21_X1)
+   0.039538    0.337542 ^ _157_/ZN (AOI21_X1)
+   0.000000    0.337542 ^ _150_/B1 (OAI21_X1)
+   0.024271    0.361813 v _150_/ZN (OAI21_X1)
+   0.000000    0.361813 v _147_/A (XNOR2_X1)
+   0.045025    0.406838 v _147_/ZN (XNOR2_X1)
+   0.000000    0.406838 v S[10] (out)
+               0.406838   data arrival time
+
+  10.000000   10.000000   clock virtual_clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+   0.000000   10.000000   output external delay
+              10.000000   data required time
+-----------------------------------------------------------------
+              10.000000   data required time
+              -0.406838   data arrival time
+-----------------------------------------------------------------
+               9.593163   slack (MET)
+
+
+BEGIN_ENDPOINT S[11]
+Startpoint: B[0] (input port clocked by virtual_clk)
+Endpoint: S[11] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual_clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 v input external delay
+   0.000000    0.000000 v B[0] (in)
+   0.000000    0.000000 v _135_/A2 (OR2_X1)
+   0.045040    0.045040 v _135_/ZN (OR2_X1)
+   0.000000    0.045040 v _130_/B1 (AOI21_X1)
+   0.037264    0.082304 ^ _130_/ZN (AOI21_X1)
+   0.000000    0.082304 ^ _123_/B1 (OAI21_X1)
+   0.024272    0.106576 v _123_/ZN (OAI21_X1)
+   0.000000    0.106576 v _111_/B1 (AOI21_X1)
+   0.039538    0.146114 ^ _111_/ZN (AOI21_X1)
+   0.000000    0.146114 ^ _104_/B1 (OAI21_X1)
+   0.024271    0.170385 v _104_/ZN (OAI21_X1)
+   0.000000    0.170385 v _97_/B1 (AOI21_X1)
+   0.039538    0.209923 ^ _97_/ZN (AOI21_X1)
+   0.000000    0.209923 ^ _90_/B1 (OAI21_X1)
+   0.024271    0.234195 v _90_/ZN (OAI21_X1)
+   0.000000    0.234195 v _77_/B1 (AOI21_X1)
+   0.039538    0.273733 ^ _77_/ZN (AOI21_X1)
+   0.000000    0.273733 ^ _153_/B1 (OAI21_X1)
+   0.024271    0.298004 v _153_/ZN (OAI21_X1)
+   0.000000    0.298004 v _157_/B1 (AOI21_X1)
+   0.039538    0.337542 ^ _157_/ZN (AOI21_X1)
+   0.000000    0.337542 ^ _150_/B1 (OAI21_X1)
+   0.024271    0.361813 v _150_/ZN (OAI21_X1)
+   0.000000    0.361813 v _125_/B1 (AOI21_X1)
+   0.039538    0.401351 ^ _125_/ZN (AOI21_X1)
+   0.000000    0.401351 ^ _84_/A (XNOR2_X1)
+   0.049889    0.451240 ^ _84_/ZN (XNOR2_X1)
+   0.000000    0.451240 ^ S[11] (out)
+               0.451240   data arrival time
+
+  10.000000   10.000000   clock virtual_clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+   0.000000   10.000000   output external delay
+              10.000000   data required time
+-----------------------------------------------------------------
+              10.000000   data required time
+              -0.451240   data arrival time
+-----------------------------------------------------------------
+               9.548759   slack (MET)
+
+
+BEGIN_ENDPOINT S[12]
+Startpoint: B[0] (input port clocked by virtual_clk)
+Endpoint: S[12] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual_clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 v input external delay
+   0.000000    0.000000 v B[0] (in)
+   0.000000    0.000000 v _135_/A2 (OR2_X1)
+   0.045040    0.045040 v _135_/ZN (OR2_X1)
+   0.000000    0.045040 v _130_/B1 (AOI21_X1)
+   0.037264    0.082304 ^ _130_/ZN (AOI21_X1)
+   0.000000    0.082304 ^ _123_/B1 (OAI21_X1)
+   0.024272    0.106576 v _123_/ZN (OAI21_X1)
+   0.000000    0.106576 v _111_/B1 (AOI21_X1)
+   0.039538    0.146114 ^ _111_/ZN (AOI21_X1)
+   0.000000    0.146114 ^ _104_/B1 (OAI21_X1)
+   0.024271    0.170385 v _104_/ZN (OAI21_X1)
+   0.000000    0.170385 v _97_/B1 (AOI21_X1)
+   0.039538    0.209923 ^ _97_/ZN (AOI21_X1)
+   0.000000    0.209923 ^ _90_/B1 (OAI21_X1)
+   0.024271    0.234195 v _90_/ZN (OAI21_X1)
+   0.000000    0.234195 v _77_/B1 (AOI21_X1)
+   0.039538    0.273733 ^ _77_/ZN (AOI21_X1)
+   0.000000    0.273733 ^ _153_/B1 (OAI21_X1)
+   0.024271    0.298004 v _153_/ZN (OAI21_X1)
+   0.000000    0.298004 v _157_/B1 (AOI21_X1)
+   0.039538    0.337542 ^ _157_/ZN (AOI21_X1)
+   0.000000    0.337542 ^ _150_/B1 (OAI21_X1)
+   0.024271    0.361813 v _150_/ZN (OAI21_X1)
+   0.000000    0.361813 v _125_/B1 (AOI21_X1)
+   0.039538    0.401351 ^ _125_/ZN (AOI21_X1)
+   0.000000    0.401351 ^ _113_/B1 (OAI21_X1)
+   0.037511    0.438862 v _113_/ZN (OAI21_X1)
+   0.000000    0.438862 v _99_/A (XNOR2_X1)
+   0.048762    0.487624 v _99_/ZN (XNOR2_X1)
+   0.000000    0.487624 v S[12] (out)
+               0.487624   data arrival time
+
+  10.000000   10.000000   clock virtual_clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+   0.000000   10.000000   output external delay
+              10.000000   data required time
+-----------------------------------------------------------------
+              10.000000   data required time
+              -0.487624   data arrival time
+-----------------------------------------------------------------
+               9.512377   slack (MET)
+
+
+BEGIN_ENDPOINT S[13]
+Startpoint: B[0] (input port clocked by virtual_clk)
+Endpoint: S[13] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual_clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 v input external delay
+   0.000000    0.000000 v B[0] (in)
+   0.000000    0.000000 v _135_/A2 (OR2_X1)
+   0.045040    0.045040 v _135_/ZN (OR2_X1)
+   0.000000    0.045040 v _130_/B1 (AOI21_X1)
+   0.037264    0.082304 ^ _130_/ZN (AOI21_X1)
+   0.000000    0.082304 ^ _123_/B1 (OAI21_X1)
+   0.024272    0.106576 v _123_/ZN (OAI21_X1)
+   0.000000    0.106576 v _111_/B1 (AOI21_X1)
+   0.039538    0.146114 ^ _111_/ZN (AOI21_X1)
+   0.000000    0.146114 ^ _104_/B1 (OAI21_X1)
+   0.024271    0.170385 v _104_/ZN (OAI21_X1)
+   0.000000    0.170385 v _97_/B1 (AOI21_X1)
+   0.039538    0.209923 ^ _97_/ZN (AOI21_X1)
+   0.000000    0.209923 ^ _90_/B1 (OAI21_X1)
+   0.024271    0.234195 v _90_/ZN (OAI21_X1)
+   0.000000    0.234195 v _77_/B1 (AOI21_X1)
+   0.039538    0.273733 ^ _77_/ZN (AOI21_X1)
+   0.000000    0.273733 ^ _153_/B1 (OAI21_X1)
+   0.024271    0.298004 v _153_/ZN (OAI21_X1)
+   0.000000    0.298004 v _157_/B1 (AOI21_X1)
+   0.039538    0.337542 ^ _157_/ZN (AOI21_X1)
+   0.000000    0.337542 ^ _150_/B1 (OAI21_X1)
+   0.024271    0.361813 v _150_/ZN (OAI21_X1)
+   0.000000    0.361813 v _125_/B1 (AOI21_X1)
+   0.039538    0.401351 ^ _125_/ZN (AOI21_X1)
+   0.000000    0.401351 ^ _113_/B1 (OAI21_X1)
+   0.037511    0.438862 v _113_/ZN (OAI21_X1)
+   0.000000    0.438862 v _124_/B2 (AOI21_X1)
+   0.041349    0.480211 ^ _124_/ZN (AOI21_X1)
+   0.000000    0.480211 ^ _92_/B (XNOR2_X1)
+   0.048259    0.528469 ^ _92_/ZN (XNOR2_X1)
+   0.000000    0.528469 ^ S[13] (out)
+               0.528469   data arrival time
+
+  10.000000   10.000000   clock virtual_clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+   0.000000   10.000000   output external delay
+              10.000000   data required time
+-----------------------------------------------------------------
+              10.000000   data required time
+              -0.528469   data arrival time
+-----------------------------------------------------------------
+               9.471531   slack (MET)
+
+
+BEGIN_ENDPOINT S[14]
+Startpoint: B[0] (input port clocked by virtual_clk)
+Endpoint: S[14] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual_clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 v input external delay
+   0.000000    0.000000 v B[0] (in)
+   0.000000    0.000000 v _135_/A2 (OR2_X1)
+   0.045040    0.045040 v _135_/ZN (OR2_X1)
+   0.000000    0.045040 v _130_/B1 (AOI21_X1)
+   0.037264    0.082304 ^ _130_/ZN (AOI21_X1)
+   0.000000    0.082304 ^ _123_/B1 (OAI21_X1)
+   0.024272    0.106576 v _123_/ZN (OAI21_X1)
+   0.000000    0.106576 v _111_/B1 (AOI21_X1)
+   0.039538    0.146114 ^ _111_/ZN (AOI21_X1)
+   0.000000    0.146114 ^ _104_/B1 (OAI21_X1)
+   0.024271    0.170385 v _104_/ZN (OAI21_X1)
+   0.000000    0.170385 v _97_/B1 (AOI21_X1)
+   0.039538    0.209923 ^ _97_/ZN (AOI21_X1)
+   0.000000    0.209923 ^ _90_/B1 (OAI21_X1)
+   0.024271    0.234195 v _90_/ZN (OAI21_X1)
+   0.000000    0.234195 v _77_/B1 (AOI21_X1)
+   0.039538    0.273733 ^ _77_/ZN (AOI21_X1)
+   0.000000    0.273733 ^ _153_/B1 (OAI21_X1)
+   0.024271    0.298004 v _153_/ZN (OAI21_X1)
+   0.000000    0.298004 v _157_/B1 (AOI21_X1)
+   0.039538    0.337542 ^ _157_/ZN (AOI21_X1)
+   0.000000    0.337542 ^ _150_/B1 (OAI21_X1)
+   0.024271    0.361813 v _150_/ZN (OAI21_X1)
+   0.000000    0.361813 v _125_/B1 (AOI21_X1)
+   0.039538    0.401351 ^ _125_/ZN (AOI21_X1)
+   0.000000    0.401351 ^ _113_/B1 (OAI21_X1)
+   0.037511    0.438862 v _113_/ZN (OAI21_X1)
+   0.000000    0.438862 v _131_/S (MUX2_X1)
+   0.058119    0.496981 ^ _131_/Z (MUX2_X1)
+   0.000000    0.496981 ^ _117_/B (XNOR2_X1)
+   0.044801    0.541782 ^ _117_/ZN (XNOR2_X1)
+   0.000000    0.541782 ^ S[14] (out)
+               0.541782   data arrival time
+
+  10.000000   10.000000   clock virtual_clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+   0.000000   10.000000   output external delay
+              10.000000   data required time
+-----------------------------------------------------------------
+              10.000000   data required time
+              -0.541782   data arrival time
+-----------------------------------------------------------------
+               9.458219   slack (MET)
+
+
+BEGIN_ENDPOINT S[15]
+Startpoint: B[0] (input port clocked by virtual_clk)
+Endpoint: S[15] (output port clocked by virtual_clk)
+Path Group: virtual_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock virtual_clk (rise edge)
+   0.000000    0.000000   clock network delay (ideal)
+   0.000000    0.000000 v input external delay
+   0.000000    0.000000 v B[0] (in)
+   0.000000    0.000000 v _135_/A2 (OR2_X1)
+   0.045040    0.045040 v _135_/ZN (OR2_X1)
+   0.000000    0.045040 v _130_/B1 (AOI21_X1)
+   0.037264    0.082304 ^ _130_/ZN (AOI21_X1)
+   0.000000    0.082304 ^ _123_/B1 (OAI21_X1)
+   0.024272    0.106576 v _123_/ZN (OAI21_X1)
+   0.000000    0.106576 v _111_/B1 (AOI21_X1)
+   0.039538    0.146114 ^ _111_/ZN (AOI21_X1)
+   0.000000    0.146114 ^ _104_/B1 (OAI21_X1)
+   0.024271    0.170385 v _104_/ZN (OAI21_X1)
+   0.000000    0.170385 v _97_/B1 (AOI21_X1)
+   0.039538    0.209923 ^ _97_/ZN (AOI21_X1)
+   0.000000    0.209923 ^ _90_/B1 (OAI21_X1)
+   0.024271    0.234195 v _90_/ZN (OAI21_X1)
+   0.000000    0.234195 v _77_/B1 (AOI21_X1)
+   0.039538    0.273733 ^ _77_/ZN (AOI21_X1)
+   0.000000    0.273733 ^ _153_/B1 (OAI21_X1)
+   0.024271    0.298004 v _153_/ZN (OAI21_X1)
+   0.000000    0.298004 v _157_/B1 (AOI21_X1)
+   0.039538    0.337542 ^ _157_/ZN (AOI21_X1)
+   0.000000    0.337542 ^ _150_/B1 (OAI21_X1)
+   0.024271    0.361813 v _150_/ZN (OAI21_X1)
+   0.000000    0.361813 v _125_/B1 (AOI21_X1)
+   0.039538    0.401351 ^ _125_/ZN (AOI21_X1)
+   0.000000    0.401351 ^ _113_/B1 (OAI21_X1)
+   0.037511    0.438862 v _113_/ZN (OAI21_X1)
+   0.000000    0.438862 v _132_/S (MUX2_X1)
+   0.061912    0.500774 ^ _132_/Z (MUX2_X1)
+   0.000000    0.500774 ^ _118_/A (XNOR2_X1)
+   0.044849    0.545623 ^ _118_/ZN (XNOR2_X1)
+   0.000000    0.545623 ^ S[15] (out)
+               0.545623   data arrival time
+
+  10.000000   10.000000   clock virtual_clk (rise edge)
+   0.000000   10.000000   clock network delay (ideal)
+   0.000000   10.000000   clock reconvergence pessimism
+   0.000000   10.000000   output external delay
+              10.000000   data required time
+-----------------------------------------------------------------
+              10.000000   data required time
+              -0.545623   data arrival time
+-----------------------------------------------------------------
+               9.454377   slack (MET)
+
+

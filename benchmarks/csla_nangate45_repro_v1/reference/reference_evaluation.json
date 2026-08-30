@@ -1,0 +1,26 @@
+{
+  "actual_sta_baseline": {
+    "activity_model": "NONE; dynamic power excluded by activity_policy_v1",
+    "critical_path_delay_ns": 0.545623,
+    "parasitics": "NONE",
+    "report": "netlist/sta_report.txt",
+    "status": "MET",
+    "total_negative_slack_max_ns": 0.0,
+    "worst_slack_max_ns": 9.454377
+  },
+  "actual_sta_role": "validation metric; not the frozen additive delay surrogate",
+  "normalized": {
+    "area": 0.0,
+    "delay": 0.5797616558645069,
+    "leakage": 0.0
+  },
+  "physical_objective": 0.19325388528816895,
+  "raw": {
+    "area_um2": 110.39,
+    "delay_surrogate": 2.349511222222222,
+    "leakage_nw": 2517.5956300000003
+  },
+  "reference_id": "mapped_baseline_v1",
+  "schema_version": 1,
+  "status": "PASS"
+}

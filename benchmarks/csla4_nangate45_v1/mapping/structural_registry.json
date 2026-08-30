@@ -1,0 +1,1077 @@
+{
+  "benchmark_id": "csla4-nangate45-production",
+  "one_hot_blocks": [
+    {
+      "indices": [
+        0,
+        1
+      ],
+      "name": "xor_00"
+    },
+    {
+      "indices": [
+        2,
+        3
+      ],
+      "name": "xor_01"
+    },
+    {
+      "indices": [
+        4,
+        5
+      ],
+      "name": "xor_02"
+    },
+    {
+      "indices": [
+        6,
+        7
+      ],
+      "name": "xor_03"
+    },
+    {
+      "indices": [
+        8,
+        9
+      ],
+      "name": "xor_04"
+    },
+    {
+      "indices": [
+        10,
+        11
+      ],
+      "name": "xor_05"
+    },
+    {
+      "indices": [
+        12,
+        13
+      ],
+      "name": "xor_06"
+    },
+    {
+      "indices": [
+        14,
+        15
+      ],
+      "name": "xor_07"
+    },
+    {
+      "indices": [
+        16,
+        17
+      ],
+      "name": "xor_08"
+    },
+    {
+      "indices": [
+        18,
+        19
+      ],
+      "name": "xor_09"
+    },
+    {
+      "indices": [
+        20,
+        21
+      ],
+      "name": "xor_10"
+    },
+    {
+      "indices": [
+        22,
+        23
+      ],
+      "name": "xor_11"
+    },
+    {
+      "indices": [
+        24,
+        25
+      ],
+      "name": "xor_12"
+    },
+    {
+      "indices": [
+        26,
+        27
+      ],
+      "name": "xor_13"
+    },
+    {
+      "indices": [
+        28,
+        29
+      ],
+      "name": "xor_14"
+    },
+    {
+      "indices": [
+        30,
+        31
+      ],
+      "name": "xor_15"
+    },
+    {
+      "indices": [
+        32,
+        33,
+        34
+      ],
+      "name": "and_00"
+    },
+    {
+      "indices": [
+        35,
+        36,
+        37
+      ],
+      "name": "and_01"
+    },
+    {
+      "indices": [
+        38,
+        39,
+        40
+      ],
+      "name": "and_02"
+    },
+    {
+      "indices": [
+        41,
+        42,
+        43
+      ],
+      "name": "and_03"
+    },
+    {
+      "indices": [
+        44,
+        45,
+        46
+      ],
+      "name": "and_04"
+    },
+    {
+      "indices": [
+        47,
+        48,
+        49
+      ],
+      "name": "and_05"
+    },
+    {
+      "indices": [
+        50,
+        51,
+        52
+      ],
+      "name": "and_06"
+    },
+    {
+      "indices": [
+        53,
+        54,
+        55
+      ],
+      "name": "and_07"
+    },
+    {
+      "indices": [
+        56,
+        57,
+        58
+      ],
+      "name": "or_00"
+    },
+    {
+      "indices": [
+        59,
+        60,
+        61
+      ],
+      "name": "or_01"
+    },
+    {
+      "indices": [
+        62,
+        63,
+        64
+      ],
+      "name": "or_02"
+    },
+    {
+      "indices": [
+        65,
+        66,
+        67
+      ],
+      "name": "or_03"
+    },
+    {
+      "indices": [
+        68,
+        69,
+        70
+      ],
+      "name": "or_04"
+    },
+    {
+      "indices": [
+        71,
+        72,
+        73
+      ],
+      "name": "or_05"
+    },
+    {
+      "indices": [
+        74,
+        75,
+        76
+      ],
+      "name": "or_06"
+    },
+    {
+      "indices": [
+        77,
+        78,
+        79
+      ],
+      "name": "or_07"
+    },
+    {
+      "indices": [
+        80,
+        81
+      ],
+      "name": "mux_00"
+    },
+    {
+      "indices": [
+        82,
+        83
+      ],
+      "name": "mux_01"
+    },
+    {
+      "indices": [
+        84,
+        85
+      ],
+      "name": "mux_02"
+    },
+    {
+      "indices": [
+        86,
+        87
+      ],
+      "name": "mux_03"
+    },
+    {
+      "indices": [
+        88,
+        89
+      ],
+      "name": "mux_04"
+    },
+    {
+      "indices": [
+        90,
+        91,
+        92
+      ],
+      "name": "buffer_cell_00"
+    },
+    {
+      "indices": [
+        93,
+        94,
+        95
+      ],
+      "name": "buffer_cell_01"
+    },
+    {
+      "indices": [
+        96,
+        97,
+        98
+      ],
+      "name": "buffer_cell_02"
+    }
+  ],
+  "registry_sha256": "97b6df967908dcbd4c37df13c7914094b5c6c6c5e1dc6bb4f0db6f2c987ea772",
+  "schema_version": "1.0",
+  "source_git_commit": "930b461c5f206355aa0e617d8b5812d89d3d877b",
+  "source_git_dirty": true,
+  "source_repository": "QAOA_CSLA-Optimization",
+  "status": "STRUCTURAL_ONLY",
+  "variable_count": 109,
+  "variables": [
+    {
+      "group": "xor_00",
+      "index": 0,
+      "is_insertion": false,
+      "name": "cell::xor_00::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "xor_00",
+      "index": 1,
+      "is_insertion": false,
+      "name": "cell::xor_00::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "xor_01",
+      "index": 2,
+      "is_insertion": false,
+      "name": "cell::xor_01::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "xor_01",
+      "index": 3,
+      "is_insertion": false,
+      "name": "cell::xor_01::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "xor_02",
+      "index": 4,
+      "is_insertion": false,
+      "name": "cell::xor_02::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "xor_02",
+      "index": 5,
+      "is_insertion": false,
+      "name": "cell::xor_02::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "xor_03",
+      "index": 6,
+      "is_insertion": false,
+      "name": "cell::xor_03::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "xor_03",
+      "index": 7,
+      "is_insertion": false,
+      "name": "cell::xor_03::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "xor_04",
+      "index": 8,
+      "is_insertion": false,
+      "name": "cell::xor_04::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "xor_04",
+      "index": 9,
+      "is_insertion": false,
+      "name": "cell::xor_04::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "xor_05",
+      "index": 10,
+      "is_insertion": false,
+      "name": "cell::xor_05::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "xor_05",
+      "index": 11,
+      "is_insertion": false,
+      "name": "cell::xor_05::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "xor_06",
+      "index": 12,
+      "is_insertion": false,
+      "name": "cell::xor_06::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "xor_06",
+      "index": 13,
+      "is_insertion": false,
+      "name": "cell::xor_06::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "xor_07",
+      "index": 14,
+      "is_insertion": false,
+      "name": "cell::xor_07::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "xor_07",
+      "index": 15,
+      "is_insertion": false,
+      "name": "cell::xor_07::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "xor_08",
+      "index": 16,
+      "is_insertion": false,
+      "name": "cell::xor_08::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "xor_08",
+      "index": 17,
+      "is_insertion": false,
+      "name": "cell::xor_08::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "xor_09",
+      "index": 18,
+      "is_insertion": false,
+      "name": "cell::xor_09::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "xor_09",
+      "index": 19,
+      "is_insertion": false,
+      "name": "cell::xor_09::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "xor_10",
+      "index": 20,
+      "is_insertion": false,
+      "name": "cell::xor_10::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "xor_10",
+      "index": 21,
+      "is_insertion": false,
+      "name": "cell::xor_10::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "xor_11",
+      "index": 22,
+      "is_insertion": false,
+      "name": "cell::xor_11::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "xor_11",
+      "index": 23,
+      "is_insertion": false,
+      "name": "cell::xor_11::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "xor_12",
+      "index": 24,
+      "is_insertion": false,
+      "name": "cell::xor_12::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "xor_12",
+      "index": 25,
+      "is_insertion": false,
+      "name": "cell::xor_12::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "xor_13",
+      "index": 26,
+      "is_insertion": false,
+      "name": "cell::xor_13::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "xor_13",
+      "index": 27,
+      "is_insertion": false,
+      "name": "cell::xor_13::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "xor_14",
+      "index": 28,
+      "is_insertion": false,
+      "name": "cell::xor_14::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "xor_14",
+      "index": 29,
+      "is_insertion": false,
+      "name": "cell::xor_14::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "xor_15",
+      "index": 30,
+      "is_insertion": false,
+      "name": "cell::xor_15::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "xor_15",
+      "index": 31,
+      "is_insertion": false,
+      "name": "cell::xor_15::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "and_00",
+      "index": 32,
+      "is_insertion": false,
+      "name": "cell::and_00::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "and_00",
+      "index": 33,
+      "is_insertion": false,
+      "name": "cell::and_00::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "and_00",
+      "index": 34,
+      "is_insertion": false,
+      "name": "cell::and_00::option_02",
+      "option": "option_02"
+    },
+    {
+      "group": "and_01",
+      "index": 35,
+      "is_insertion": false,
+      "name": "cell::and_01::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "and_01",
+      "index": 36,
+      "is_insertion": false,
+      "name": "cell::and_01::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "and_01",
+      "index": 37,
+      "is_insertion": false,
+      "name": "cell::and_01::option_02",
+      "option": "option_02"
+    },
+    {
+      "group": "and_02",
+      "index": 38,
+      "is_insertion": false,
+      "name": "cell::and_02::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "and_02",
+      "index": 39,
+      "is_insertion": false,
+      "name": "cell::and_02::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "and_02",
+      "index": 40,
+      "is_insertion": false,
+      "name": "cell::and_02::option_02",
+      "option": "option_02"
+    },
+    {
+      "group": "and_03",
+      "index": 41,
+      "is_insertion": false,
+      "name": "cell::and_03::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "and_03",
+      "index": 42,
+      "is_insertion": false,
+      "name": "cell::and_03::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "and_03",
+      "index": 43,
+      "is_insertion": false,
+      "name": "cell::and_03::option_02",
+      "option": "option_02"
+    },
+    {
+      "group": "and_04",
+      "index": 44,
+      "is_insertion": false,
+      "name": "cell::and_04::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "and_04",
+      "index": 45,
+      "is_insertion": false,
+      "name": "cell::and_04::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "and_04",
+      "index": 46,
+      "is_insertion": false,
+      "name": "cell::and_04::option_02",
+      "option": "option_02"
+    },
+    {
+      "group": "and_05",
+      "index": 47,
+      "is_insertion": false,
+      "name": "cell::and_05::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "and_05",
+      "index": 48,
+      "is_insertion": false,
+      "name": "cell::and_05::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "and_05",
+      "index": 49,
+      "is_insertion": false,
+      "name": "cell::and_05::option_02",
+      "option": "option_02"
+    },
+    {
+      "group": "and_06",
+      "index": 50,
+      "is_insertion": false,
+      "name": "cell::and_06::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "and_06",
+      "index": 51,
+      "is_insertion": false,
+      "name": "cell::and_06::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "and_06",
+      "index": 52,
+      "is_insertion": false,
+      "name": "cell::and_06::option_02",
+      "option": "option_02"
+    },
+    {
+      "group": "and_07",
+      "index": 53,
+      "is_insertion": false,
+      "name": "cell::and_07::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "and_07",
+      "index": 54,
+      "is_insertion": false,
+      "name": "cell::and_07::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "and_07",
+      "index": 55,
+      "is_insertion": false,
+      "name": "cell::and_07::option_02",
+      "option": "option_02"
+    },
+    {
+      "group": "or_00",
+      "index": 56,
+      "is_insertion": false,
+      "name": "cell::or_00::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "or_00",
+      "index": 57,
+      "is_insertion": false,
+      "name": "cell::or_00::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "or_00",
+      "index": 58,
+      "is_insertion": false,
+      "name": "cell::or_00::option_02",
+      "option": "option_02"
+    },
+    {
+      "group": "or_01",
+      "index": 59,
+      "is_insertion": false,
+      "name": "cell::or_01::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "or_01",
+      "index": 60,
+      "is_insertion": false,
+      "name": "cell::or_01::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "or_01",
+      "index": 61,
+      "is_insertion": false,
+      "name": "cell::or_01::option_02",
+      "option": "option_02"
+    },
+    {
+      "group": "or_02",
+      "index": 62,
+      "is_insertion": false,
+      "name": "cell::or_02::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "or_02",
+      "index": 63,
+      "is_insertion": false,
+      "name": "cell::or_02::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "or_02",
+      "index": 64,
+      "is_insertion": false,
+      "name": "cell::or_02::option_02",
+      "option": "option_02"
+    },
+    {
+      "group": "or_03",
+      "index": 65,
+      "is_insertion": false,
+      "name": "cell::or_03::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "or_03",
+      "index": 66,
+      "is_insertion": false,
+      "name": "cell::or_03::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "or_03",
+      "index": 67,
+      "is_insertion": false,
+      "name": "cell::or_03::option_02",
+      "option": "option_02"
+    },
+    {
+      "group": "or_04",
+      "index": 68,
+      "is_insertion": false,
+      "name": "cell::or_04::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "or_04",
+      "index": 69,
+      "is_insertion": false,
+      "name": "cell::or_04::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "or_04",
+      "index": 70,
+      "is_insertion": false,
+      "name": "cell::or_04::option_02",
+      "option": "option_02"
+    },
+    {
+      "group": "or_05",
+      "index": 71,
+      "is_insertion": false,
+      "name": "cell::or_05::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "or_05",
+      "index": 72,
+      "is_insertion": false,
+      "name": "cell::or_05::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "or_05",
+      "index": 73,
+      "is_insertion": false,
+      "name": "cell::or_05::option_02",
+      "option": "option_02"
+    },
+    {
+      "group": "or_06",
+      "index": 74,
+      "is_insertion": false,
+      "name": "cell::or_06::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "or_06",
+      "index": 75,
+      "is_insertion": false,
+      "name": "cell::or_06::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "or_06",
+      "index": 76,
+      "is_insertion": false,
+      "name": "cell::or_06::option_02",
+      "option": "option_02"
+    },
+    {
+      "group": "or_07",
+      "index": 77,
+      "is_insertion": false,
+      "name": "cell::or_07::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "or_07",
+      "index": 78,
+      "is_insertion": false,
+      "name": "cell::or_07::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "or_07",
+      "index": 79,
+      "is_insertion": false,
+      "name": "cell::or_07::option_02",
+      "option": "option_02"
+    },
+    {
+      "group": "mux_00",
+      "index": 80,
+      "is_insertion": false,
+      "name": "cell::mux_00::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "mux_00",
+      "index": 81,
+      "is_insertion": false,
+      "name": "cell::mux_00::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "mux_01",
+      "index": 82,
+      "is_insertion": false,
+      "name": "cell::mux_01::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "mux_01",
+      "index": 83,
+      "is_insertion": false,
+      "name": "cell::mux_01::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "mux_02",
+      "index": 84,
+      "is_insertion": false,
+      "name": "cell::mux_02::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "mux_02",
+      "index": 85,
+      "is_insertion": false,
+      "name": "cell::mux_02::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "mux_03",
+      "index": 86,
+      "is_insertion": false,
+      "name": "cell::mux_03::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "mux_03",
+      "index": 87,
+      "is_insertion": false,
+      "name": "cell::mux_03::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "mux_04",
+      "index": 88,
+      "is_insertion": false,
+      "name": "cell::mux_04::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "mux_04",
+      "index": 89,
+      "is_insertion": false,
+      "name": "cell::mux_04::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "buffer_cell_00",
+      "index": 90,
+      "is_insertion": false,
+      "name": "cell::buffer_cell_00::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "buffer_cell_00",
+      "index": 91,
+      "is_insertion": false,
+      "name": "cell::buffer_cell_00::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "buffer_cell_00",
+      "index": 92,
+      "is_insertion": false,
+      "name": "cell::buffer_cell_00::option_02",
+      "option": "option_02"
+    },
+    {
+      "group": "buffer_cell_01",
+      "index": 93,
+      "is_insertion": false,
+      "name": "cell::buffer_cell_01::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "buffer_cell_01",
+      "index": 94,
+      "is_insertion": false,
+      "name": "cell::buffer_cell_01::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "buffer_cell_01",
+      "index": 95,
+      "is_insertion": false,
+      "name": "cell::buffer_cell_01::option_02",
+      "option": "option_02"
+    },
+    {
+      "group": "buffer_cell_02",
+      "index": 96,
+      "is_insertion": false,
+      "name": "cell::buffer_cell_02::option_00",
+      "option": "option_00"
+    },
+    {
+      "group": "buffer_cell_02",
+      "index": 97,
+      "is_insertion": false,
+      "name": "cell::buffer_cell_02::option_01",
+      "option": "option_01"
+    },
+    {
+      "group": "buffer_cell_02",
+      "index": 98,
+      "is_insertion": false,
+      "name": "cell::buffer_cell_02::option_02",
+      "option": "option_02"
+    },
+    {
+      "group": "buffer_site_00",
+      "index": 99,
+      "is_insertion": true,
+      "name": "insert::buffer_site_00",
+      "option": "enabled"
+    },
+    {
+      "group": "buffer_site_01",
+      "index": 100,
+      "is_insertion": true,
+      "name": "insert::buffer_site_01",
+      "option": "enabled"
+    },
+    {
+      "group": "buffer_site_02",
+      "index": 101,
+      "is_insertion": true,
+      "name": "insert::buffer_site_02",
+      "option": "enabled"
+    },
+    {
+      "group": "buffer_site_03",
+      "index": 102,
+      "is_insertion": true,
+      "name": "insert::buffer_site_03",
+      "option": "enabled"
+    },
+    {
+      "group": "buffer_site_04",
+      "index": 103,
+      "is_insertion": true,
+      "name": "insert::buffer_site_04",
+      "option": "enabled"
+    },
+    {
+      "group": "buffer_site_05",
+      "index": 104,
+      "is_insertion": true,
+      "name": "insert::buffer_site_05",
+      "option": "enabled"
+    },
+    {
+      "group": "buffer_site_06",
+      "index": 105,
+      "is_insertion": true,
+      "name": "insert::buffer_site_06",
+      "option": "enabled"
+    },
+    {
+      "group": "buffer_site_07",
+      "index": 106,
+      "is_insertion": true,
+      "name": "insert::buffer_site_07",
+      "option": "enabled"
+    },
+    {
+      "group": "buffer_site_08",
+      "index": 107,
+      "is_insertion": true,
+      "name": "insert::buffer_site_08",
+      "option": "enabled"
+    },
+    {
+      "group": "buffer_site_09",
+      "index": 108,
+      "is_insertion": true,
+      "name": "insert::buffer_site_09",
+      "option": "enabled"
+    }
+  ],
+  "warning": "option labels are placeholders; no source-netlist instance or NanGate cell mapping is established"
+}

@@ -1,0 +1,19 @@
+{
+  "benchmark_content_hash": "4e696a2c6bb26e83519fa6d59f5634601c80f4aa4a04a9ebce58ad8be4252993",
+  "formulation_id": "qubo_v1",
+  "ising_sha256": "e5051078e698fb938bcf934f9ed7ba0f2cb33ccd2292c65026ebbcc483435ee7",
+  "problem_id": "adder_block_select_n8_b4_seed0002",
+  "protocol": {
+    "classical_optimizer_seed": 2026102,
+    "depth_p": 1,
+    "max_iterations": 30,
+    "mode": "statevector",
+    "optimizer": "COBYLA",
+    "qaoa_parameter_initialization_seed": 2026101,
+    "restarts": 1,
+    "shot_sampling_seed": 2026103,
+    "shots": 1024
+  },
+  "qaoa_result_sha256": "d9a84fabf45c808207019b971e4ee6d524044d251146d8d6281434f83b9bad9d",
+  "qubo_sha256": "495c7c0f805422960fcdb909224a7ae9fa495ce92327a4ff43413dfa9cea7628"
+}

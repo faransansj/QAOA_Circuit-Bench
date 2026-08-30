@@ -1,5 +1,8 @@
 id: scaling_v1
-status: active
+status: archived_as_pilot
+pilot_only: true
+pilot_reason: different logical-qubit scales use different adder problem instances, not restrictions of one frozen Path B benchmark
+superseded_by: protocols/main_compact_scaling_v1.yaml
 scaling_sequence_qubits: [6, 12, 24, 48, 80, 109]
 implemented_through_qubits: 24
 result_root: results/hardware/scaling_v1
@@ -33,5 +36,6 @@ implemented_points:
     problem_id: adder_block_select_n32_b8_seed0004
     protocol: protocols/scaling/24q_v1.yaml
     root: results/hardware/scaling_v1/024q
-next_gate: explicit_human_approval_before_24q_hardware_submission
-future_points: [48, 80, 109]
+next_gate: none_archive_only
+future_points: []
+main_sweet_spot_conclusion_eligible: false

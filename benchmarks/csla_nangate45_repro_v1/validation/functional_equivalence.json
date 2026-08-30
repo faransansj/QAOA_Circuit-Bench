@@ -1,0 +1,25 @@
+{
+  "mapped_vs_behavioral_reference": {
+    "equivalence_cells_proven": 18,
+    "equivalence_cells_unproven": 0,
+    "script": "validation/mapped_equivalence.ys",
+    "status": "PASS"
+  },
+  "rtl_vs_behavioral_reference": {
+    "equivalence_cells_proven": 18,
+    "equivalence_cells_unproven": 0,
+    "script": "validation/rtl_equivalence.ys",
+    "status": "PASS"
+  },
+  "schema_version": 1,
+  "sources_sha256": {
+    "behavioral_reference": "979a7a373c0cddb5f177cdec7ed66521b9c83c4e90334012a0f1acb34380252d",
+    "mapped_script": "f9aecebb3399f0373c6a77bc23405af6bc4f2b39a87307fc734aeb74301f930f",
+    "mapped_verilog": "00baf61367ea098f10881b3edc92aab93225b8562920595b52b5417386d02fbf",
+    "rtl_script": "df70828d55e3c490b63826960f705a350b6d4e4921031c2f557d4938adf96ee1",
+    "rtl_source": "6bcac7656428701c471ae0623ab3ef2d8b2c3264884523fe4638979853c8abab"
+  },
+  "status": "PASS",
+  "toolchain_container": "openroad/orfs@sha256:16470cea1d346bfa245e402108995a4f04a1e54fe7c7bb7441774d7f6a2ece29",
+  "yosys": "0.67 (git sha1 2d1509d1b)"
+}

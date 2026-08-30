@@ -1,0 +1,28 @@
+schema_version: 1
+id: encoding_crosscheck_v1
+stage: 3_ENCODING_CROSSCHECK
+status: BLOCKED_PENDING_STAGE_2_RESULT
+starts_after:
+  main_protocol: protocols/main_compact_scaling_v1.yaml
+  required_result: SWEET_SPOT_N_STAR_IDENTIFIED
+primary_comparison:
+  unit: SAME_UNDERLYING_OPTIMIZATION_SUBPROBLEM
+  fixed:
+    - active_instances
+    - legal_sizing_options
+    - objective
+  representations: [compact_v1, one_hot]
+  equal_qubit_count_required: false
+  hardware_capacity_required_for_both: true
+purpose: >-
+  Measure hardware gains or losses caused by representing the same circuit-optimization
+  problem with fewer qubits.
+exploratory_comparison:
+  unit: SAME_HARDWARE_QUBIT_BUDGET
+  optional: true
+  interpretation: UNDERLYING_PROBLEM_SIZES_DIFFER
+  reporting_separation: required
+restrictions:
+  use_for_primary_rq_s_conclusion: false
+  alter_stage_2_results: forbidden
+  qpu_submission_without_explicit_approval: forbidden
